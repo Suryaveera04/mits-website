@@ -1,3 +1,5 @@
+import utils.transport
+import utils.session
 lines = [
 'import { useNavigate, Link } from "react-router-dom";',
 'import { ArrowLeft, BookOpen, FileText, ExternalLink, Users, Phone, Mail, MapPin } from "lucide-react";',
