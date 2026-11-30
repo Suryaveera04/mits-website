@@ -424,7 +424,7 @@ export default function PaarcView() {
                 </div>
 
                 <a
-                  href="https://mits.ac.in/assets/images/MITS-NBA Accreditation-Journey1.jpg"
+                  href="https://mits.ac.in/assets/images/MITS%20NBA%20Accreditation%20Journey%20Infographic_29-11-2026.png"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-bold text-[#8B1D1D] hover:underline"
@@ -437,11 +437,7 @@ export default function PaarcView() {
 
               <div className="p-2 sm:p-4 bg-slate-50/50 flex items-center justify-center">
                 <img
-                  src={`${BASE}images/MITS-NBA-Accreditation-Journey.jpg`}
-                  onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src =
-                      "https://mits.ac.in/assets/images/MITS-NBA Accreditation-Journey1.jpg";
-                  }}
+                  src="https://mits.ac.in/assets/images/MITS%20NBA%20Accreditation%20Journey%20Infographic_29-11-2026.png"
                   alt="MITS Programme Wise NBA Accreditation Journey"
                   className="w-full h-auto object-contain rounded-lg shadow-xs hover:scale-[1.01] transition-transform duration-300"
                 />
@@ -466,7 +462,7 @@ export default function PaarcView() {
                 </div>
 
                 <a
-                  href="https://mits.ac.in/assets/images/MITS at a Glance Rankings-Ratings-Global Recognition.png"
+                  href="https://mits.ac.in/assets/images/MITS%20Rankings%20and%20Global%20Recognition_29-11-2026.png"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center gap-1 text-xs font-bold text-[#003366] hover:underline"
@@ -479,11 +475,7 @@ export default function PaarcView() {
 
               <div className="p-2 sm:p-4 bg-slate-50/50 flex items-center justify-center">
                 <img
-                  src={`${BASE}images/MITS-at-a-Glance-Rankings.png`}
-                  onError={(e) => {
-                    (e.currentTarget as HTMLImageElement).src =
-                      "https://mits.ac.in/assets/images/MITS at a Glance Rankings-Ratings-Global Recognition.png";
-                  }}
+                  src="https://mits.ac.in/assets/images/MITS%20Rankings%20and%20Global%20Recognition_29-11-2026.png"
                   alt="MITS at a Glance: Rankings, Ratings & Global Recognition"
                   className="w-full h-auto object-contain rounded-lg shadow-xs hover:scale-[1.01] transition-transform duration-300"
                 />
