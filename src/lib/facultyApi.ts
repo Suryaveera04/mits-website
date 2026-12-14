@@ -141,8 +141,9 @@ export interface APIFacultyResponse {
   data: APIFacultyMember[];
 }
 
-export const FACULTY_API_URL = "https://engageai.mits.ac.in/mitsfaculty/api/v1/faculty/public-profiles";
-export const FACULTY_API_KEY = "mits_faculty_public_api_key_2026";
+// Production requests route through the server-side proxy (Cloudflare Worker)
+// which injects the API key via server secrets so no API key is ever exposed in browser JS or headers.
+export const FACULTY_API_URL = "https://mits-cms-proxy.23691a4054.workers.dev/faculty/public-profiles";
 export const PHOTO_BASE_URL = "https://engageai.mits.ac.in/mitsfaculty/api/v1";
 
 /**
@@ -953,10 +954,24 @@ export async function fetchFacultyProfiles(forceRefresh = false): Promise<APIFac
     }
   }
 
-  // 2. Determine fetch endpoint (local dev proxy vs production) with cache-busting
+  // 2. Determine fetch endpoint (local dev proxy vs production server-side proxy) with cache-busting
+  // No API key is stored in or sent from the browser; the server-side proxy attaches x-api-key securely.
   const isLocal = typeof window !== "undefined" && (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
   const baseEndpoint = isLocal ? "/faculty-api/v1/faculty/public-profiles" : FACULTY_API_URL;
   const endpoint = `${baseEndpoint}${baseEndpoint.includes("?") ? "&" : "?"}_t=${Date.now()}`;
+
+  const saveAndReturn = (list: APIFacultyMember[]): APIFacultyMember[] => {
+    const cleaned = sanitizeFacultyList(list);
+    if (typeof window !== "undefined") {
+      try {
+        localStorage.setItem(CACHE_KEY, JSON.stringify(cleaned));
+        localStorage.setItem(CACHE_TIME_KEY, String(Date.now()));
+      } catch {
+        // storage limit or disabled
+      }
+    }
+    return cleaned;
+  };
 
   try {
     const controller = new AbortController();
@@ -967,7 +982,6 @@ export async function fetchFacultyProfiles(forceRefresh = false): Promise<APIFac
       method: "GET",
       cache: "no-store",
       headers: {
-        "x-api-key": FACULTY_API_KEY,
         Accept: "application/json",
       },
       signal: controller.signal,
@@ -978,23 +992,32 @@ export async function fetchFacultyProfiles(forceRefresh = false): Promise<APIFac
     if (res.ok) {
       const json = (await res.json()) as APIFacultyResponse;
       if (json.success && Array.isArray(json.data) && json.data.length > 0) {
-        const cleaned = sanitizeFacultyList(json.data);
-
-        if (typeof window !== "undefined") {
-          try {
-            localStorage.setItem(CACHE_KEY, JSON.stringify(cleaned));
-            localStorage.setItem(CACHE_TIME_KEY, String(Date.now()));
-          } catch {
-            // storage limit or disabled
-          }
-        }
-        return cleaned;
+        return saveAndReturn(json.data);
       }
     }
   } catch {
-    // API request failed or timed out, fallback gracefully without blocking UI
+    // Proxy request failed or timed out, continue to static synced JSON / bundled fallback
   }
 
-  // 3. Fallback to bundled fallback snapshot
+  // 3. Fallback to CI build-synced static snapshot (if generated via GitHub Actions secret)
+  if (typeof window !== "undefined") {
+    try {
+      const baseUrl = import.meta.env.BASE_URL || "/";
+      const staticRes = await fetch(`${baseUrl.replace(/\/$/, "")}/data/faculty-profiles.json?_t=${Date.now()}`, {
+        cache: "no-store",
+        signal: AbortSignal.timeout(3000),
+      });
+      if (staticRes.ok) {
+        const json = (await staticRes.json()) as APIFacultyResponse;
+        if (json.success && Array.isArray(json.data) && json.data.length > 0) {
+          return saveAndReturn(json.data);
+        }
+      }
+    } catch {
+      // Static snapshot not present or unreachable
+    }
+  }
+
+  // 4. Fallback to bundled fallback snapshot
   return getInitialFacultyData();
 }

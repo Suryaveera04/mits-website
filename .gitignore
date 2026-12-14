@@ -24,6 +24,12 @@ dist-ssr
 # Large source video files
 college main video.mp4
 
+# Local environment secrets (never commit real API keys)
+.env
+.env.local
+.env.*.local
+public/data/faculty-profiles.json
+
 # Local test and temp files
 test-*.cjs
 tmp/

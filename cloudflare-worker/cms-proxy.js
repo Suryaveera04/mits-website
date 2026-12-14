@@ -1,23 +1,43 @@
 /**
- * Cloudflare Worker — MITS CMS CORS Proxy
+ * Cloudflare Worker — MITS CMS & Faculty Server-Side Proxy
  *
  * Deploy steps:
- *   1. Go to https://dash.cloudflare.com → Workers & Pages → Create Worker
- *   2. Paste this entire file into the editor and click "Deploy"
- *   3. Note your worker URL, e.g. https://mits-cms-proxy.YOUR-SUBDOMAIN.workers.dev
- *   4. Set WORKER_URL in src/hooks/useDeptCMSData.ts to that URL
+ *   1. Go to https://dash.cloudflare.com → Workers & Pages → Create/Edit Worker
+ *   2. Paste this entire file into the editor and click "Deploy" (or run `wrangler deploy`)
+ *   3. Configure the Faculty API Key securely as a Cloudflare Secret (never hardcode in source):
+ *      `wrangler secret put FACULTY_API_KEY`
+ *   4. Note your worker URL, e.g. https://mits-cms-proxy.YOUR-SUBDOMAIN.workers.dev
  *
  * The worker:
- *   - Accepts:  GET /public_api/<endpoint>?<params>
- *   - Forwards: to https://aicampus.mits.ac.in/mits-cms/backend/public_api/<endpoint>?<params>
- *   - Strips the duplicate Access-Control-Allow-Origin header the CMS sends
- *   - Sets a single clean Access-Control-Allow-Origin: * (or https://mits.edu)
- *   - Supports /public_api/all_events.php to aggregate all department events in one call
+ *   - CMS:     GET /public_api/<endpoint>?<params> → https://aicampus.mits.ac.in/mits-cms/backend/public_api/<endpoint>?<params>
+ *   - Faculty: GET /faculty/<endpoint> → https://engageai.mits.ac.in/mitsfaculty/api/v1/faculty/<endpoint>
+ *     (attaches x-api-key server-side from env.FACULTY_API_KEY so the key is never exposed to browsers)
  */
 
 const CMS_ORIGIN = "https://aicampus.mits.ac.in";
 const CMS_BASE   = "/mits-cms/backend/public_api";
-const ALLOWED_ORIGIN = "*";
+const FACULTY_ORIGIN = "https://engageai.mits.ac.in";
+const FACULTY_BASE   = "/mitsfaculty/api/v1/faculty";
+
+const ALLOWED_ORIGINS = [
+  "https://mits.ac.in",
+  "https://www.mits.ac.in",
+  "https://mits.edu",
+  "https://www.mits.edu",
+  "https://mitscloud.in",
+  "https://www.mitscloud.in",
+];
+
+function getCorsOrigin(request) {
+  const origin = request.headers.get("Origin") || "";
+  if (
+    ALLOWED_ORIGINS.includes(origin) ||
+    /^https?:\/\/(localhost|127\.0\.0\.1)(:\d+)?$/i.test(origin)
+  ) {
+    return origin;
+  }
+  return ALLOWED_ORIGINS[0];
+}
 
 function isDeptMatch(itemDept, targetDept) {
   if (!itemDept || !targetDept) return false;
@@ -205,15 +225,17 @@ async function handleAllEvents() {
 }
 
 export default {
-  async fetch(request) {
+  async fetch(request, env) {
     const url = new URL(request.url);
+    const corsOrigin = getCorsOrigin(request);
 
     // CORS preflight
     if (request.method === "OPTIONS") {
       return new Response(null, {
         status: 204,
         headers: {
-          "Access-Control-Allow-Origin": ALLOWED_ORIGIN,
+          "Access-Control-Allow-Origin": corsOrigin,
+          "Vary": "Origin",
           "Access-Control-Allow-Methods": "GET, OPTIONS",
           "Access-Control-Allow-Headers": "Content-Type",
           "Access-Control-Allow-Credentials": "true",
@@ -225,6 +247,61 @@ export default {
     if (request.method !== "GET") {
       return new Response("Method Not Allowed", { status: 405 });
     }
+
+    // Route: /faculty/* (server-side proxy that injects FACULTY_API_KEY from Worker Secrets)
+    if (url.pathname.startsWith("/faculty/")) {
+      const apiKey = env?.FACULTY_API_KEY;
+      if (!apiKey) {
+        return new Response(
+          JSON.stringify({ success: false, error: "Server proxy key not configured" }),
+          {
+            status: 503,
+            headers: {
+              "Content-Type": "application/json; charset=utf-8",
+              "Access-Control-Allow-Origin": corsOrigin,
+              "Vary": "Origin",
+            },
+          }
+        );
+      }
+
+      const subPath = url.pathname.slice("/faculty".length);
+      if (subPath !== "/public-profiles") {
+        return new Response("Not Found", { status: 404 });
+      }
+
+      try {
+        const upstreamRes = await fetch(FACULTY_ORIGIN + FACULTY_BASE + subPath, {
+          method: "GET",
+          headers: {
+            "x-api-key": apiKey,
+            "Accept": "application/json",
+            "User-Agent": "MITS-Cloudflare-Proxy/1.0",
+          },
+        });
+        const body = await upstreamRes.text();
+        return new Response(body, {
+          status: upstreamRes.status,
+          headers: {
+            "Content-Type": upstreamRes.headers.get("content-type") || "application/json; charset=utf-8",
+            "Access-Control-Allow-Origin": corsOrigin,
+            "Vary": "Origin",
+            "Cache-Control": "public, max-age=60",
+          },
+        });
+      } catch (err) {
+        return new Response(JSON.stringify({ success: false, error: err.message }), {
+          status: 502,
+          headers: {
+            "Content-Type": "application/json; charset=utf-8",
+            "Access-Control-Allow-Origin": corsOrigin,
+            "Vary": "Origin",
+          },
+        });
+      }
+    }
+
+    const ALLOWED_ORIGIN = corsOrigin;
 
     // Route: /public_api/<anything> or direct endpoint
     let endpoint = url.pathname;

@@ -7,7 +7,7 @@
   "scripts": {
     "dev": "vite",
     "sitemap": "node scripts/generate-sitemap.mjs",
-    "build": "node scripts/generate-sitemap.mjs && vite build",
+    "build": "node scripts/sync-faculty.mjs && node scripts/generate-sitemap.mjs && vite build",
     "build:hostinger": "node scripts/build-hostinger.mjs",
     "build:dev": "vite build --mode development",
     "lint": "eslint .",
@@ -16,7 +16,8 @@
     "deploy": "gh-pages -d dist",
     "test": "vitest run",
     "test:watch": "vitest",
-    "sync:instagram": "node scripts/sync-instagram.mjs"
+    "sync:instagram": "node scripts/sync-instagram.mjs",
+    "sync:faculty": "node scripts/sync-faculty.mjs"
   },
   "dependencies": {
     "@hookform/resolvers": "^3.10.0",

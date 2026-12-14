@@ -1,4 +1,4 @@
-import { defineConfig } from "vite";
+import { defineConfig, loadEnv } from "vite";
 import react from "@vitejs/plugin-react-swc";
 import path from "path";
 import { componentTagger } from "lovable-tagger";
@@ -272,7 +272,7 @@ function cmsProxyPlugin() {
   };
 }
 
-function facultyProxyPlugin() {
+function facultyProxyPlugin(facultyApiKey?: string) {
   return {
     name: "faculty-proxy",
     configureServer(server: import("vite").ViteDevServer) {
@@ -284,8 +284,12 @@ function facultyProxyPlugin() {
         const headers: Record<string, string> = {
           "User-Agent": "Mozilla/5.0 (compatible; MITSWeb/1.0)",
           "Accept": "*/*",
-          "x-api-key": "mits_faculty_public_api_key_2026",
         };
+        if (facultyApiKey) {
+          headers["x-api-key"] = facultyApiKey;
+        } else if (!urlPath.includes("/uploads/")) {
+          console.warn("[faculty-proxy] FACULTY_API_KEY not set in .env.local; proxying without API key.");
+        }
 
         const r = https.request(
           {
@@ -324,6 +328,8 @@ function facultyProxyPlugin() {
 }
 
 export default defineConfig(({ mode }) => {
+  const env = loadEnv(mode, process.cwd(), "");
+  const facultyApiKey = env.FACULTY_API_KEY || process.env.FACULTY_API_KEY;
   const basePath =
     process.env.VITE_BASE_PATH ||
     (process.env.BUILD_TARGET === "hostinger" || process.env.BUILD_TARGET === "root"
@@ -340,7 +346,7 @@ export default defineConfig(({ mode }) => {
   plugins: [
     react(),
     cmsProxyPlugin(),
-    facultyProxyPlugin(),
+    facultyProxyPlugin(facultyApiKey),
     mode === "development" && componentTagger(),
     visualizer({
       filename: "dist/stats.html",

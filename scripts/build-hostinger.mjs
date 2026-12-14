@@ -17,12 +17,16 @@ process.env.VITE_BASE_PATH = "/";
 process.env.BUILD_TARGET = "hostinger";
 
 try {
-  // 2. Generate sitemap
-  console.log("\n[1/3] Generating sitemap...");
+  // 2. Optional CI build-time faculty sync (uses FACULTY_API_KEY env var if provided)
+  console.log("\n[1/4] Syncing faculty profiles (if FACULTY_API_KEY is configured)...");
+  execSync("node scripts/sync-faculty.mjs", { stdio: "inherit", cwd: ROOT_DIR, env: process.env });
+
+  // 3. Generate sitemap
+  console.log("\n[2/4] Generating sitemap...");
   execSync("node scripts/generate-sitemap.mjs", { stdio: "inherit", cwd: ROOT_DIR, env: process.env });
 
-  // 3. Run Vite build with base="/"
-  console.log("\n[2/3] Building production bundles with Vite (base: /)...");
+  // 4. Run Vite build with base="/"
+  console.log("\n[3/4] Building production bundles with Vite (base: /)...");
   execSync("npx vite build --base=/", { stdio: "inherit", cwd: ROOT_DIR, env: process.env });
 
   // 4. Ensure dist/.htaccess is present with correct root rules

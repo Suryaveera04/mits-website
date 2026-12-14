@@ -30,6 +30,8 @@ jobs:
         run: npm ci
 
       - name: Build website
+        env:
+          FACULTY_API_KEY: ${{ secrets.FACULTY_API_KEY }}
         run: npm run build
 
       - name: Validate production build

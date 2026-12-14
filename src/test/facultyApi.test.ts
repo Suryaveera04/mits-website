@@ -1,4 +1,6 @@
 import { describe, it, expect } from "vitest";
+import fs from "fs";
+import path from "path";
 import {
   mapApiDeptToDeptKey,
   getBshSubDepartment,
@@ -415,6 +417,20 @@ describe("Faculty API & Department Segregation", () => {
       expect(initial.some((f) => f.fullName.toLowerCase().includes("riyaz ali"))).toBe(false);
       expect(initial.some((f) => f.fullName.toLowerCase().includes("vijaya lakshmi u"))).toBe(false);
       expect(initial.some((f) => f.fullName.toLowerCase().includes("keerthi a"))).toBe(false);
+    });
+  });
+
+  describe("API Key Security (No Client-Side Secrets)", () => {
+    it("must not expose or hardcode FACULTY_API_KEY or x-api-key secrets in frontend or Vite config", () => {
+      const facultyApiSrc = fs.readFileSync(path.resolve(__dirname, "../lib/facultyApi.ts"), "utf-8");
+      const viteConfigSrc = fs.readFileSync(path.resolve(__dirname, "../../vite.config.ts"), "utf-8");
+      const cmsHookSrc = fs.readFileSync(path.resolve(__dirname, "../hooks/useDeptCMSData.ts"), "utf-8");
+
+      expect(facultyApiSrc).not.toContain("mits_faculty_public_api_key");
+      expect(facultyApiSrc).not.toContain("FACULTY_API_KEY");
+      expect(facultyApiSrc).not.toMatch(/["']x-api-key["']/i);
+      expect(viteConfigSrc).not.toContain("mits_faculty_public_api_key");
+      expect(cmsHookSrc).not.toMatch(/["']x-api-key["']/i);
     });
   });
 });
