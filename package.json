@@ -6,7 +6,7 @@
   "homepage": "https://mits.ac.in/university",
   "scripts": {
     "dev": "vite",
-    "autonomous:serve": "php -d extension=openssl -d extension=mbstring -d extension=fileinfo -d display_errors=Off -d error_reporting=24575 -S 127.0.0.1:8000 -t resources/public resources/server.php",
+    "autonomous:serve": "php -d extension=openssl -d extension=mbstring -d extension=fileinfo -d display_errors=Off -d error_reporting=24575 -S 127.0.0.1:8000 -t autonomous/public autonomous/server.php",
     "sitemap": "node scripts/generate-sitemap.mjs",
     "build": "node scripts/sync-faculty.mjs && node scripts/generate-sitemap.mjs && vite build && node scripts/prerender.mjs",
     "build:hostinger": "node scripts/build-hostinger.mjs",

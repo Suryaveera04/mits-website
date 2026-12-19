@@ -1,10 +1,343 @@
 @extends('layouts.app')
 @section('content')
     <!-- HTML Content Add-->
+    <style>
+        .popup-overlay {
+            display: none;
+            position: fixed;
+            inset: 0;
+            background: rgba(0, 0, 0, 0.7);
+            backdrop-filter: blur(6px);
+            z-index: 9999;
+            align-items: center;
+            justify-content: center;
+            animation: fadeIn 0.4s ease;
+        }
 
+        .popup-card {
+            width: 90%;
+            max-width: 650px;
+            background: #fff;
+            border-radius: 18px;
+            overflow: hidden;
+            box-shadow: 0 25px 60px rgba(0, 0, 0, 0.4);
+            animation: slideUp 0.4s ease;
+            position: relative;
+        }
 
+        .popup-card img {
+            width: 100%;
+            display: block;
+        }
+
+        .popup-close {
+            position: absolute;
+            top: 10px;
+            right: 10px;
+            background: rgba(0, 0, 0, 0.6);
+            color: #fff;
+            border: none;
+            font-size: 18px;
+            padding: 6px 10px;
+            cursor: pointer;
+        }
+
+        /* 1. Anchor the carousel to its exact banner width */
+        .banner .owl-carousel,
+        .owl-carousel {
+            position: relative !important;
+            width: 100% !important;
+        }
+
+        /* 2. Stretch Owl Nav across the full banner width */
+        .banner .owl-nav,
+        .owl-carousel .owl-nav {
+            display: block !important;
+            position: absolute !important;
+            top: 50% !important;
+            left: 0 !important;
+            right: 0 !important;
+            width: 100% !important;
+            height: 0 !important;
+            margin: 0 !important;
+            transform: translateY(-50%) !important;
+            pointer-events: none;
+            z-index: 999 !important;
+        }
+
+        /* 3. Style Prev & Next buttons */
+        .banner .owl-nav button.owl-prev,
+        .banner .owl-nav button.owl-next,
+        .owl-carousel .owl-nav button.owl-prev,
+        .owl-carousel .owl-nav button.owl-next {
+            pointer-events: auto !important;
+            position: absolute !important;
+            top: 50% !important;
+            transform: translateY(-50%) !important;
+            width: 42px !important;
+            height: 42px !important;
+            border-radius: 50% !important;
+            background: rgba(148, 15, 15, 0.65) !important;
+            color: #ffffff !important;
+            font-size: 26px !important;
+            line-height: 1 !important;
+            display: flex !important;
+            align-items: center !important;
+            justify-content: center !important;
+            border: 1px solid rgba(255, 255, 255, 0.6) !important;
+            margin: 0 !important;
+            padding: 0 !important;
+            cursor: pointer !important;
+            opacity: 1 !important;
+            visibility: visible !important;
+            transition: background 0.2s ease;
+        }
+
+        .banner .owl-nav button.owl-prev:hover,
+        .banner .owl-nav button.owl-next:hover,
+        .owl-carousel .owl-nav button.owl-prev:hover,
+        .owl-carousel .owl-nav button.owl-next:hover {
+            background: rgba(133, 74, 74, 0.9) !important;
+        }
+
+        /* 4. Lock arrows to the left and right edges of the banner width */
+        .banner .owl-nav button.owl-prev,
+        .owl-carousel .owl-nav button.owl-prev {
+            left: 15px !important;
+            right: auto !important;
+        }
+
+        .banner .owl-nav button.owl-next,
+        .owl-carousel .owl-nav button.owl-next {
+            right: 15px !important;
+            left: auto !important;
+        }
+
+        /* 5. Fallback: Guarantee arrow icons appear even if inner <span>/<i> is empty */
+        .owl-carousel .owl-nav button.owl-prev span,
+        .owl-carousel .owl-nav button.owl-next span {
+            font-size: 28px !important;
+            line-height: 1 !important;
+            color: #ffffff !important;
+            display: inline-block !important;
+        }
+
+        /* 6. Prevent Owl Carousel from hiding arrows when disabled */
+        .owl-carousel .owl-nav.disabled {
+            display: block !important;
+        }
+
+        .welcome-mits {
+            margin-top: 0 !important;
+            padding: 20px 0 30px;
+            box-sizing: border-box;
+        }
+
+        .welcome-row {
+            display: flex !important;
+            flex-wrap: nowrap !important;
+            align-items: stretch;
+            gap: 24px;
+            width: 100%;
+            box-sizing: border-box;
+        }
+
+        .wel-left-container,
+        .wel-left {
+            flex: 0 0 calc(45% - 12px) !important;
+            max-width: calc(45% - 12px) !important;
+            width: calc(45% - 12px) !important;
+            min-width: 0;
+            box-sizing: border-box;
+        }
+
+        .wel-right-container,
+        .wel-right {
+            flex: 0 0 calc(55% - 12px) !important;
+            max-width: calc(55% - 12px) !important;
+            width: calc(55% - 12px) !important;
+            min-width: 0;
+            overflow: hidden;
+            box-sizing: border-box;
+        }
+
+        .wel-right img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            display: block;
+        }
+
+        .wel-left .heading {
+            margin-bottom: 15px;
+        }
+
+        .wel-left .heading span {
+            display: inline-block;
+            font-size: 28px;
+            font-weight: 700;
+            color: #990000;
+            line-height: 1.3;
+        }
+
+        .wel-left .text p {
+            text-align: justify;
+            margin-bottom: 14px;
+            line-height: 1.8;
+            font-size: 13.5px;
+            color: #333;
+        }
+
+        /* Stack cleanly on mobile and tablets */
+        @media (max-width: 991px) {
+            .welcome-row {
+                flex-wrap: wrap !important;
+            }
+
+            .wel-left-container,
+            .wel-left,
+            .wel-right-container,
+            .wel-right {
+                flex: 0 0 100% !important;
+                max-width: 100% !important;
+                width: 100% !important;
+            }
+        }
+
+        /* Ensure the carousel item acts as the positioning boundary */
+        .item {
+            position: relative !important;
+        }
+
+        /* Position directly over the black box at the bottom */
+        .banner-link1 {
+            position: absolute !important;
+            top: auto !important;
+            bottom: 0 !important;
+            left: 12.5% !important;
+            z-index: 99 !important;
+            margin: 0 !important;
+        }
+
+        .banner-link1 a {
+            display: inline-block !important;
+            background-color: #e62e3d !important;
+            color: #ffffff !important;
+            font-size: 26px !important;
+            font-weight: 700 !important;
+            padding: 17px 75px !important;
+            border-radius: 4px !important;
+            text-decoration: none !important;
+            line-height: 1.2 !important;
+        }
+
+        .banner-link1 a:hover {
+            background-color: #c41e2b !important;
+        }
+
+        /* Responsive sizing for smaller screens */
+        @media (max-width: 991px) {
+            .banner-link1 a {
+                font-size: 18px !important;
+                padding: 10px 28px !important;
+            }
+        }
+
+        @media (max-width: 576px) {
+            .banner-link1 a {
+                font-size: 14px !important;
+                padding: 6px 18px !important;
+            }
+        }
+    </style>
+
+    <div id="popup" class="popup-overlay" onclick="closePopup()">
+        <div class="popup-card" onclick="event.stopPropagation()">
+            <button class="popup-close" onclick="closePopup()">&times;</button>
+            <img src="https://www.mits.ac.in/global-rank.jpg" alt="Popup Image">
+        </div>
+    </div>
+
+    <script>
+        window.onload = function () {
+            document.getElementById("popup").style.display = "flex";
+        };
+
+        function closePopup() {
+            document.getElementById("popup").style.display = "none";
+        }
+    </script>
+
+    <!-- Meta Pixel Code -->
+    <script>
+        !function (f, b, e, v, n, t, s) {
+            if (f.fbq) return; n = f.fbq = function () {
+                n.callMethod ?
+                    n.callMethod.apply(n, arguments) : n.queue.push(arguments)
+            };
+            if (!f._fbq) f._fbq = n; n.push = n; n.loaded = !0; n.version = '2.0';
+            n.queue = []; t = b.createElement(e); t.async = !0;
+            t.src = v; s = b.getElementsByTagName(e)[0];
+            s.parentNode.insertBefore(t, s)
+        }(window, document, 'script',
+            'https://connect.facebook.net/en_US/fbevents.js');
+
+        fbq('init', '115841382102834');
+        fbq('track', 'PageView');
+    </script>
+
+    <noscript>
+        <img height="1" width="1" style="display:none"
+            src="https://www.facebook.com/tr?id=115841382102834&ev=PageView&noscript=1" />
+    </noscript>
+    <!-- End Meta Pixel Code -->
+
+    <script type="application/ld+json">
+        {
+            "@context": "https://schema.org",
+            "@type": "CollegeOrUniversity",
+            "name": "MITS Deemed to be University",
+            "url": "{{ url('/') }}",
+            "address": {
+                "@type": "PostalAddress",
+                "addressLocality": "Madanapalle",
+                "addressRegion": "Andhra Pradesh",
+                "addressCountry": "India"
+            }
+        }
+    </script>
+
+    <script>
+        $(window).on('load', function () {
+            var $banner = $(".banner.owl-carousel");
+
+            // 1. Stop the fast timer started by main.js
+            $banner.trigger('stop.owl.autoplay');
+
+            // 2. Restart autoplay with 11-second delay (11000ms) and 1-second speed (1000ms)
+            $banner.trigger('play.owl.autoplay', [11000, 1000]);
+        });
+    </script>
 
     <div class="banner owl-carousel">
+
+        <div class="item" style="position: relative;">
+
+            <picture>
+                <source media="(min-width:767px)"
+                    srcset="https://mits.ac.in/public/uploads/homepage/Website banner 2027.jpeg">
+
+                <source media="(min-width:320px)"
+                    srcset="https://mits.ac.in/public/uploads/homepage/Website banner 2027.jpeg">
+
+                <img src="https://mits.ac.in/public/uploads/homepage/Website banner 2027.jpeg" alt="MITS">
+            </picture>
+
+            <div class="d-flex banner-link1">
+                <a href="https://admission.mits.ac.in/" target="_blank" aria-label="Mits">Apply Now</a>
+            </div>
+
+        </div>
 
         <!--<div class="item">-->
 
@@ -698,18 +1031,15 @@
 
                 <div class="text">
 
-                    <p style="text-align:justify"><span style="font-size:14px"><strong>Madanapalle Institute of Technology
-                                &amp; Science (MITS) was established in 1998 in the scenic and serene surroundings of
-                                Madanapalle. The institute is ideally situated on a spacious 26.17-acre campus in the
-                                Madanapalle&ndash;Anantapur Highway (NH-42), near Angallu, approximately 10 km from
-                                Madanapalle.&nbsp;</strong></span></p>
+                    <p style="text-align:justify"><span style="font-size:14px"><strong>Madanapalle Institute of Technology &amp;
+                                Science (MITS) was established in 1998 in the scenic and serene surroundings of Madanapalle.
+                                The institute is ideally situated on a spacious 26.17-acre campus in the
+                                Madanapalle&ndash;Anantapur Highway (NH-42), near Angallu, approximately 10 km from Madanapalle.
+                                MITS was founded under the Ratakonda Ranga Reddy Educational Academy, under the leadership
+                                of Late Sri N. Krishna Kumar, M.S. (U.S.A.), the then President, and Dr. N. Vijaya Bhaskar
+                                Choudary, Ph.D. the visionary leader of the Academy.</strong></span></p>
 
-                    <p style="text-align:justify"><span style="font-size:14px"><strong>MITS was founded under the Ratakonda
-                                Ranga Reddy Educational Academy, under the leadership of Late Sri N. Krishna Kumar, M.S.
-                                (U.S.A.), the then President, and Dr. N. Vijaya Bhaskar Choudary, Ph.D. the visionary leader
-                                of the Academy.</strong></span></p>
-
-                    <p style="text-align:justify"><span style="font-size:14px"><strong>With 27 years of academic excellence,
+                    <p style="text-align:justify"><span style="font-size:14px"><strong>With 28 years of academic excellence,
                                 MITS has earned NAAC A+ accreditation and NBA recognition for its programs. In recognition
                                 of its quality standards and contributions to higher education, the Government of India has
                                 conferred MITS the status of a Deemed to be University under Section 3 of the UGC Act, 1956.
@@ -723,10 +1053,11 @@
                                 With well-defined strategies and action plans that align with the evolving needs of the
                                 globe, MITS Deemed to be University has set forth its educational Odyssey.</strong></span>
                     </p>
+                    <br>
 
                 </div>
 
-                <a href="about-us" aria-label="Mits" class="readmore">READ MORE <i
+                <a href="{{ url('about-us') }}" aria-label="Mits" class="readmore">READ MORE <i
                         class="fa-solid fa-arrow-right-long"></i></a>
                 <a href="https://www.youtube.com/watch?v=9wWB38Pkkak&t=9s" target="_blank" aria-label="Mits"
                     class="readmore">MITS Campus Video
@@ -735,7 +1066,10 @@
             </div>
 
             <div class="wel-right">
+                <div class="heading mb-3">
 
+                </div>
+                <br><br><br>
                 <img src="https://mits.ac.in/public/uploads/homepage/MITS-Home.jpeg" alt="About Mits">
 
             </div>
@@ -1261,6 +1595,53 @@
                         <div class="heading mb-3">Latest <span>News</span></div>
 
                         <div class="latest-new-sec">
+                            <div class="item d-flex">
+                                <div class="new-img"><img
+                                        src="https://www.mits.ac.in/public/uploads/latestnews/python-2026.JPG"
+                                        alt="MITS News">
+                                </div>
+                                <div class="news-txt new-news-text">
+                                    <h3>
+                                        <p><strong><span style="color:#990000">Workshop
+                                                </span></strong>
+                                        </p>
+                                    </h3>
+                                    <div class="flex">
+                                        <div class="news-date">
+                                            <p style="text-align:justify">The Department of Computer Applications at MITS -
+                                                Deemed to be University,
+                                                organised a one-day workshop on Python Programming in AI &amp; Data Science,
+                                                with Mr. Karthik Vellasamy, Associate General Manager, HCL Technologies,
+                                                Chennai, as the Guest Speaker.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                            <div class="item d-flex">
+                                <div class="new-img"><img
+                                        src="https://www.mits.ac.in/public/uploads/latestnews/compvexa2026.JPG"
+                                        alt="MITS News">
+                                </div>
+                                <div class="news-txt new-news-text">
+                                    <h3>
+                                        <p><strong><span style="color:#990000">COMPVEXA 2K26
+                                                </span></strong>
+                                        </p>
+                                    </h3>
+                                    <div class="flex">
+                                        <div class="news-date">
+                                            <p style="text-align:justify">The Department of Computer Applications at MITS -
+                                                Deemed to be University,
+                                                organized COMPVEXA 2K26, celebrating technology, innovation, and
+                                                learning.The speakers shared insights on emerging technologies, industry
+                                                trends, and career opportunities in AI, Data Analytics, Cybersecurity, and
+                                                Cloud Computing.
+                                            </p>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
                             <div class="item d-flex">
                                 <div class="new-img"><img
                                         src="https://www.mits.ac.in/public/uploads/latestnews/epic2k26.JPG" alt="MITS News">
@@ -6561,13 +6942,13 @@
 
                     <div class="eve-img">
 
-                        <img src="https://mits.ac.in/public/uploads/upcomingevents/inspire2026.JPG" alt="MITS Event">
+                        <img src="https://mits.ac.in/public/uploads/upcomingevents/epics-2026.png" alt="MITS Event">
 
                     </div>
 
                     <div class="eventxt">
 
-                        <h3>INSPIRE-2026</h3>
+                        <h3>EPICS 2K26 2.O</h3>
 
                         <div class="d-flex flex-start event-detail">
 
@@ -6575,7 +6956,7 @@
 
                                 <i class="fa-solid fa-calendar-days"></i>
 
-                                2026-12-07
+                                2026-11-04
 
                             </p>
 
@@ -6592,25 +6973,25 @@
 
                                 <i class="fa-solid fa-location-dot"></i>
 
-                                Madanapalle Institute of Technology & Science
+                                Madanapalle Institute of Technology &amp; Science
 
                             </p>
 
                         </div>
 
-                        <div class="text" style="text-align: justify;"> An International Conference on Sustainable Practices
-                            and Innovations in Research and Engineering "INSPIRE-2026" is being organized by
-                            Department of Computer Science & Engineering - Data Science on 07th & 08th December 2026.
+                        <div class="text" style="text-align: justify;"> A One-Day National Level Technical Symposium &quot;EPICS
+                            2K26 2.O&quot; was organized by Department of Computer Science &amp; Engineering &ndash; (Cyber Security) on
+                            04th November 2026.
                         </div>
 
 
-                        <a href="https://inspire-2026.vercel.app/" target="_blank" class="readmore" aria-label="Mits">READ
+                        <a href="https://mits.ac.in/public/uploads/upcomingevents/epics-2026.pdf" target="_blank" class="readmore" aria-label="Mits">READ
                             MORE <i class="fa-solid fa-arrow-right-long"></i></a>
 
 
 
 
-                        <a href="https://inspire-2026.vercel.app/registration" target="_blank"
+                        <a href="https://mits.ac.in/public/uploads/upcomingevents/epics-2026.pdf" target="_blank"
                             class="readmore register-btn-event" aria-label="Mits">REGISTER NOW <i
                                 class="fa-solid fa-arrow-right-long"></i></a>
 
@@ -6683,13 +7064,13 @@
 
                     <div class="eve-img">
 
-                        <img src="https://mits.ac.in/public/uploads/upcomingevents/insa-aistcrm.JPG" alt="MITS Event">
+                        <img src="https://mits.ac.in/public/uploads/upcomingevents/polysportsfest.JPG" alt="MITS Event">
 
                     </div>
 
                     <div class="eventxt">
 
-                        <h3>Science Academies' Lecture Workshop</h3>
+                        <h3>MITS NATIONAL POLY SPORTS FEST 2027</h3>
 
                         <div class="d-flex flex-start event-detail">
 
@@ -6697,7 +7078,7 @@
 
                                 <i class="fa-solid fa-calendar-days"></i>
 
-                                2026-09-07
+                                2027-01-06
 
                             </p>
 
@@ -6714,26 +7095,25 @@
 
                                 <i class="fa-solid fa-location-dot"></i>
 
-                                Madanapalle Institute of Technology & Science
+                                Madanapalle Institute of Technology &amp; Science
 
                             </p>
 
                         </div>
 
-                        <div class="text" style="text-align: justify;">Science Academies' Lecture Workshop on "A1 and Space
-                            Technologies for Climate and
-                            Resource Monitoring" was organized by Department of CSE - AI and ML from 07th to 08th
-                            September, 2026.
+                        <div class="text" style="text-align: justify;">MITS &ndash; Deemed to be University presents a
+                            National-level inter-collegiate sports meet for Polytechnic students across India, featuring
+                            Cricket and Volleyball for boys, and Throwball and Kho-Kho for girls.
                         </div>
 
 
-                        <a href="https://mits.ac.in/insa-aistcrm" target="_blank" class="readmore" aria-label="Mits">READ
+                        <a href="https://mits.ac.in/public/uploads/upcomingevents/sports fest 2026-2027.pdf" target="_blank" class="readmore" aria-label="Mits">READ
                             MORE <i class="fa-solid fa-arrow-right-long"></i></a>
 
 
 
 
-                        <a href="https://mits.ac.in/insa-aistcrm" target="_blank" class="readmore register-btn-event"
+                        <a href="https://forms.cloud.microsoft/r/isdefh2TVK" target="_blank" class="readmore register-btn-event"
                             aria-label="Mits">REGISTER NOW <i class="fa-solid fa-arrow-right-long"></i></a>
 
                     </div>

@@ -686,7 +686,7 @@
 
                                     <li> <a href="{{url('administration')}}" aria-label="Mits">Administration</a> </li>
 
-                                    <li> <a href="https://mits.ac.in/Board of Governors 2025-26 members Constitution.pdf" target="_blank" aria-label="Mits">BOG</a></li>
+                                    <li> <a href="https://mits.ac.in/Members List-Scan-BoG-Dec-2026.pdf" target="_blank" aria-label="Mits">BOG</a></li>
                                     <li> <a href="https://mits.ac.in/Academic Council 2025-26 Members constitution.pdf" target="_blank" aria-label="Mits">Academic Council</a></li>
 
 
@@ -1060,11 +1060,31 @@ try {
 
                                          <ul class="sub-sub-manu-nav">
 
-                                             @foreach($placementData as $data)
+                                            @if($placementData->isNotEmpty())
+                                                @foreach($placementData as $data)
 
-                                                <li><a href="{{ url('/placement/' . $data->id) }}" aria-label="Mits">{{$data->heading}}</a></li>
+                                                    <li><a href="{{ url('/placement/' . $data->id) }}" aria-label="Mits">{{$data->heading}}</a></li>
 
-                                            @endforeach
+                                                @endforeach
+                                            @else
+                                                <li><a href="{{ url('/placement/21') }}" aria-label="Mits">Placements 2026</a></li>
+                                                <li><a href="{{ url('/placement/20') }}" aria-label="Mits">Placements 2025</a></li>
+                                                <li><a href="{{ url('/placement/19') }}" aria-label="Mits">Placements 2024</a></li>
+                                                <li><a href="{{ url('/placement/17') }}" aria-label="Mits">Placements 2023</a></li>
+                                                <li><a href="{{ url('/placement/15') }}" aria-label="Mits">Placements 2022</a></li>
+                                                <li><a href="{{ url('/placement/14') }}" aria-label="Mits">Placements 2021</a></li>
+                                                <li><a href="{{ url('/placement/13') }}" aria-label="Mits">Placements 2020</a></li>
+                                                <li><a href="{{ url('/placement/12') }}" aria-label="Mits">Placements 2019</a></li>
+                                                <li><a href="{{ url('/placement/11') }}" aria-label="Mits">Placements 2018</a></li>
+                                                <li><a href="{{ url('/placement/10') }}" aria-label="Mits">Placements 2017</a></li>
+                                                <li><a href="{{ url('/placement/9') }}" aria-label="Mits">Placements 2016</a></li>
+                                                <li><a href="{{ url('/placement/8') }}" aria-label="Mits">Placements 2015</a></li>
+                                                <li><a href="{{ url('/placement/7') }}" aria-label="Mits">Placements 2014</a></li>
+                                                <li><a href="{{ url('/placement/6') }}" aria-label="Mits">Placements 2013</a></li>
+                                                <li><a href="{{ url('/placement/5') }}" aria-label="Mits">Placements 2012</a></li>
+                                                <li><a href="{{ url('/placement/4') }}" aria-label="Mits">Placements 2011</a></li>
+                                                <li><a href="{{ url('/placement/3') }}" aria-label="Mits">Placements 2010</a></li>
+                                            @endif
 
                                         </ul>
 

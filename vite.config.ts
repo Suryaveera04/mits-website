@@ -342,6 +342,9 @@ export default defineConfig(({ mode, isSsrBuild }) => {
     host: "::",
     port: 8080,
     hmr: { overlay: false },
+    watch: {
+      ignored: ["**/autonomous/**", "**/dist/**", "**/dist-ssr/**"],
+    },
     proxy: {
       "^/(?:university/)?autonomous": {
         target: "http://127.0.0.1:8000",

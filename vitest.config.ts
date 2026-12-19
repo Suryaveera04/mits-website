@@ -4,6 +4,11 @@ import path from "path";
 
 export default defineConfig({
   plugins: [react()],
+  server: {
+    watch: {
+      ignored: ["**/autonomous/**", "**/dist/**", "**/dist-ssr/**"],
+    },
+  },
   test: {
     environment: "jsdom",
     globals: true,
