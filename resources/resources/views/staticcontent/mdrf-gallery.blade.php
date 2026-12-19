@@ -1,0 +1,107 @@
+@extends('layouts.app3')
+@section('content')
+    <!-- HTML Content Add-->
+
+
+    <style>
+        body {
+            margin: 0;
+            background: #FFFFFF;
+            font-family: Arial, sans-serif;
+        }
+
+        .slider {
+            overflow: hidden;
+            white-space: nowrap;
+            position: relative;
+            background: #fff;
+            border: 1px solid #ccc;
+            padding: 10px 0;
+        }
+
+        .slide-track {
+            display: flex;
+            width: calc(250px * 10 * 2);
+            /* image width * number of images * 2 */
+            animation: scroll 40s linear infinite;
+        }
+
+        .slide {
+            width: 250px;
+            margin: 0 15px;
+            flex-shrink: 0;
+        }
+
+        .slide img {
+            width: 100%;
+            height: 250px;
+            object-fit: cover;
+            border-radius: 10px;
+            box-shadow: 0 2px 6px rgba(0, 0, 0, 0.2);
+        }
+
+        /* Animation for continuous scroll */
+        @keyframes scroll {
+            0% {
+                transform: translateX(0);
+            }
+
+            100% {
+                transform: translateX(calc(-250px * 10));
+            }
+        }
+
+        .slider::before,
+        .slider::after {
+            content: "";
+            position: absolute;
+            top: 0;
+            width: 120px;
+            height: 100%;
+            z-index: 2;
+        }
+
+        .slider::before {
+            left: 0;
+            background: linear-gradient(to right, #fff 0%, transparent 100%);
+        }
+
+        .slider::after {
+            right: 0;
+            background: linear-gradient(to left, #fff 0%, transparent 100%);
+        }
+    </style>
+    <div class="container">
+        <br><br>
+        <div class="heading text-center"> Gallery <span></span> </div>
+
+        <div class="prospects flex mt-5">
+
+            <div class="right">
+                <img src="https://mits.ac.in/public/uploads/event/mdrf-1.jpeg" alt="">
+            </div>
+            <div class="right">
+                <img src="https://mits.ac.in/public/uploads/event/mdrf-2.jpeg" alt="">
+            </div>
+
+            <br><br>
+
+
+
+
+        </div>
+
+
+    </div>
+    </div>
+    </div>
+    </div>
+
+
+    </div>
+    </div>
+
+
+
+
+@endsection

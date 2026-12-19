@@ -1,0 +1,1257 @@
+@extends('layouts.app')
+@section('content')
+<!-- HTML Content Add-->
+<div class="inner-banner">
+    <img src="images/inner-banner.jpg" alt="">
+    <h1>International Relations</h1>
+</div>
+<style>
+    .international-main .inter-details-sec{
+        padding :20px 0px 0px;
+    } 
+    .international-main .gallery-section.tabs-content {
+        padding:0px;
+    }
+    .international-main .sm-heading{
+        margin:0px 0px 5px;
+        font-size:20px;
+    }
+    .international-main .inter-na-sec {
+        /*color: #0f5132;*/
+        /*background-color: #d1e7dd;*/
+        border-color: #badbcc;
+        padding: 10px 5px;
+    }
+    .international-main .academic-table {
+        overflow: auto;
+        padding:0px;
+        margin:0px;
+    }
+    .international-main .international-table {
+        overflow:auto;
+    }
+    .international-main .sub-heading h3 {
+        font-size: 18px;
+        padding: 0px;
+        margin: 0px;
+    }
+    .international-main .bullet {
+        padding-bottom:10px;
+    }
+</style>
+<div class="i-rel international-main">
+        <div class="container">
+            <div class="submenu border-bottom pb-3">
+                <ul class="d-flex flex-start" id="library-tabs">                  
+                    <li>
+                        <a href="javascript:void(0);" data-tab="tab-1" class="active">About us</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);"  data-tab="tab-2">MoU</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-tab="tab-3">Internships / Exchange Programs</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-tab="tab-4">Fellowships</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-tab="tab-5">Global Immersion / Summer / Winter Programs</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-tab="tab-6">Events</a>
+                    </li>
+                    <li>
+                        <a href="javascript:void(0);" data-tab="tab-7">Stanford Initiative</a>
+                    </li>
+                </ul>
+            </div>
+            <!--tab start-->
+            <div class="gallery-section tabs-content active" id="tab-1">
+                <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                        <!--slide start-->
+                        <div class="owl-carousel owl-theme ncc-slide">
+                            <div class="item">
+                                <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="item">
+                               <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div> 
+                        </div>
+                        
+                        <!--slide end-->
+                        <div class="inter-details-sec">
+                            <div class="heading">About <span>Us</span></div>
+                            <div class="text">
+                                <p>MITS's vision is to become a globally recognized academic and research higher education institution. MITS has recruited faculty members with doctoral degrees from reputed foreign universities all around the world. Many of MITS professors also have post-doctoral or industrial experience from abroad. MITS has also hosted faculty from abroad through seminars and conferences. </p><p>
+        
+                                The culture of internationalization comes when we send our students abroad for Internship programs, student exchanges, short-term laboratory research or summer study programs as well as students from Partner Institutions come to our Institute under exchange banner. Students can compete for several types of study-abroad scholarships to support their quest for international experience. MITS International Relations Office is responsible for handling Institution level international affairs including Outbound and Inbound opportunities.</p><p>
+        
+                                MITS focus on sending students abroad for international experience started from 2016 when the 1st batch of students went for University Innovation Fellowship Program of d.school. Hasso Plattner Institute, Stanford University, California, USA. This process further accelerated when 1st batch of 5 students went to Asia University, Taichung, Taiwan for fully-paid full semester internships.</p>
+                            </div>
+                            <div class="relation-vision">
+                                <div class="vision">
+                                    <div class="icon">
+                                        <img src="images/vision-icon.png" alt="">
+                                    </div>
+                                    <h2>Vision</h2>
+                                    <p>To excel in technical education and research in 
+                                        area of Computer Science &amp; Engineering and 
+                                        to provide expert, proficient and Knowledgeable
+                                        individuals with high enthusiasm to meet the 
+                                        Societal challenges</p>
+                                </div>
+                                <div class="mission">
+                                    <div class="icon">
+                                        <img src="images/mission-icon.png" alt="">
+                                    </div>
+                                    <h2>Mission</h2>
+                                    <ul>
+                                        <li>To promote academic collaborations and faculty and student exchange programs with foreign universities and research organizations.</li>
+                                        <li>To handle MoUs of academic collaboration with foreign universities and institutions.</li>
+                                        <li>To facilitate MITS students' internships, scholarships and other opportunities for global exposure.</li>
+                                        <li>To serve as the international contact and assist visiting faculty and foreign students.</li>
+                                        <li>To help international students with their life in India and Madanapalle (including admission information, academic, and psychological counselling)</li>
+                                    </ul>
+                                </div>
+                            </div>
+                           
+        
+                            <div class="sm-heading">Short-term Objectives</div>
+                            <ul class="bullet">
+                                <li>
+                                    Encourage MITS faculty members and students to avail global opportunities.
+                                </li>
+                                <li>Setup efficient service for international communication.</li>
+                                <li> Encourage outstanding students and provide increased opportunities to participate in internship &amp; scholarship programs of  .....top ranked Institutions like NTU- India Connect Program, USC Viterbi Scholarship (University of Southern California) , S N Bose .....Scholars program (Fulbright), Globalink Research Internship- Canada etc</li>
+                            </ul>
+                            <div class="sm-heading">Long-term Objectives</div>
+                            <ul class="bullet">
+                                <li>To establish MITS name in the international horizons. </li>
+                                <li>To advance MITS academic reputation internationally</li>
+                            </ul>
+                            <div class="sm-heading">International Relations Office:</div>
+                            <div class="text">
+                                Dr. S. Narayanan is the Advisor- International Relations Office, under whose guidance the IRO operates. IRO of Madanapalle Institute of Technology &amp; Science is headed by Dr. Sremmant Basu, Dean of Administrations &amp; International Relations &amp; Administration, supported by Mrs. U. Vijaya Lakshmi, Coordinator International Relations &amp; professional Counsellor and Mr. M. Manjunath, Office Assistant. All the departments have international coordinators and country specific coordinators as well.
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-bar col-4">
+                        <h2 class="bg-red">Contact us </h2>
+                        <div class="boxr">
+                            <h3>Dean - Administration &amp; International Relations</h3>
+                            <h4>Dr. Sremmant Basu</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr withouticon">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <ul>
+                                <li class="border-bottom">
+                                    <h4>Dr. Swapneel Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, Civil Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Ms. V. Nirupa,</h4>
+                                    <p>Asst. Professor, CSE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr.A.Vishnu Priya,</h4>
+                                    <p>Assoc. Professor,CST Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, ECE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                    <p>Asst. Professor, EEE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. R. Prithivirajan,</h4>
+                                    <p>Sr. Asst. Professor, Mechanical Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. K. Srinivasa Krishna,</h4>
+                                    <p>Asst. Professor, <br> Masters of Business Management</p>
+                                </li>
+                                <li class="">
+                                    <h4>Dr. M. Saravanamuthu,</h4>
+                                    <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                </li>
+                            </ul>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-section tabs-content" id="tab-2">
+                <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                            <div class="heading">MOU</span></div>
+                            <div class="dec-content">
+                                <div class="text">Madanapalle Institute of Technology & Science has MoUs with the following Institutions in different countries. :</div>
+                                <div class="sm-heading">European Universities</div>
+                                <ul class="bullet">
+                                    <li>
+                                        <a href="">European Universities</a>
+                                    </li>
+                                </ul>
+                           
+                                <div class="sm-heading">Taiwan Universities</div>
+                                    <ul class="bullet">
+                                        <li>
+                                            Providence University
+                                        </li>
+                                    </ul>
+                                <div class="sm-heading">Germany Universities</div>
+                                    <ul class="bullet">
+                                        <li>
+                                            Providence University
+                                        </li>
+                                    </ul>
+                                <div class="text">Fruitful discussions are going on with the following Universities in Japan for B. Tech Internship & M S Programme.</div>        
+                                <div class="sm-heading">Japan Universities</div>
+                                    <ul class="bullet">
+                                        <li>
+                                            Providence University
+                                        </li>
+                                    </ul>
+                               
+                            </div>
+        
+                           
+                        </div>
+                    <div class="right-bar col-4">
+                            <h2 class="bg-red">Contact us </h2>
+                            <div class="boxr">
+                                <h3>Dean - Administration &amp; International Relations</h3>
+                                <h4>Dr. Sremmant Basu</h4>                      
+                                <ul>
+                                    <li class="d-flex flex-start border-bottom">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <p>
+                                            <span>Address : </span>
+                                            Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                        </p>
+                                    </li>
+                                    <li class="d-flex flex-start border-bottom">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <p>
+                                            <span>Phone :  </span>
+                                            +91-8571-280255; 280706
+                                        </p>
+                                    </li>
+                                    <li class="d-flex flex-start">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <p>
+                                            <span>E Mail :   </span>
+                                            dean-administration@mits.ac.in
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div>
+        
+                            <div class="boxr">
+                                <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                                <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                                <ul>
+                                    <li class="d-flex flex-start border-bottom">
+                                        <i class="fa-solid fa-location-dot"></i>
+                                        <p>
+                                            <span>Address : </span>
+                                            Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                        </p>
+                                    </li>
+                                    <li class="d-flex flex-start border-bottom">
+                                        <i class="fa-solid fa-phone"></i>
+                                        <p>
+                                            <span>Phone :  </span>
+                                            +91-8571-280255; 280706
+                                        </p>
+                                    </li>
+                                    <li class="d-flex flex-start">
+                                        <i class="fa-solid fa-envelope"></i>
+                                        <p>
+                                            <span>E Mail :   </span>
+                                            dean-administration@mits.ac.in
+                                        </p>
+                                    </li>
+                                </ul>
+                            </div>
+        
+                            <div class="boxr withouticon">
+                                <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                                <ul>
+                                    <li class="border-bottom">
+                                        <h4>Dr. Swapneel Jaiswal,</h4>
+                                        <p>Sr. Asst. Professor, Civil Department</p>
+                                    </li>
+                                    <li class="border-bottom">
+                                        <h4>Ms. V. Nirupa,</h4>
+                                        <p>Asst. Professor, CSE Department</p>
+                                    </li>
+                                    <li class="border-bottom">
+                                        <h4>Dr.A.Vishnu Priya,</h4>
+                                        <p>Assoc. Professor,CST Department</p>
+                                    </li>
+                                    <li class="border-bottom">
+                                        <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                        <p>Sr. Asst. Professor, ECE Department</p>
+                                    </li>
+                                    <li class="border-bottom">
+                                        <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                        <p>Asst. Professor, EEE Department</p>
+                                    </li>
+                                    <li class="border-bottom">
+                                        <h4>Dr. R. Prithivirajan,</h4>
+                                        <p>Sr. Asst. Professor, Mechanical Department</p>
+                                    </li>
+                                    <li class="border-bottom">
+                                        <h4>Dr. K. Srinivasa Krishna,</h4>
+                                        <p>Asst. Professor, <br> Masters of Business Management</p>
+                                    </li>
+                                    <li class="">
+                                        <h4>Dr. M. Saravanamuthu,</h4>
+                                        <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                    </li>
+                                </ul>
+                            </div>
+                           
+                        </div>
+                </div>
+            </div>
+            <div class="gallery-section tabs-content" id="tab-3">
+                <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                        <!--slide start-->
+                        <div class="owl-carousel owl-theme ncc-slide">
+                            <div class="item">
+                                <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="item">
+                               <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div> 
+                        </div>
+                        <!--slide end-->
+                        
+                        <div class="inter-na-sec ">
+                             <div class="subheading">2021-22 Research Internship</div>
+                                    <p>Nanyang Technological University (NTU)- Singapore- India Connect program (from 3rd August to 31st December 2021)</p>
+                            <div class="academic-table">
+                                   
+                                    <table class="table">
+                                        <tbody>
+                                                <tr>
+                                                    <th>S.No</th>
+                                                    <th>Name of the Studentr</th>
+                                                    <th>Department & Year</th>
+                                                    <th>Roll No</th>
+                                                    
+                                                </tr>
+                                                <tr>
+                                                    <td style="text-align:center">1</td>
+                                                    <td style="text-align:center">Dr. N. Subramanyam</td>
+                                                    <td style="text-align:center">Lr From. </td>
+                                                    <td style="text-align:center">213214214 </td>
+                                                    
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                </div>
+                            <div class="subheading">Taiwan</div>
+                                    <p>Asia University – First Batch (2017-18)</p>
+                            <div class="academic-table">
+                                <table class="table">
+                                        <tbody>
+                                                <tr>
+                                                    <th>S.No</th>
+                                                    <th>Name of the Studentr</th>
+                                                    <th>Department & Year</th>
+                                                </tr>
+                                                <tr>
+                                                    <td style="text-align:center">1</td>
+                                                    <td style="text-align:center">Dr. N. Subramanyam</td>
+                                                    <td style="text-align:center">Lr From. </td>
+                                                </tr>
+                                            </tbody>
+                                        </table>
+                                </div>
+                        </div>
+                    </div>
+                    <div class="right-bar col-4">
+                        <h2 class="bg-red">Contact us </h2>
+                        <div class="boxr">
+                            <h3>Dean - Administration &amp; International Relations</h3>
+                            <h4>Dr. Sremmant Basu</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr withouticon">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <ul>
+                                <li class="border-bottom">
+                                    <h4>Dr. Swapneel Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, Civil Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Ms. V. Nirupa,</h4>
+                                    <p>Asst. Professor, CSE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr.A.Vishnu Priya,</h4>
+                                    <p>Assoc. Professor,CST Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, ECE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                    <p>Asst. Professor, EEE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. R. Prithivirajan,</h4>
+                                    <p>Sr. Asst. Professor, Mechanical Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. K. Srinivasa Krishna,</h4>
+                                    <p>Asst. Professor, <br> Masters of Business Management</p>
+                                </li>
+                                <li class="">
+                                    <h4>Dr. M. Saravanamuthu,</h4>
+                                    <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                </li>
+                            </ul>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-section tabs-content" id="tab-4">
+                 <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                       <!--slide start-->
+                        <div class="owl-carousel owl-theme ncc-slide">
+                            <div class="item">
+                                <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="item">
+                               <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div> 
+                        </div>
+                        <!--slide end-->
+                        
+                        <div class="inter-na-sec">
+                            <div class="heading">About UIF</div> 
+                            <div class="text">The University Innovation Fellows program empowers students to become agents of change at their schools. The Fellows are a global community of students leading a movement to ensure that all students gain the necessary attitudes, skills and knowledge required to compete in the economy of the future. These student leaders from schools around the world create new opportunities that help their peers develop an entrepreneurial mindset, build creative confidence, seize opportunities, define problems and address global challenges.</div>
+                            <div class="text">The University Innovation Fellows program empowers students to become agents of change at their schools. The Fellows are a global community of students leading a movement to ensure that all students gain the necessary attitudes, skills and knowledge required to compete in the economy of the future. These student leaders from schools around the world create new opportunities that help their peers develop an entrepreneurial mindset, build creative confidence, seize opportunities, define problems and address global challenges.</div>
+                            <div class="text">The University Innovation Fellows program empowers students to become agents of change at their schools. The Fellows are a global community of students leading a movement to ensure that all students gain the necessary attitudes, skills and knowledge required to compete in the economy of the future. These student leaders from schools around the world create new opportunities that help their peers develop an entrepreneurial mindset, build creative confidence, seize opportunities, define problems and address global challenges.</div>
+                            
+                            <div class="subheading">Fellows Details</div>
+                            <p>Fall 2022 (Faculty Champion Faculty Champions Dr. Balaji Ramanujam, Mrs. Kusuma & Mrs. Vijaya Lakshmi Udayagiri)</p>
+                            <div class="academic-table">
+                                <table>
+                                    <tbody>
+                                        <tr>
+                                            <th>S.No</th>
+                                            <th>Name of the Studentr</th>
+                                            <th>Department & Year</th>
+                                            <th>Roll No</th>
+                                            <th>Wiki-Link</th>
+                                        </tr>
+                                        <tr>
+                                            <td style="text-align:center">1</td>
+                                            <td style="text-align:center">Dr. N. Subramanyam</td>
+                                            <td style="text-align:center">Lr From. </td>
+                                            <td style="text-align:center">213214214 </td>
+                                            <td style="text-align:center">1 years</td>
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-bar col-4">
+                        <h2 class="bg-red">Contact us </h2>
+                        <div class="boxr">
+                            <h3>Dean - Administration &amp; International Relations</h3>
+                            <h4>Dr. Sremmant Basu</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr withouticon">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <ul>
+                                <li class="border-bottom">
+                                    <h4>Dr. Swapneel Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, Civil Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Ms. V. Nirupa,</h4>
+                                    <p>Asst. Professor, CSE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr.A.Vishnu Priya,</h4>
+                                    <p>Assoc. Professor,CST Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, ECE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                    <p>Asst. Professor, EEE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. R. Prithivirajan,</h4>
+                                    <p>Sr. Asst. Professor, Mechanical Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. K. Srinivasa Krishna,</h4>
+                                    <p>Asst. Professor, <br> Masters of Business Management</p>
+                                </li>
+                                <li class="">
+                                    <h4>Dr. M. Saravanamuthu,</h4>
+                                    <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                </li>
+                            </ul>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-section tabs-content" id="tab-5">
+                 <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                        <!--slide start-->
+                        <div class="owl-carousel owl-theme ncc-slide">
+                            <div class="item">
+                                <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="item">
+                               <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div> 
+                        </div>
+                        <!--slide end-->
+                        
+                        <div class="inter-na-sec winter-pro">
+                            <div class="sub-heading text-center">
+                                <h3>2022- SUMMER PROGRAM- ASIA UNIVERSITY- TAIWAN ONLINE PROGRAM 1ST AUGUST 2022 TO 24TH AUGUST 2022(ongoing)</h3>
+                            </div>
+                            <div class="international-table">
+                                <table class="table">
+                                    <thead class="thead-dark">
+                                        <tr>                    
+                                            <th>S.NO</th>
+                                            <th>Name</th>
+                                            <th>Department</th>
+                                            <th>Roll No</th>
+                                            <th>Program</th>
+                                        </tr>
+                                    </thead>
+                                    <tbody>
+                                        <tr>
+                                            <td>1</td>
+                                            <td>A GIRISH</td>
+                                            <td>MBA</td>   
+                                            <td>21691E0030</td>
+                                            <td>AI Application in Management</td>                    
+                                        </tr>
+                                    </tbody>
+                                </table>
+                            </div>
+                            <div class="sub-heading">
+                                <h3>Global Immersion Program for Indian Students and Teachers, 2018-19</h3>
+                            </div>
+                            <h3>Sponsored by: Providence University (PU), Taiwan</h3>
+                            <p>Sponsored by: Providence University (PU), Taiwan</p>
+                            <div class="program-list">
+                                <ul>
+                                    <li>Name of the ILMS Software : Soul (Software for University Libraries)</li>
+                                    <li>Nature of Automation (fully or partially) : Fully</li>
+                                    
+                                </ul>  
+                            </div>
+                            <div class="sub-heading text-center">
+                                <h3>Student Participants</h3>
+                            </div> 
+                            <div class="international-table">
+                                <table class="table">
+                                <thead class="thead-dark">
+                                    <tr>                    
+                                        <th>S.NO</th>
+                                        <th>Name of the Student</th>
+                                        <th>Department</th>
+                                        <th>Roll No</th>
+                                         
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>A GIRISH</td>
+                                        <td>MBA</td>   
+                                        <td>21691E0030</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="sub-heading text-center">
+                                <h3>5 faculty members attended the Programme on :</h3>
+                                 
+                            </div>
+                            <div class="program-list">
+                                    <ul>
+                                        <li>Name of the ILMS Software : Soul (Software for University Libraries)</li>
+                                        <li>Nature of Automation (fully or partially) : Fully</li>
+                                        
+                                    </ul>  
+                                </div>
+                            <div class="international-table">        
+                              <table class="table">
+                                <thead class="thead-dark">
+                                    <tr>                    
+                                        <th>S.NO</th>
+                                        <th>Name of the Faculty</th>
+                                        <th>Department</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>A GIRISH</td>
+                                        <td>MBA</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="sub-heading ">
+                                <h3>China</h3>
+                                <h3>Asia Pacific Innovation Academy</h3>
+                            </div>
+                            <div class="text">The 2018 Asia Pacific Innovation Academy (APIA) International Innovation Accelerator Program is the world's largest international innovation accelerator project jointly organized by Chinachem Foundation and the European Innovation Institute. The Innovation Academy has become a recognized leader in tech entrepreneurship education. This program is a non-profit, educational program developed through joint partnerships with professionals from the world’s top institutions; Stanford University, U.C. Berkeley, and Google.</div>    
+                            <div class="sub-heading ">
+                                <h3>Details of Program</h3>
+                                 
+                            </div>
+                            <div class="text">
+                                <p>Asia Pacific Innovation Academy</p>
+                                <p>Asia Pacific Innovation Academy</p>
+                            </div>
+                            <div class="sub-heading  ">
+                                <h3>Details of the Programme</h3></div>
+                            <div class="program-list">
+                                    <ul>
+                                        <li>Name of the ILMS Software : Soul (Software for University Libraries)</li>
+                                        <li>Nature of Automation (fully or partially) : Fully</li>
+                                        
+                                    </ul>  
+                                </div>
+                            <div class="sub-heading">
+                                <h3>Details of the Programme</h3></div>
+                            <div class="international-table">    
+                            <table class="table">
+                                <thead class="thead-dark">
+                                    <tr>                    
+                                        <th>S.NO</th>
+                                        <th>Name of the Student</th>
+                                        <th>Dept & Year</th>
+                                        <th>Roll No</th>
+                                        <th>Designation at APIA</th>
+                                    </tr>
+                                </thead>
+                                <tbody>
+                                    <tr>
+                                        <td>1</td>
+                                        <td>Arjun Chakravarthi P</td>
+                                        <td>ECE 2015-19</td>
+                                        <td>15691A04N8</td>
+                                        <td>CDO at Gotch’ya, APIA Delegate at European Innovation Academy.</td>
+                                    </tr>
+                                </tbody>
+                            </table>
+                            </div>
+                            <div class="text">From MITS, Sucharitha's team got selected in top 5 among 42 teams in APIA International Innovation Accelerator Program. And her team was awarded with Business Mentoring over a 3 months period by HAG Consulting.</div>
+                        </div>
+                    </div>
+                    <div class="right-bar col-4">
+                        <h2 class="bg-red">Contact us </h2>
+                        <div class="boxr">
+                            <h3>Dean - Administration &amp; International Relations</h3>
+                            <h4>Dr. Sremmant Basu</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr withouticon">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <ul>
+                                <li class="border-bottom">
+                                    <h4>Dr. Swapneel Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, Civil Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Ms. V. Nirupa,</h4>
+                                    <p>Asst. Professor, CSE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr.A.Vishnu Priya,</h4>
+                                    <p>Assoc. Professor,CST Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, ECE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                    <p>Asst. Professor, EEE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. R. Prithivirajan,</h4>
+                                    <p>Sr. Asst. Professor, Mechanical Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. K. Srinivasa Krishna,</h4>
+                                    <p>Asst. Professor, <br> Masters of Business Management</p>
+                                </li>
+                                <li class="">
+                                    <h4>Dr. M. Saravanamuthu,</h4>
+                                    <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                </li>
+                            </ul>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-section tabs-content" id="tab-6">
+                 <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                        <!--slide start-->
+                        <div class="owl-carousel owl-theme ncc-slide">
+                            <div class="item">
+                                <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="item">
+                               <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div> 
+                        </div>
+                        <!--slide end-->
+                        
+                        <div class="inter-na-sec inter-event">
+                            <div class="sub-heading">
+                                <h3>International Delegates:</h3>
+                            </div>  
+                            <div class="text">A Virtual Session by Dr. Vladimir Kulish - Visiting Professor of Czech Technical University, Czech Republic- Europe. He enlightened the students of Management Studies Department on the topic," Opportunities in Europe." The event had happened in MITS Auditorium on 04-08-2020</div>
+                            <div class="text">A Virtual Session by Dr. Vladimir Kulish - Visiting Professor of Czech Technical University, Czech Republic- Europe. He enlightened the students of Management Studies Department on the topic," Opportunities in Europe." The event had happened in MITS Auditorium on 04-08-2020</div>
+                            
+                             <div class="sub-heading">
+                                <h3>IRAW Workshop ( 16-06-2022 to 18-06-2022- 3 days)</h3>
+                            </div>  
+                            <div class="text">A Virtual Session by Dr. Vladimir Kulish - Visiting Professor of Czech Technical University, Czech Republic- Europe. He enlightened the students of Management Studies Department on the topic," Opportunities in Europe." The event had happened in MITS Auditorium on 04-08-2020</div>
+                            <div class="text">A Virtual Session by Dr. Vladimir Kulish - Visiting Professor of Czech Technical University, Czech Republic- Europe. He enlightened the students of Management Studies Department on the topic," Opportunities in Europe." The event had happened in MITS Auditorium on 04-08-2020</div>
+                        </div>
+                    </div>
+                    <div class="right-bar col-4">
+                        <h2 class="bg-red">Contact us </h2>
+                        <div class="boxr">
+                            <h3>Dean - Administration &amp; International Relations</h3>
+                            <h4>Dr. Sremmant Basu</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr withouticon">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <ul>
+                                <li class="border-bottom">
+                                    <h4>Dr. Swapneel Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, Civil Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Ms. V. Nirupa,</h4>
+                                    <p>Asst. Professor, CSE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr.A.Vishnu Priya,</h4>
+                                    <p>Assoc. Professor,CST Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, ECE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                    <p>Asst. Professor, EEE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. R. Prithivirajan,</h4>
+                                    <p>Sr. Asst. Professor, Mechanical Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. K. Srinivasa Krishna,</h4>
+                                    <p>Asst. Professor, <br> Masters of Business Management</p>
+                                </li>
+                                <li class="">
+                                    <h4>Dr. M. Saravanamuthu,</h4>
+                                    <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                </li>
+                            </ul>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <div class="gallery-section tabs-content" id="tab-7">
+                 <div class="flex row mt-3">
+                    <div class="left-bar col-8">
+                        <!--slide start-->
+                        <div class="owl-carousel owl-theme ncc-slide">
+                            <div class="item">
+                                <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div>
+                            
+                            <div class="item">
+                               <div class="slied-details">
+                                    <img width="100%" src="https://mits.ac.in/assets/images/DSC_9960-min.jpg">
+                                </div>
+                            </div> 
+                        </div>
+                        <!--slide end-->
+                        
+                        <div class="inter-na-sec inter-event">
+                            <div class="sub-heading text-center">
+                                <h3>The First International Research Awareness Workshop (IRAW)
+                                    A Pathway for New Innovations in MITS
+                                    (16-06-2022 to 18-06-2022 3 days)
+                                </h3>
+                            </div>  
+                            <div class="text">A Virtual Session by Dr. Vladimir Kulish - Visiting Professor of Czech Technical University, Czech Republic- Europe. He enlightened the students of Management Studies Department on the topic," Opportunities in Europe." The event had happened in MITS Auditorium on 04-08-2020</div>
+                             
+                            <div class="sub-heading">
+                                <h3>The distinguished scientists:</h3>
+                            </div>  
+                            <div class="text">A Virtual Session by Dr. Vladimir Kulish - Visiting Professor of Czech Technical University, Czech Republic- Europe. He enlightened the students of Management Studies Department on the topic," Opportunities in Europe." The event had happened in MITS Auditorium on 04-08-2020</div>
+                            <div class="program-list">
+                                <ul>
+                                    <li>Name of the ILMS Software : Soul (Software for University Libraries)</li>
+                                    <li>Nature of Automation (fully or partially) : Fully</li>
+                                    <li>Version : 2.0.0.11</li>
+                                    <li>Year of Automation : 2013</li>
+                                    <li>Name of the Digital Library Software : GDLC</li>
+                                    <li>Remote Access : J – Gate Federated Search Engine</li>
+                                    <li>Anti-Plagiarism : Urkund</li>
+                                    <li>National Digital Library : Yes</li>
+                                    <li>Swayam : Yes</li>
+                                </ul>  
+                            </div>
+                            <div class="sub-heading">
+                                <h3>The objectives of the Workshop are:</h3>
+                            </div> 
+                            <div class="program-list">
+                                <ul>
+                                    <li>Name of the ILMS Software : Soul (Software for University Libraries)</li>
+                                    <li>Nature of Automation (fully or partially) : Fully</li>
+                                    <li>Version : 2.0.0.11</li>
+                                    <li>Year of Automation : 2013</li>
+                                    <li>Name of the Digital Library Software : GDLC</li>
+                                    <li>Remote Access : J – Gate Federated Search Engine</li>
+                                    <li>Anti-Plagiarism : Urkund</li>
+                                    <li>National Digital Library : Yes</li>
+                                    <li>Swayam : Yes</li>
+                                </ul>  
+                            </div>
+                            <div class="text">The First International Research Awareness Workshop (IRAW) was held in MITS from 16-06-2022 to 18-06-2022 for 3 days. The inaugural session has started at 9.00 AM as per the schedule. At the outset there was a cordial welcome note by Dr. C. Yuvaraj, the Principal of MITS. The Guest of Honour of the event was Dr. Venkat Ratnam (Shanti Swarup Bhatnagar Awardee) Senior Scientist, Head National Atmospheric Research Laboratory (NARL), Tirupati. Hon’ble Academic Council Member Mr. Sisir Koppaka and Executive Director Ms. Keerthi Nadella extended a warm welcome to all the distinguished guests. The dignitaries on the dais were Dr. C. Yuvaraj Principal MITS, Dr Venkat Ratnam Senior Scientist, Head National Atmospheric Research Laboratory (NARL), Tirupati, Prof. Eswar Sunkara Senior Researcher- Pusan National University- Korea, Dr. Priyadarshanam from Indian Institute of Space Science and Technology (IIST)-Tiruvanantapuram, Dr. Harsha Simha M. S from Indian Institute of Space Science and Technology (IIST)-Tiruvanantapuram, Dr Raghavendra Ashrit ,Scientist- F National Centre for Medium Range Weather Forecasting (NCMRWF), Ministry of Earth Sciences (MoES), Dr. Niranjan Kumar Kondapalli -Scientist 'D' Centre for Medium Range Weather Forecasting (NCMRWF) Ministry of Earth Sciences MoES), Mr. Sisir Koppaka, hon’ble Academic Council Member and Executive Director Ms. Keerthi Nadella. It was a ceremonious inaugural session, with a prayer and lighting up of the lamp.</div>
+                            <div class="sub-heading">
+                                <h3>Reports</h3>
+                            </div> 
+                            <div class="program-list">
+                                <ul>
+                                    <li>Name of the ILMS Software : Soul (Software for University Libraries)</li>
+                                    
+                                </ul>  
+                            </div>
+                        </div>
+                    </div>
+                    <div class="right-bar col-4">
+                        <h2 class="bg-red">Contact us </h2>
+                        <div class="boxr">
+                            <h3>Dean - Administration &amp; International Relations</h3>
+                            <h4>Dr. Sremmant Basu</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <h4>Mrs. U. Vijaya Lakshmi</h4>                      
+                            <ul>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-location-dot"></i>
+                                    <p>
+                                        <span>Address : </span>
+                                        Madanapalle Institute of Technology &amp; Science Post Box No: 14, Kadiri Road, Angallu
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start border-bottom">
+                                    <i class="fa-solid fa-phone"></i>
+                                    <p>
+                                        <span>Phone :  </span>
+                                        +91-8571-280255; 280706
+                                    </p>
+                                </li>
+                                <li class="d-flex flex-start">
+                                    <i class="fa-solid fa-envelope"></i>
+                                    <p>
+                                        <span>E Mail :   </span>
+                                        dean-administration@mits.ac.in
+                                    </p>
+                                </li>
+                            </ul>
+                        </div>
+    
+                        <div class="boxr withouticon">
+                            <h3>International Relations Coordinator &amp; Students' Counsellor</h3>
+                            <ul>
+                                <li class="border-bottom">
+                                    <h4>Dr. Swapneel Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, Civil Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Ms. V. Nirupa,</h4>
+                                    <p>Asst. Professor, CSE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr.A.Vishnu Priya,</h4>
+                                    <p>Assoc. Professor,CST Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Ritesh Kumar Jaiswal,</h4>
+                                    <p>Sr. Asst. Professor, ECE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. Parth Sarathi Panigrahy,</h4>
+                                    <p>Asst. Professor, EEE Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. R. Prithivirajan,</h4>
+                               <p>Sr. Asst. Professor, Mechanical Department</p>
+                                </li>
+                                <li class="border-bottom">
+                                    <h4>Dr. K. Srinivasa Krishna,</h4>
+                                    <p>Asst. Professor, <br> Masters of Business Management</p>
+                                </li>
+                                <li class="">
+                                    <h4>Dr. M. Saravanamuthu,</h4>
+                                    <p>Asst. Professor, <br> Masters of Computer Applications</p>
+                                </li>
+                            </ul>
+                        </div>
+                       
+                    </div>
+                </div>
+            </div>
+            <!-- tab end-->
+        </div>
+    </div>
+
+
+@endsection 

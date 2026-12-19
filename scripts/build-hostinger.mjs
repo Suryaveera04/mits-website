@@ -62,6 +62,9 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteBase /
 
+  # Pass /autonomous Laravel sub-application through to public_html/autonomous/
+  RewriteRule ^autonomous(/.*)?$ - [L,NC]
+
   # Legacy path 301 redirects
   RewriteRule ^about-us/?$ /about [R=301,L,NC]
   RewriteRule ^placement/?$ /placements [R=301,L,NC]

@@ -1,0 +1,37 @@
+DirectoryIndex index.php index.html
+
+<IfModule mod_rewrite.c>
+    <IfModule mod_negotiation.c>
+        Options -MultiViews -Indexes
+    </IfModule>
+
+    RewriteEngine On
+
+    # Compatibility: if legacy views/DB request /public/... (at root or under /autonomous/public/...), serve from current public/ folder
+    RewriteCond %{REQUEST_URI} /public/ [NC]
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteRule ^public/(.*)$ $1 [L,NC]
+
+    # Fallback: serve missing uploads/banners and legacy assets/ from mits.ac.in if not present locally
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^(uploads|public/uploads)/(.*)$ https://mits.ac.in/public/uploads/$2 [R=302,L,NC]
+
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^(?:.+/)?assets/(.*)$ https://mits.ac.in/assets/$1 [R=302,L,NC]
+
+    # Handle Authorization Header
+    RewriteCond %{HTTP:Authorization} .
+    RewriteRule .* - [E=HTTP_AUTHORIZATION:%{HTTP:Authorization}]
+
+    # Redirect Trailing Slashes If Not A Folder (skip subfolder root /autonomous/ to avoid mod_dir loop)
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_URI} !^/autonomous/$ [NC]
+    RewriteCond %{REQUEST_URI} (.+)/$
+    RewriteRule ^ %1 [L,R=301]
+
+    # Send Requests To Front Controller...
+    RewriteCond %{REQUEST_FILENAME} !-d
+    RewriteCond %{REQUEST_FILENAME} !-f
+    RewriteRule ^ index.php [L]
+</IfModule>

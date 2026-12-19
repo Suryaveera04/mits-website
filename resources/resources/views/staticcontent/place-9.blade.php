@@ -1,0 +1,217 @@
+ @extends('layouts.app')
+@section('content')
+<!-- HTML Content Add-->
+    <div class="inner-banner">
+        <img src="images/inner-banner.jpg" alt="">
+        <h1>Campus Placements 2009-Statistics</h1>
+    </div>
+
+    <div class="placement-sec">
+        <div class="container">
+            <div class="faculty-table">
+                <table  class="table-striped">						     
+                 
+<tr>
+<th>COMPANY/BRANCH</th>
+<th>ECE</th>
+<th>CSE</th>
+<th>EEE</th>
+<th>MECH</th>
+<th>BT</th>
+<th>MCA</th>
+<th>MBA</th>
+<th>TOTAL</th>
+</tr>
+<tr>
+<td>INFOSYS</td>
+<td>2</td>
+<td>2</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+</tr>
+<tr>
+<td>ADITYA SAI</td>
+<td>0</td>
+<td>6</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+</tr>
+<tr>
+<td>WIPRO</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>SATYAM</td>
+<td>12</td>
+<td>9</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>26</td>
+</tr>
+<tr>
+<td>KEANE</td>
+<td>8</td>
+<td>6</td>
+<td>3</td>
+<td>1</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>22</td>
+</tr>
+<tr>
+<td>TCS</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>SHRIRAM VALUE SERVICES</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>AMARARAJA BATTERIES</td>
+<td>0</td>
+<td>0</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>6</td>
+</tr>
+<tr>
+<td>ASSURGENT</td>
+<td>7</td>
+<td>3</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+<td>20</td>
+</tr>
+<tr>
+<td>TARAS TECHNOLOGIES</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>L&amp;T INFOTECH</td>
+<td>1</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>KPIT CUMMINS</td>
+<td>0</td>
+<td>4</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>SYNTEL</td>
+<td>0</td>
+<td>1</td>
+<td>5</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>MPHASIS</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>NEO SOFT</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>IRELIANCE LIFE INSURANCE</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>18</td>
+<td>18</td>
+</tr>
+<tr>
+<td>Grand Total</td>
+<td>33</td>
+<td>36</td>
+<td>40</td>
+<td>1</td>
+<td>5</td>
+<td>11</td>
+<td>19</td>
+<td>145</td>
+</tr>
+            </table>
+            </div>
+        </div>
+    </div>
+
+@endsection 

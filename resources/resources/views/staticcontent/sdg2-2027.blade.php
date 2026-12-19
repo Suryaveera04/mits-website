@@ -1,0 +1,248 @@
+@extends('layouts.app')
+@section('content')
+    <!-- HTML Content Add-->
+    <div class="inner-banner">
+
+        <img src="https://mits.ac.in/public/uploads/wec/1d27e3693e2f1bda0c067535420b9ce4.jpg" alt="">
+
+        <h1>SDG 2: Zero Hunger</h1>
+
+    </div>
+    <h3><img src="https://mits.ac.in/public/uploads/courses/E-WEB-Goal-02.png" style="float:right" /></h3>
+
+    <div class="cell-section cse-section">
+
+        <div class="container">
+
+
+            <div class="left">
+
+                <div class="subheading"></div>
+
+
+
+                <div class="">
+
+                    <div class="heading">
+                        <div class="subheading">
+                            <div class="program-list">
+
+
+                                <h3><strong>SDG 2 : <span>Zero Hunger</span></strong></h3>
+                                <h7>END HUNGER, ACHIEVE FOOD SECURITY AND IMPROVED NUTRITION AND PROMOTE SUSTAINABLE
+                                    AGRICULTURE</h7><br>
+                                <br>
+
+                                <p style="text-align:justify">Hunger is the leading cause of death in the world. Our planet
+                                    has provided us with tremendous resources, but unequal access and inefficient handling
+                                    leaves millions of people malnourished. If we promote sustainable agriculture with
+                                    modern technologies and fair distribution systems, we can sustain the whole world’s
+                                    population and make sure that nobody will ever suffer from hunger again. </p>
+
+
+
+
+                            </div>
+                            <div class="popular-course">
+
+                                <div class="container">
+                                    <ul class="d-flex justify-content-between abam">
+                                        <!-- <li class="text-center"><a href="#" target="_blank">
+                                                            <h2>Events</h2>
+                                                        </a>
+                                                    </li> -->
+                                        <li class="text-center"><a
+                                                href="https://mits.ac.in/assets/pdf/sdg/MITS SDG 2 Publications-27.pdf"
+                                                target="_blank">
+                                                <h2>Publications</h2>
+                                            </a>
+                                        </li>
+                                        <!-- <li class="text-center"><a href="#" target="_blank">
+                                                            <h2>Curriculum</h2>
+                                                        </a>
+                                                    </li> -->
+                                    </ul>
+                                </div>
+                                <!-- <div class="container">
+
+
+                                                <ul class="d-flex justify-content-between abam">
+
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+                                                            <h2>Campus Food Waste</h2>
+                                                        </a>
+
+                                                    </li>
+
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+
+                                                            <h2>Student Food Insecurity and Hunger </h2>
+                                                        </a>
+
+                                                    </li>
+
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+                                                            <h2>Sustainable Food Choices on Campus</h2>
+
+                                                        </a>
+
+                                                    </li>
+
+                                                </ul>
+
+
+                                            </div>
+
+                                            <div class="container">
+
+
+                                                <ul class="d-flex justify-content-between abam">
+
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+
+                                                            <h2>Healthy and Affordable Food Choices</h2>
+
+                                                        </a>
+                                                    </li>
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+
+                                                            <h2>Events for Local Farmers and Food Producers</h2>
+                                                        </a>
+
+                                                    </li>
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+
+                                                            <h2>College Access to Local Farmers and Food Producers</h2>
+                                                        </a>
+
+                                                    </li>
+
+                                                </ul>
+
+
+                                            </div>
+                                            <div class="container">
+
+
+                                                <ul class="d-flex justify-content-between abam">
+
+                                                    <li class="text-center"><a href="#" target="_blank">
+
+
+                                                            <h2>Sustainable Food Purchases</h2>
+                                                        </a>
+
+
+                                                    </li>
+
+
+                                                </ul>
+
+
+                                            </div> -->
+
+                                <!-- <div class="testimonials-div">
+
+                                                        <div class="container">
+
+                                                            <div class="heading text-center"> <span>Targets</span> </div>
+
+
+
+                                                            <section class="testimonials">
+
+                                                                <div class="inner-testimonials">
+
+                                                                    <div class="owl-carousel custome_slide" id="slide-testimonal">
+
+
+                                                                        <div class="testimonial_detail">
+
+
+
+                                                                            <div class="text">Programmes to improve Access to Basic Services</div>
+
+
+
+
+                                                                        </div>
+
+
+                                                                        <div class="test_img">
+
+
+
+                                                                            <div class="testimonial_detail">
+
+
+
+                                                                                <div class="text">Policy to end Poverty in Society</div>
+
+
+                                                                            </div>
+
+                                                                        </div>
+
+                                                                        <div class="test_img">
+
+
+
+                                                                            <div class="testimonial_detail">
+
+
+                                                                                <div class="text">Graduation / Completion target for Student who
+                                                                                    fall
+                                                                                    into bottom
+                                                                                    20% of Household
+                                                                                    Income</div>
+
+                                                                            </div>
+
+                                                                        </div>
+
+                                                                        <div class="test_img">
+
+
+
+                                                                            <div class="testimonial_detail">
+
+                                                                                <div class="text">Financial assistance to local community</div>
+
+
+
+
+
+
+
+
+                                                                            </div>
+
+                                                                        </div>
+
+                                                                    </div>
+
+                                                                </div>
+
+                                                            </section>
+
+                                                        </div>
+
+                                                    </div> -->
+
+                            </div>
+                        </div>
+                    </div>
+
+@endsection

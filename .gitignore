@@ -38,3 +38,15 @@ dist.zip
 config.bat
 init
 .andromity/
+
+# Laravel Autonomous app large/sensitive files (keep secrets & 235MB SQL out of git)
+resources/.env
+resources/*.sql
+resources/vendor/
+resources/bootstrap/cache/*.php
+!resources/bootstrap/cache/.gitignore
+resources/storage/logs/*.log
+resources/storage/framework/sessions/*
+!resources/storage/framework/sessions/.gitignore
+resources/storage/framework/views/*.php
+!resources/storage/framework/views/.gitignore

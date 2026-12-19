@@ -1,0 +1,17 @@
+<IfModule mod_rewrite.c>
+    Options -Indexes
+
+    RewriteEngine On
+
+    # Block direct access to dotfiles and sensitive Laravel files/folders
+    RewriteRule ^\. - [F,L]
+    RewriteRule ^(composer\.(json|lock)|artisan|webpack\.mix\.js|server\.php|phpunit\.xml)$ - [F,L,NC]
+    RewriteRule ^(app|bootstrap|config|database|resources|routes|storage|tests|vendor|_archive)(/|$) - [F,L,NC]
+
+    # Leave requests already targeting public/ (e.g. /autonomous/public/uploads/...) to public/.htaccess
+    RewriteRule ^public(/.*)?$ - [L,NC]
+
+    # Route root of this folder directly to public/index.php and all other paths into public/
+    RewriteRule ^$ public/index.php [L]
+    RewriteRule ^(.*)$ public/$1 [L]
+</IfModule>

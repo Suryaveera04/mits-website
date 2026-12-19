@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html>
+<head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+    <title>Home | SSS, MITS</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/css/bootstrap.min.css">
+  <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+  <meta name="theme-color" content="#333">
+  <meta name="msapplication-navbutton-color" content="#333">
+  <meta name="apple-mobile-web-app-status-bar-style" content="#333">
+  <link href="bootstrap.min.css" rel="stylesheet"> <!-- should come before style.css -->
+  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style(1).css">
+  <link href="css2" rel="stylesheet">
+  <link rel="stylesheet" href="font-awesome.min.css">
+
+  <style type="text/css">
+    /* The following order is important! */
+      .topnav a img{
+        visibility: hidden;
+      }
+      .responsive a img{
+        visibility: hidden;
+      }
+    @media screen and (max-width: 600px){
+      .topnav a img{
+        visibility: hidden;
+      }
+      .responsive a img{
+        visibility: visible;
+      }
+    }
+    .show-logo a img{
+      visibility: visible;
+    }
+    #myTopnav:not(.show-logo){
+      background: transparent;
+    }
+    @media screen and (max-width: 600px) {
+      #myTopnav.responsive{
+        background: linear-gradient(to bottom right,#222222,#555555);
+      }
+    }
+    .dropdown-content{
+      background-color: #f9f9f9;
+    }
+    main{
+      margin-top: 0;
+    }
+    /* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: local('Lato Light'), local('Lato-Light'), url(https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh7USSwaPGR_p.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 300;
+  font-display: swap;
+  src: local('Lato Light'), local('Lato-Light'), url(https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh7USSwiPGQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v17/S6uyw4BMUTPHjxAwXjeu.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: local('Lato Regular'), local('Lato-Regular'), url(https://fonts.gstatic.com/s/lato/v17/S6uyw4BMUTPHjx4wXg.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh6UVSwaPGR_p.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: local('Lato Bold'), local('Lato-Bold'), url(https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh6UVSwiPGQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+/* latin-ext */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: local('Lato Black'), local('Lato-Black'), url(https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh50XSwaPGR_p.woff2) format('woff2');
+  unicode-range: U+0100-024F, U+0259, U+1E00-1EFF, U+2020, U+20A0-20AB, U+20AD-20CF, U+2113, U+2C60-2C7F, U+A720-A7FF;
+}
+/* latin */
+@font-face {
+  font-family: 'Lato';
+  font-style: normal;
+  font-weight: 900;
+  font-display: swap;
+  src: local('Lato Black'), local('Lato-Black'), url(https://fonts.gstatic.com/s/lato/v17/S6u9w4BMUTPHh50XSwiPGQ.woff2) format('woff2');
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+2000-206F, U+2074, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+  </style>
+
+</head>
+
+
+<body>
+
+    <main>
+	<header style="position: left;">
+   <nav class="topnav" id="myTopnav">
+     <div class="nav-links" style="background: black;">
+       <a href="https://www.mits.ac.in/">Home</a>      
+     </div>
+   </nav>
+  </header>
+        <div>
+
+
+        <div id="myCarousel" style="align:center"class="carousel slide" data-ride="carousel">
+          <!-- Indicators -->
+          <ol class="carousel-indicators">
+            <li data-target="#myCarousel" data-slide-to="0" class="active"></li>
+            <li data-target="#myCarousel" data-slide-to="1"></li>
+            <li data-target="#myCarousel" data-slide-to="2"></li>
+          </ol>
+
+          <!-- Wrapper for slides -->
+          <div class="carousel-inner">
+            <div class="item active">
+              <img src="assets/cor1.png" alt="Manifesto" style="width:100%;">
+            </div>
+
+            <div class="item">
+              <img src="assets/cor2.png" alt="Manifesto" style="width:100%;">
+            </div>
+
+            <div class="item">
+              <img src="assets/cor3.png" alt="Manifesto" style="width:100%;">
+            </div>
+          </div>
+
+          <!-- Left and right controls -->
+          <a class="left carousel-control" href="#myCarousel" data-slide="prev">
+            <span class="glyphicon glyphicon-chevron-left"></span>
+            <span class="sr-only">Previous</span>
+          </a>
+          <a class="right carousel-control" href="#myCarousel" data-slide="next">
+            <span class="glyphicon glyphicon-chevron-right"></span>
+            <span class="sr-only">Next</span>
+          </a>
+        </div>
+
+
+            
+        </div>
+        <!-- End #lead -->
+        <section id="about" class="background-alt">
+            <div class="container" >
+                <div class="row">
+		<div style="text-align: center;">
+		<h2 >FIF Initiative</h2>
+		<div >
+			<h2 class="heading">d.School Stanford University </h2></div>
+
+		</div>
+		<div style="text-align: left;">
+                        <p style="font-size: large">At a Faculty Meetup held in the Austrian Alps this past February, faculty champions expressed a desire to <b>be part of a community of other faculty champions to learn how to harness the UIF movement on campus, share best practices and cultivate projects of their own that advanced the innovation ecosystem in their communities.
+                                              The Faculty Innovation Fellows Program has this as its primary goal.</b></p><p>
+
+      “You have developed so much momentum on your campus through your work supporting Fellows. While many things on a campus could be subject to belt-tightening, we do not believe a student-centered, inclusive movement advancing innovation, entrepreneurship, design thinking and creativity should be one of them. In fact, this is a time when we need to double-down on student agency towards solving the many problems we face in education today.
+      </p><p>
+      The Faculty Innovation Fellows Program is a means by which you can tap professional development budgets which may be easier to come by, especially as this does not require travel.”
+      </p><p>20 educators from 16 higher education institutions from around the world have been selected as candidates in the inaugural Faculty Innovation Fellows Program. In this two-year program, faculty and staff work to design unique projects that enhance the innovation ecosystems at their schools and help students gain vital real-world skills and mindsets.
+       </p><p>This program is run by the University Innovation Fellows program, which empowers students and faculty leaders to increase campus engagement with innovation, entrepreneurship, creativity and design thinking. The University Innovation Fellows is a program of Stanford University’s Hasso Plattner Institute of Design (d.school).
+      </p><p>“Candidates in the Faculty Innovation Fellows program are doing this work because they see
+      opportunities to improve their schools and because they believe in the power of change from the bottom up,” said Fasihuddin. “We can’t wait to see what these change makers can accomplish!”
+      </p>
+
+      <p><b>The candidates in the 2020-2022 Faculty Innovation Fellows program are:</b></p>
+                                              <ul style="list-style-type: circle;margin-left: 25px; font-size: 14px ">
+                                                  <li>Oguzhan Aygoren, Bogazici University</li><li>
+      Mirna Mattjik, Colorado School of Mines</li><li>
+      Alyssa Martina, Elon University</li><li>
+      Bozena Mierzejewska , Fordham University</li><li>
+      Malte Krohn, Hamburg University of Technology</li><li>
+      Luise Degen, Hamburg University of Technology</li><li>
+      Zeynep Erden Bayazit, İstanbul Technical University</li><li>
+      Nicholas Ooi, Lingnan University</li><li>
+      <b style= "font-size: 16px">Balaji Ramanujam, Madanapalle Institute of Technology & Science</b></li><li>
+      <b style= "font-size: 16px">Vijaya Lakshmi Udayagiri, Madanapalle Institute of Technology & Science</b></li><li>
+      Bruce Paton, Menlo College</li><li>
+      Lisa Casper, Michigan Technological University</li><li>
+      Danuvasin Charoen, National Institute of Development Administration</li><li>
+      Jongsawas Chongwatpol, National Institute of Development Administration</li><li>
+      Rishelle Wimmer, Salzburg University of Applied Science</li><li>
+      Tom Grundnigg, Salzburg University of Applied Science</li><li>
+      Magdalena Ionescu, Sophia University</li><li>
+      Charles M. Wood, The University of Tulsa</li><li>
+      John Fernando Fontaine Nesmachnow, Universidad Tecnológica del Uruguay</li><li>
+      Darren DeFrain, Wichita State University
+      </li>
+                                              </ul>
+                        <p></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+        <section id="str">
+        <h2 class="heading">SSS</h2>
+          <div id="container-flow">
+              <ol class="organizational-chart">
+                <li>
+                  <div>
+                    <div class="box sacbox">
+                      <a href="#">
+                        <div>
+                          <img src="assets/sss.png" class="board_logo" style="height: 15rem;width: 15rem">
+
+                          <h2>Schema for Students' Sustainability </h2>
+                          <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                       </div>
+                      </a>
+                    </div>
+                  </div>
+                  <ol>
+                      <li>
+                        <div>
+                          <div class="box boardbox ">
+                            <a href="https://mitsuifellows.wixsite.com/uifmits"target="_blank">
+                              <div>
+                                <img src="assets/mits_uif.png" class="board_logo">
+                                <h1 class="board-heading">
+                                  MITS UIF
+                                </h1>
+                                <h3>University Innovation Fellows </h3>
+                                <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                              </div>
+                              <!-- <div>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non maximus justo, nec ullamcorper lectus. In viverra feugiat molestie. Proin sit amet iaculis ligula. Ut sed iaculis odio. Nunc ultricies venenatis eros, vitae vehicula ante finibus nec. Aliquam et est ligula. Sed et justo id mi tincidunt gravida. Vestibulum vitae massa sapien.
+                              </div> -->
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="box boardbox ">
+                            <a href="http://www.mits.ac.in/oir.html"target="_blank">
+                              <div>
+                                <img src="assets/iro.png" class="board_logo">
+                                <h1 class="board-heading">
+                                  IRO
+                                </h1>
+                                <h3>International Relations Office</h3>
+                                <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                              </div>
+                              <!-- <div>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non maximus justo, nec ullamcorper lectus. In viverra feugiat molestie. Proin sit amet iaculis ligula. Ut sed iaculis odio. Nunc ultricies venenatis eros, vitae vehicula ante finibus nec. Aliquam et est ligula. Sed et justo id mi tincidunt gravida. Vestibulum vitae massa sapien.
+                              </div> -->
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="box boardbox">
+                            <a href="http://www.mits.ac.in/sharp.html"target="_blank">
+                              <div>
+                                <img src="assets/Sharp.jpg" class="board_logo">
+                                <h1 class="board-heading">
+                                  SHARP
+                                </h1>
+                                <h3>Student High Active Research Program </h3>
+                                <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                              </div>
+                              <!-- <div>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non maximus justo, nec ullamcorper lectus. In viverra feugiat molestie. Proin sit amet iaculis ligula. Ut sed iaculis odio. Nunc ultricies venenatis eros, vitae vehicula ante finibus nec. Aliquam et est ligula. Sed et justo id mi tincidunt gravida. Vestibulum vitae massa sapien.
+                              </div> -->
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="box boardbox ">
+                            <a href="http://www.mits.ac.in/ed_in_ass.html"target="_blank">
+                              <div>
+                                <img src="assets/edc.png" class="board_logo">
+                                <h1 class="board-heading">
+                                  EDC
+                                </h1>
+                                <h3>Entrepreneurship Development Cell</h3>
+                                <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                              </div>
+                              <!-- <div>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non maximus justo, nec ullamcorper lectus. In viverra feugiat molestie. Proin sit amet iaculis ligula. Ut sed iaculis odio. Nunc ultricies venenatis eros, vitae vehicula ante finibus nec. Aliquam et est ligula. Sed et justo id mi tincidunt gravida. Vestibulum vitae massa sapien.
+                              </div> -->
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="box boardbox ">
+                            <a href="http://mits.ac.in/studentsclubs.html"target="_blank">
+                              <div>
+                                <img src="assets/sclubs.png" class="board_logo">
+                                <h1 class="board-heading">
+                                  Students Clubs
+                                </h1>
+                                <h3>MITS Students Club Activities </h3>
+                                <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                              </div>
+                              <!-- <div>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non maximus justo, nec ullamcorper lectus. In viverra feugiat molestie. Proin sit amet iaculis ligula. Ut sed iaculis odio. Nunc ultricies venenatis eros, vitae vehicula ante finibus nec. Aliquam et est ligula. Sed et justo id mi tincidunt gravida. Vestibulum vitae massa sapien.
+                              </div> -->
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                      <li>
+                        <div>
+                          <div class="box boardbox ">
+                            <a href="mypage.html"target="_blank">
+                              <div>
+                                <img src="assets/swc.png" class="board_logo">
+                                <h1 class="board-heading">
+                                  Students Wellness
+                                </h1>
+                                <h3>Student Mentoring Activites </h3>
+                                <i class="glyphicon glyphicon-hand-right" aria-hidden="true"></i>
+                              </div>
+                              <!-- <div>
+                                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Duis non maximus justo, nec ullamcorper lectus. In viverra feugiat molestie. Proin sit amet iaculis ligula. Ut sed iaculis odio. Nunc ultricies venenatis eros, vitae vehicula ante finibus nec. Aliquam et est ligula. Sed et justo id mi tincidunt gravida. Vestibulum vitae massa sapien.
+                              </div> -->
+                            </a>
+                          </div>
+                        </div>
+                      </li>
+                  </ol>
+                </li>
+              </ol>
+          </div>
+        </section>
+        <section id="more" class="background-alt">
+          <h2 class="heading">Contact Us</h2>
+          <div class="explore-container">
+                <div class="cards">
+                    <div class="card-item">
+                        <div class="card-image">
+<!--                           <img src="assets/vijayalakshmi.jpg" class="img-responsive">
+ -->                        </div>
+                        <div class="card-info">
+                            <h2 class="card-title">Mrs. U. Vijaya Lakshmi</h2>
+                            <p class="card-intro">Faculty Champion and Faculty Innovation Fellow (d.school Stanford University) - Candidate</p>
+                            <p class="card-intro">International Relations Office- MITS</p>
+                            <p class="card-intro">Madanapalle Institute of Technology & Science</p>
+                            <p class="card-intro">Post Box No: 14, Kadiri Road, Angallu</p>
+                            <p class="card-intro">Mobile: +91 9100600773; +91 9160140270</p>
+                            <p class="card-intro">E-Mail : internationalrelations@mits.ac.in; vijayalakshmiu@mits.ac.in</p>
+                            <a class="card-more" href="https://universityinnovation.org/wiki/Faculty_Champion:Vijaya_Lakshmi_Udayagiri">Wiki Page &nbsp; <i class="glyphicon glyphicon-forward"></i></a>
+                        </div>
+                    </div>
+              </div>
+              <div class="cards">
+                    <div class="card-item">
+                        <div class="card-image">
+<!--                           <img src="assets/pradeep.jpg">
+ -->                        </div>
+                        <div class="card-info">
+                            <h2 class="card-title">Dr. D. Pradeep Kumar</h2>
+                            <p class="card-intro">Faculty Champion & Professor in Department of Management Studies, Chief Coordinator-NBA Cell</p>
+                            <p class="card-intro">Coordinator for National Assessment and Accreditation Council (NAAC) Cell</p>
+                            <p class="card-intro">Madanapalle Institute of Technology & Science</p>
+                            <p class="card-intro">Post Box No: 14, Kadiri Road, Angallu</p>
+                            <p class="card-intro">Mobile: +91 9100973283; +91 98497681240</p>
+                            <p class="card-intro">E-Mail : drpradeep@mits.ac.in</p>
+                            <a class="card-more" href="javascript:void(0)" style="opacity:0.3;cursor:not-allowed;">Coming Soon...</a>
+                        </div>
+                    </div>
+              </div>
+              <div class="cards">
+                    <div class="card-item">
+                        <div class="card-image">
+<!--                           <img src="assets/Balaji.jpg">
+ -->                        </div>
+                        <div class="card-info">
+                          <h2 class="card-title">Dr. Balaji Ramanujam</h2>
+                          <p class="card-intro">Faculty Champion and Faculty Innovation Fellow (d.school Stanford University) - Candidate</p>
+                          <p class="card-intro">Associate Professor and Research Head, Department of Chemistry, NIRF – Coordinator, Department of Chemistry, Room no. 108 South Block,</p>
+                          <p class="card-intro">Madanapalle Institute of Technology & Science</p>
+                          <p class="card-intro">Post Box No: 14, Kadiri Road, Angallu</p>
+                          <p class="card-intro">Mobile: +91 9100904924; +91 7598067232</p>
+                          <p class="card-intro">E-Mail : drbalajir@mits.ac.in; nirf@mits.ac.in</p>
+                          <a class="card-more" href="https://universityinnovation.org/wiki/Faculty_Champion:Dr._Balaji_Ramanujam">Wiki Page &nbsp; <i class="glyphicon glyphicon-forward"></i></a>
+                        </div>
+                    </div>
+              </div>
+            </div>
+        </section>
+        </main>
+
+</body>
+
+
+</html>

@@ -1,0 +1,750 @@
+@extends('layouts.app')
+@section('content')
+<!-- HTML Content Add-->
+
+
+<div class="inner-banner">
+    <img src="images/inner-banner.jpg" alt="">
+    <h1>Discovery Service</h1>
+</div>
+
+
+<div class="cse-section tabs-content" id="tab-2">
+    <div class="container">
+        <div class="heading"><span>Discovery Service</span> </div>
+        <div class="rearch-flex mt-4">
+            <div class="left">
+                <ul class="courses-tab">
+                    <li><a href="#ug-tab20" data-tab="ug-tab20">Subscription <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+                    <li><a href="#ug-tab21" data-tab="ug-tab21">E-Books <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+                    <li><a href="#ug-tab22" data-tab="ug-tab22">E-Journals <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+                    <li><a href="#ug-tab23" data-tab="ug-tab23">Rare Books & Manuscripts <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+                    <li><a href="#ug-tab24" data-tab="ug-tab24">E-Thesis & Dissertation <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+                    <li><a href="#ug-tab54" data-tab="ug-tab25">Study Materials <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+                    <li><a href="#ug-tab52" data-tab="ug-tab26">Video Lectures <i
+                                class="fa-solid fa-arrow-right-long  "></i></a></li>
+
+                </ul>
+            </div>
+
+            <div class="right course-tabs-content" id="ug-tab20">
+                <div class="research-box ">
+                    <div class="heading mb-3">Subscription </div>
+
+                    <div class="dcs-accordian">
+                        <ul class="accordian">
+
+                            <li>
+                                <h4>Faculty 1</h4>
+                                <div class="text">
+                                    <div class="program-list">
+                                        <ul>
+                                            <li><a href="#" target="_blank"><strong>Faculty 1</strong></a>
+                                            </li>
+                                            <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                                        Criterion wise</strong></a> </li>
+
+                            </li>
+                    </div>
+                </div>
+                </li>
+
+                <li>
+                    <h4>Faculty 2</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                                        target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+                </li>
+            </div>
+        </div>
+        </li>
+
+        <li>
+            <h4>Faculty 3</h4>
+            <div class="text">
+                <div class="program-list">
+                    <ul>
+                        <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf"
+                                target="_blank"><strong>AQAR 2020-21 Report</strong></a></li>
+                        <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+        </li>
+    </div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+</div>
+</div>
+</div>
+<div class="right course-tabs-content" id="ug-tab21">
+    <div class="research-box ">
+        <div class="heading mb-3">E-Books</div>
+
+        <div class="dcs-accordian">
+            <ul class="accordian">
+
+                <li>
+                    <h4>Faculty 1</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="#" target="_blank"><strong>AQAR 2022-23 Report</strong></a>
+                                </li>
+                                <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                            Criterion wise</strong></a> </li>
+
+                </li>
+        </div>
+    </div>
+    </li>
+
+    <li>
+        <h4>Faculty 2</h4>
+        <div class="text">
+            <div class="program-list">
+                <ul>
+                    <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                            target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                    <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+    </li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 3</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf" target="_blank"><strong>AQAR
+                            2020-21 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+
+<div class="right course-tabs-content" id="ug-tab22">
+    <div class="research-box ">
+        <div class="heading mb-3">E-Journals</div>
+
+        <div class="dcs-accordian">
+            <ul class="accordian">
+
+                <li>
+                    <h4>Faculty 1</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="#" target="_blank"><strong>AQAR 2022-23 Report</strong></a>
+                                </li>
+                                <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                            Criterion wise</strong></a> </li>
+
+                </li>
+        </div>
+    </div>
+    </li>
+
+    <li>
+        <h4>Faculty 2</h4>
+        <div class="text">
+            <div class="program-list">
+                <ul>
+                    <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                            target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                    <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+    </li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 3</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf" target="_blank"><strong>AQAR
+                            2020-21 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+<div class="right course-tabs-content" id="ug-tab23">
+    <div class="research-box ">
+        <div class="heading mb-3">Rare Books & Manuscripts</div>
+
+        <div class="dcs-accordian">
+            <ul class="accordian">
+
+                <li>
+                    <h4>Faculty 1</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="#" target="_blank"><strong>AQAR 2022-23 Report</strong></a>
+                                </li>
+                                <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                            Criterion wise</strong></a> </li>
+
+                </li>
+        </div>
+    </div>
+    </li>
+
+    <li>
+        <h4>Faculty 2</h4>
+        <div class="text">
+            <div class="program-list">
+                <ul>
+                    <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                            target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                    <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+    </li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 3</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf" target="_blank"><strong>AQAR
+                            2020-21 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+<div class="right course-tabs-content" id="ug-tab24">
+    <div class="research-box ">
+        <div class="heading mb-3">E-Thesis & Dissertation</div>
+
+        <div class="dcs-accordian">
+            <ul class="accordian">
+
+                <li>
+                    <h4>Faculty 1</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="#" target="_blank"><strong>AQAR 2022-23 Report</strong></a>
+                                </li>
+                                <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                            Criterion wise</strong></a> </li>
+
+                </li>
+        </div>
+    </div>
+    </li>
+
+    <li>
+        <h4>Faculty 2</h4>
+        <div class="text">
+            <div class="program-list">
+                <ul>
+                    <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                            target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                    <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+    </li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 3</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf" target="_blank"><strong>AQAR
+                            2020-21 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+<div class="right course-tabs-content" id="ug-tab25">
+    <div class="research-box ">
+        <div class="heading mb-3">Study Materials</div>
+
+        <div class="dcs-accordian">
+            <ul class="accordian">
+
+                <li>
+                    <h4>AQAR 2022-23</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="#" target="_blank"><strong>Faculty 1</strong></a>
+                                </li>
+                                <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                            Criterion wise</strong></a> </li>
+
+                </li>
+        </div>
+    </div>
+    </li>
+
+    <li>
+        <h4>Faculty 2</h4>
+        <div class="text">
+            <div class="program-list">
+                <ul>
+                    <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                            target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                    <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+    </li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 3</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf" target="_blank"><strong>AQAR
+                            2020-21 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+<div class="right course-tabs-content" id="ug-tab26">
+    <div class="research-box ">
+        <div class="heading mb-3">Video Lectures</div>
+
+        <div class="dcs-accordian">
+            <ul class="accordian">
+
+                <li>
+                    <h4>Faculty 1</h4>
+                    <div class="text">
+                        <div class="program-list">
+                            <ul>
+                                <li><a href="#" target="_blank"><strong>AQAR 2022-23 Report</strong></a>
+                                </li>
+                                <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR
+                                            Criterion wise</strong></a> </li>
+
+                </li>
+        </div>
+    </div>
+    </li>
+
+    <li>
+        <h4>Faculty 2</h4>
+        <div class="text">
+            <div class="program-list">
+                <ul>
+                    <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202021-2022.pdf"
+                            target="_blank"><strong>AQAR 2021-22 Report</strong></a></li>
+                    <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+    </li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 3</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR%202020-2021.pdf" target="_blank"><strong>AQAR
+                            2020-21 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 4</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2019-20.pdf" target="_blank"><strong>AQAR
+                            2019-20 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 5</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2018-19.pdf" target="_blank"><strong>AQAR
+                            2018-19 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+<li>
+    <h4>Faculty 6</h4>
+    <div class="text">
+        <div class="program-list">
+            <ul>
+                <li><a href="https://mits.ac.in/public/uploads/naac/AQAR2017-18.pdf" target="_blank"><strong>AQAR
+                            2017-18 Report</strong></a></li>
+                <!-- <li><a href="https://mits.ac.in/aqarcriteria" target="_blank"><strong>AQAR Criterion wise</strong></a>                             </li> -->
+
+</li>
+</div>
+</div>
+</li>
+
+
+
+</div>
+
+
+
+
+
+</div>
+
+</div>
+
+@endsection

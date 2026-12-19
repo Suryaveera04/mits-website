@@ -62,6 +62,10 @@ const navItems: NavItem[] = [
 ];
 
 const Header = () => {
+  const isLocalHost =
+    typeof window !== "undefined" &&
+    (window.location.hostname === "localhost" || window.location.hostname === "127.0.0.1");
+  const autonomousHref = isLocalHost ? "http://127.0.0.1:8000/" : "https://mitscloud.in/autonomous";
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
@@ -159,7 +163,7 @@ const Header = () => {
             </Link>
             {/* Blue Box Autonomous Institution Link */}
             <a
-              href="https://mitscloud.in/autonomous"
+              href={autonomousHref}
               target="_blank"
               rel="noopener noreferrer"
               className="bg-[#005bb5] hover:bg-[#004994] text-white text-xs sm:text-xs font-bold px-2.5 sm:px-3 py-1 rounded-md shadow-xs hover:shadow transition-all flex items-center gap-1.5 shrink-0 border border-blue-300/30 tracking-wide"
@@ -307,9 +311,29 @@ const Header = () => {
             transition={{ duration: 0.3, ease: "easeInOut" }}
             className="xl:hidden bg-white border-t border-border shadow-lg max-h-[75vh] overflow-y-auto"
           >
-            {/* Mobile Search input */}
-            <div className="px-4 pt-3.5 pb-1">
+            {/* Mobile Search & Quick Actions */}
+            <div className="px-4 pt-3.5 pb-1 space-y-2.5">
               <HeaderSearchBar variant="mobile" />
+              <div className="flex flex-wrap gap-2">
+                <Link
+                  to="/phd-admissions"
+                  onClick={() => setMobileOpen(false)}
+                  className="bg-[#caa74d] hover:bg-[#b8953d] text-[#0f2a44] text-xs font-bold px-3 py-1.5 rounded-md flex items-center gap-1.5"
+                >
+                  <span>💥</span>
+                  <span>Ph.D. Admissions</span>
+                </Link>
+                <a
+                  href={autonomousHref}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  onClick={() => setMobileOpen(false)}
+                  className="bg-[#005bb5] hover:bg-[#004994] text-white text-xs font-bold px-3 py-1.5 rounded-md flex items-center gap-1.5"
+                >
+                  <span>🏛️</span>
+                  <span>Autonomous Institution</span>
+                </a>
+              </div>
             </div>
 
             <nav className="w-full px-[20px] py-3 flex flex-col gap-1">

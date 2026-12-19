@@ -28,6 +28,9 @@ ErrorDocument 404 /university/404.html
   RewriteEngine On
   RewriteBase /university/
 
+  # 0. Pass /autonomous Laravel sub-application straight through to autonomous/.htaccess
+  RewriteRule ^autonomous(/.*)?$ - [L,NC]
+
   # 1. Exact single-hop 301 legacy path redirects (SEO Migration Plan)
   RewriteRule ^about-us/?$ https://mits.ac.in/university/about [R=301,L,NC]
   RewriteRule ^placement/?$ https://mits.ac.in/university/placements [R=301,L,NC]

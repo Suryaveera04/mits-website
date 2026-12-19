@@ -1,0 +1,327 @@
+ @extends('layouts.app')
+@section('content')
+<!-- HTML Content Add-->
+
+ <div class="inner-banner">
+        <img src="images/inner-banner.jpg" alt="">
+        <h1>Campus Placements 2011-Statistics</h1>
+    </div>
+
+    <div class="placement-sec">
+        <div class="container">
+            <div class="faculty-table">
+                <table  class="table-striped">
+<tbody>
+<tr>
+<th>COMPANY/BRANCH</th>
+<th>ECE</th>
+<th>CSE</th>
+<th>EEE</th>
+<th>MECH</th>
+<th>IT</th>
+<th>BT</th>
+<th>MCA</th>
+<th>MBA</th>
+<th>TOTAL</th>
+</tr>
+<tr>
+<td>Infosys</td>
+<td>14</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>22</td>
+</tr>
+<tr>
+<td>Convergys</td>
+<td>2</td>
+<td>2</td>
+<td>1</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr>
+<td>SLK Software</td>
+<td>6</td>
+<td>8</td>
+<td>6</td>
+<td>1</td>
+<td>2</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>23</td>
+</tr>
+<tr>
+<td>Syntel</td>
+<td>5</td>
+<td>3</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>9</td>
+</tr>
+<tr>
+<td>Wipro</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>CSC</td>
+<td>4</td>
+<td>0</td>
+<td>4</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>8</td>
+</tr>
+<tr>
+<td>CSS Corp</td>
+<td>14</td>
+<td>14</td>
+<td>2</td>
+<td>0</td>
+<td>9</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>40</td>
+</tr>
+<tr>
+<td>Amararaja Batteries</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Rofous Software</td>
+<td>7</td>
+<td>19</td>
+<td>5</td>
+<td>0</td>
+<td>8</td>
+<td>1</td>
+<td>2</td>
+<td>2</td>
+<td>44</td>
+</tr>
+<tr>
+<td>Accenture</td>
+<td>2</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>6</td>
+</tr>
+<tr>
+<td>Gowri Ventures Ltd</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>HCL Comnet</td>
+<td>20</td>
+<td>14</td>
+<td>10</td>
+<td>0</td>
+<td>6</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>50</td>
+</tr>
+<tr>
+<td>TCS</td>
+<td>5</td>
+<td>2</td>
+<td>1</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Reliance Life</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Mphasis</td>
+<td>8</td>
+<td>4</td>
+<td>4</td>
+<td>2</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>21</td>
+</tr>
+<tr>
+<td>Tech Mahindra</td>
+<td>9</td>
+<td>5</td>
+<td>2</td>
+<td>0</td>
+<td>2</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>19</td>
+</tr>
+<tr>
+<td>Tesco</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Efftronics</td>
+<td>0</td>
+<td>3</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>3</td>
+</tr>
+<tr>
+<td>ETA Engg Services</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+</tr>
+<tr>
+<td>Bajaj Allianz</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>10</td>
+<td>10</td>
+</tr>
+<tr>
+<td>Capital IQ</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>1</td>
+<td>1</td>
+</tr>
+<tr>
+<td>India Infoline</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>0</td>
+<td>11</td>
+<td>11</td>
+</tr>
+<tr>
+<td>Mafoi</td>
+<td>6</td>
+<td>8</td>
+<td>0</td>
+<td>0</td>
+<td>4</td>
+<td>1</td>
+<td>0</td>
+<td>0</td>
+<td>19</td>
+</tr>
+<tr>
+<td>Grand Total</td>
+<td>106</td>
+<td>86</td>
+<td>42</td>
+<td>15</td>
+<td>42</td>
+<td>2</td>
+<td>4</td>
+<td>26</td>
+<td>323</td>
+</tr>
+</tbody>
+</table>
+            </div>
+        </div>
+    </div>
+<div class="container my-5">
+ <div class="row">
+  <div class="col-md-12">
+    <img src="images/place11.jpg" class="img-fluid">
+  </div>   
+ </div>
+</div>
+@endsection 
