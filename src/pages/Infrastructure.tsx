@@ -1409,8 +1409,8 @@ const Infrastructure = () => {
     <div className="min-h-screen bg-gradient-to-b from-[#fdfbf7] via-white to-white font-sans [font-family:var(--font-body)]">
       <Header />
       <SEO
-        title="MITS Campus Infrastructure – Labs, Library, Sports & Facilities"
-        description="Explore MITS Madanapalle infrastructure: 26.17-acre campus, 2,095+ computers, 2 Gbps Wi-Fi, central library with 50,000+ volumes, AICTE Idea Lab, auditoriums, and sports grounds."
+        title="MITS Campus Infrastructure – Labs & Facilities"
+        description="Explore MITS Madanapalle infrastructure: 26.17-acre campus, 2,095+ PCs, 2 Gbps Wi-Fi, central library, AICTE Idea Lab, hostels and sports grounds."
         canonical="/infrastructure"
       />
       <main>

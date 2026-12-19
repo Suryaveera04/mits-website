@@ -39,7 +39,7 @@ const documents = [
   { label: "PAARC Organization Chart", href: "https://mits.ac.in/public/uploads/paars/PAARC-ORGANIZATION CHART.pdf" },
   { label: "PAARC Flow Chart", href: "https://mits.ac.in/public/uploads/paars/1PAARC-Flow Chart-esign.pdf" },
   { label: "AISHE", href: "https://mits.ac.in/public/uploads/paars/AISHE-esign.pdf" },
-  { label: "Events", href: "/university/paarc-cell-events" },
+  { label: "Events", href: "/paarc-cell-events" },
 ];
 
 const events = [

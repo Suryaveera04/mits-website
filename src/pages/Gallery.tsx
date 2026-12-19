@@ -4,6 +4,7 @@ import { ArrowLeft, ArrowRight, X, ZoomIn, Maximize2, Minimize2, Home, ChevronRi
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import { motion, AnimatePresence } from "framer-motion";
 
 // Import raw image arrays from our data module
@@ -145,6 +146,11 @@ const Gallery = () => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Campus Photo Gallery & Events | MITS Madanapalle"
+        description="Browse campus photos, academic laboratories, technical seminars, workshops and student cultural event highlights at MITS Madanapalle."
+        canonical="/gallery"
+      />
       <Header />
       {/* Spacer for navbar height */}
       <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />
@@ -175,6 +181,9 @@ const Gallery = () => {
             <h1 className="font-display text-4xl md:text-5xl lg:text-6xl font-black text-white mb-2 tracking-tight">
               Campus Gallery
             </h1>
+            <p className="text-white/85 text-sm md:text-base max-w-2xl mx-auto mt-3 leading-relaxed">
+              Explore visual highlights of Madanapalle Institute of Technology &amp; Science — academic laboratories, national conferences, cultural festivals, innovation workshops, student clubs, sports facilities and lush 26.17-acre campus infrastructure in Andhra Pradesh.
+            </p>
           </ScrollReveal>
         </div>
       </section>
@@ -263,6 +272,35 @@ const Gallery = () => {
               )}
             </>
           )}
+        </div>
+      </section>
+
+      <section className="py-12 bg-slate-50 border-t border-border">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <h2 className="font-display text-xl md:text-2xl font-bold text-[#0f2a44] mb-3">
+            Explore Campus Life, Facilities &amp; Student Activities at MITS Madanapalle
+          </h2>
+          <p className="text-sm text-slate-600 leading-relaxed mb-5">
+            The MITS Madanapalle Campus Gallery captures milestones from the Department of Computer Science &amp; Engineering, AI &amp; ML, ECE, EEE, Mechanical, Civil, MBA and MCA programmes alongside vibrant student life, innovation hackathons, international conferences, and annual techno-cultural fests.
+          </p>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { label: "Campus Life", to: "/campus-life" },
+              { label: "Infrastructure", to: "/infrastructure" },
+              { label: "Sports & Athletics", to: "/sports-athletics" },
+              { label: "Student Clubs", to: "/studentclubs" },
+              { label: "News & Events", to: "/news-events" },
+              { label: "Departments", to: "/departments" },
+            ].map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="px-4 py-2 rounded-full bg-white border border-slate-200 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-primary hover:text-primary transition-colors"
+              >
+                {item.label}
+              </Link>
+            ))}
+          </div>
         </div>
       </section>
 

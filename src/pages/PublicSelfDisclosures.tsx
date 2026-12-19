@@ -22,6 +22,7 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import { psdSections, psdOverviewPdf, type PsdRow } from "@/data/psdData";
 
 const BASE = "https://mits.edu/";
@@ -122,6 +123,11 @@ const PublicSelfDisclosures = () => {
 
   return (
     <div className="min-h-screen bg-[#fafaf7]">
+      <SEO
+        title="Public Self Disclosures (PSD) | MITS Madanapalle"
+        description="UGC Public Self Disclosures, institutional governance, academic policies, fee structure and statutory compliance records of MITS Madanapalle."
+        canonical="/public-self-disclosures"
+      />
       <Header />
 
       {/* HERO */}
@@ -248,7 +254,10 @@ const PublicSelfDisclosures = () => {
         <ScrollReveal>
           <section className="rounded-2xl bg-gradient-to-br from-[#0f2a44] to-[#11355a] text-white p-7 md:p-10 mt-10">
             <p className="text-[#caa74d] uppercase tracking-[0.3em] text-sm font-semibold mb-2">Related Portals</p>
-            <h2 className="font-display text-2xl md:text-3xl font-bold mb-6 text-white">Explore More Compliance Portals</h2>
+            <h2 className="font-display text-2xl md:text-3xl font-bold mb-3 text-white">Explore More Compliance Portals</h2>
+            <p className="font-body text-sm text-white/80 leading-relaxed mb-6">
+              In accordance with University Grants Commission (UGC) Public Self-Disclosure guidelines for Deemed to be Universities, Madanapalle Institute of Technology &amp; Science publishes statutory records covering institutional governance, academic approvals, admissions &amp; fee refund policies, research initiatives, student welfare cells, and quality accreditation reports.
+            </p>
             <div className="grid grid-cols-2 md:grid-cols-3 gap-3">
               {related.map((r) => (
                 <Link

@@ -274,6 +274,30 @@ const AcademicCalendar = () => {
                 )}
               </div>
             </div>
+            <div className="mt-8 rounded-xl border border-slate-200 bg-white p-5 sm:p-6 shadow-xs">
+              <h3 className="font-display text-lg font-bold text-[#0f2a44] mb-2">
+                Semester Schedule, Examination Windows &amp; Academic Planning
+              </h3>
+              <p className="text-xs sm:text-sm text-slate-600 leading-relaxed mb-4">
+                The MITS Deemed to be University academic calendars publish official commencement dates, instructional periods, mid-term tests, laboratory schedules, semester-end examinations, and vacation dates for B.Tech, BBA, BCA, M.Tech, MBA, and MCA programmes across all semesters.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { label: "Academic Regulations", to: "/academic-regulations" },
+                  { label: "Curriculum & Syllabus", to: "/curriculum-academic-syllabus" },
+                  { label: "Examinations Portal", to: "/examinations" },
+                  { label: "Departments", to: "/departments" },
+                ].map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    className="px-3.5 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-xs font-semibold text-[#0f2a44] hover:border-[#b31317] hover:text-[#b31317]"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
+              </div>
+            </div>
           </div>
         </section>
       </main>

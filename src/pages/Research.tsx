@@ -3,6 +3,7 @@ import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
 import SEO from "@/components/SEO";
 import { motion } from "framer-motion";
+import { Link } from "react-router-dom";
 import { useState } from "react";
 import {
   BookOpen, FlaskConical, Lightbulb, Microscope, FileText, Award,
@@ -2001,8 +2002,8 @@ const Research = () => {
     <div className="min-h-screen">
       <Header />
       <SEO
-        title="Research & Innovation at MITS Madanapalle  -  3,085 Scopus Papers"
-        description="MITS research: 3,085 Scopus publications, H-Index 70, ₹118.44 Cr funded projects, 200+ patents. Explore R&D cell, IPR, consultancy, MDRF and innovation ecosystem."
+        title="Research & Innovation at MITS Madanapalle"
+        description="MITS research: 3,085 Scopus papers, h-index 70, ₹118.44 Cr funded projects, 200+ patents, R&D cell, IPR, consultancy and MDRF."
         canonical="/research"
       />
       <main>
@@ -2071,6 +2072,34 @@ const Research = () => {
               <TabsContent value="mdrf"><MDRFSection /></TabsContent>
               <TabsContent value="wwrc"><WWRCSection /></TabsContent>
             </Tabs>
+          </div>
+        </section>
+        <section className="py-10 bg-muted/40 border-t border-border">
+          <div className="container mx-auto px-4 max-w-6xl">
+            <h2 className="font-display text-xl md:text-2xl font-bold text-foreground mb-2">
+              Doctoral Research &amp; Innovation Ecosystem Portals
+            </h2>
+            <p className="text-sm text-muted-foreground mb-4">
+              Connect with Ph.D. admissions, approved research supervisors, incubation cells, and academic departments at MITS Madanapalle.
+            </p>
+            <div className="flex flex-wrap gap-2.5">
+              {[
+                { label: "Ph.D. Admissions", to: "/phd-admissions" },
+                { label: "Ph.D. Research Thrust Areas", to: "/research-areas" },
+                { label: "Ph.D. Supervisors", to: "/phd-supervisors" },
+                { label: "R&D Cell", to: "/cells/rd-cell" },
+                { label: "Centre of Innovation & Incubation", to: "/cells/cii" },
+                { label: "Academic Departments", to: "/departments" },
+              ].map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-card border border-border text-xs sm:text-sm font-semibold text-foreground hover:border-primary hover:text-primary transition-colors"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
       </main>

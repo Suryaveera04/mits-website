@@ -33,7 +33,7 @@ const iccDocuments = [
   },
   {
     title: "The Gazette of India Notification on POSH - 2013 & 2016",
-    href: "http://www.mits.ac.in/assets/pdf/admin/1.1.Sexual-Harassment-at-Workplace-Act.pdf"
+    href: "https://mits.ac.in/assets/pdf/admin/1.1.Sexual-Harassment-at-Workplace-Act.pdf"
   },
   {
     title: "ICC Committee Members 2025-26",

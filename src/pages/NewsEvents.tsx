@@ -212,8 +212,8 @@ const NewsEvents = () => {
     <div className="min-h-screen bg-background">
       <Header />
       <SEO
-        title="MITS News & Events – Live Campus Updates, Seminars & Workshops"
-        description="Browse all live events and institutional updates from Madanapalle Institute of Technology & Science across CSE, Civil, Mechanical, BSH, MCA, MBA, ECE, EEE, AI/ML and more."
+        title="News, Events & Campus Updates | MITS Madanapalle"
+        description="Browse latest campus events, technical workshops, seminars and institutional updates across all engineering and management departments at MITS."
         canonical="/news-events"
       />
       <main className="pt-24 pb-20">
@@ -363,6 +363,35 @@ const NewsEvents = () => {
                 ))}
               </div>
             )}
+          </div>
+        </section>
+
+        <section className="py-12 bg-muted/20 border-t border-border">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h2 className="font-display text-xl md:text-2xl font-bold text-foreground mb-3">
+              Academic Seminars, Workshops &amp; Institutional Highlights at MITS Madanapalle
+            </h2>
+            <p className="text-sm text-muted-foreground leading-relaxed mb-5">
+              Stay updated with technical symposiums, IEEE and CSI chapter workshops, faculty development programmes, alumni interactions, and national-level hackathons hosted by Madanapalle Institute of Technology &amp; Science across its four schools and ten engineering and management departments.
+            </p>
+            <div className="flex flex-wrap gap-2.5">
+              {[
+                { label: "Campus Gallery", to: "/gallery" },
+                { label: "Campus Newsletters", to: "/newsletter" },
+                { label: "Academic Calendar", to: "/academic-calendar" },
+                { label: "Departments", to: "/departments" },
+                { label: "Placements", to: "/placements" },
+                { label: "Admissions", to: "/admissions" },
+              ].map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  className="px-4 py-2 rounded-full bg-card border border-border text-xs sm:text-sm font-semibold text-foreground hover:border-primary hover:text-primary transition-colors"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
           </div>
         </section>
       </main>

@@ -580,6 +580,30 @@ const NationalAdmissionsProcedure = () => {
             </div>
           </div>
         </ScrollReveal>
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm">
+          <h2 className="text-lg md:text-xl font-bold text-[#0f2a44] mb-2">Related Admissions &amp; Programme Links</h2>
+          <p className="text-sm text-slate-600 mb-4">
+            Explore full B.Tech, M.Tech, MBA and MCA admission portals, lateral entry eligibility, tuition fee schedules, and campus programmes at MITS Madanapalle.
+          </p>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { label: "Admissions Portal", to: "/admissions" },
+              { label: "International Admissions", to: "/international-admissions-procedure" },
+              { label: "Fee Structure & Scholarships", to: "/eligibility-and-fees" },
+              { label: "School of Engineering", to: "/school-of-engineering" },
+              { label: "Departments & Branches", to: "/departments" },
+              { label: "Contact Admissions", to: "/contact" },
+            ].map((link) => (
+              <Link
+                key={link.to}
+                to={link.to}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-[#8C0509] hover:text-[#8C0509] transition-colors"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </section>
       </main>
 
       <Footer />

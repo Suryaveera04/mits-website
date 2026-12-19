@@ -1,11 +1,17 @@
 import { Sparkles } from "lucide-react";
 import Header from '@/components/Header';
 import Footer from '@/components/Footer';
+import SEO from '@/components/SEO';
 import { Link } from 'react-router-dom';
 
 export default function PaarcCellEvents() {
   return (
     <div className="min-h-screen bg-[#fafaf7] text-slate-800">
+      <SEO
+        title="PAARC Cell Events & Planning Activities | MITS Madanapalle"
+        description="Events and institutional accreditation activities organized by Planning, Approvals, Accreditations & Rankings Cell (PAARC) at MITS Madanapalle."
+        canonical="/paarc-cell-events"
+      />
       <Header />
       {/* HERO BANNER – simplified */}
       <section className="relative pt-32 md:pt-44 pb-20 overflow-hidden" style={{

@@ -805,7 +805,7 @@ const allEdcActivities: ActivityItem[] = [
 ];
 
 const relatedCells = [
-  { label: "MITS Next New Venture Studio", to: "/venture-studio" },
+  { label: "MITS Next New Venture Studio", to: "/Venture-Studio" },
   { label: "Startup & Incubation Cell (NISP)", to: "/cells/startup" },
   { label: "Industry-Institute Interaction Cell (IIIC)", to: "/cells/iiic" },
   { label: "Design Thinking Studio (DTS)", to: "/cells/dts" },

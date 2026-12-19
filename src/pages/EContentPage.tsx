@@ -16,6 +16,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import {
   econtentDepartmentsData,
   DepartmentEContent,
@@ -91,6 +92,11 @@ const EContentPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-[#faf7f2] flex flex-col font-body">
+      <SEO
+        title="e-Content & Digital Learning Resources | MITS Madanapalle"
+        description="Access faculty e-Content, lecture notes, digital study materials and video lectures across departments at MITS Madanapalle."
+        canonical="/e-content"
+      />
       <Header />
 
       {/* Hero Section — Rich dark navy overlay for crystal clear contrast */}

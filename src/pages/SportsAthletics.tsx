@@ -9,7 +9,7 @@ const BASE = "https://mits.edu/";
 const SportsAthletics = () => (
   <div className="min-h-screen bg-gradient-to-b from-[#fdfbf7] via-white to-white">
     <Header />
-    <SEO title="Sports & Athletics | MITS Madanapalle" description="Explore the Department of Physical Education and Sports at MITS, including facilities, sports events, committees, gymnasium documents, and fitness initiatives." canonical="/sports-athletics" />
+    <SEO title="Sports & Athletics | MITS Madanapalle" description="Physical Education & Sports at MITS Madanapalle: outdoor grounds, indoor arenas, gymnasium, athletic events and fitness committees." canonical="/sports-athletics" />
     <main>
       <section
         className="relative overflow-hidden pt-32 pb-24 md:pt-44"

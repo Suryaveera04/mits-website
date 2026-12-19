@@ -57,7 +57,7 @@ const Footer = () => {
                   Get the details now
                 </Link>
                 <a
-                  href="https://mits.ac.in/public/uploads/static-pdf/MITS%20Deemed%20to%20be%20University%20Brochure%202027.pdf"
+                  href="https://mits.ac.in/public/uploads/static-pdf/MITS%20Deemed%20to%20be%20University%20Brochure%202026.pdf"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="inline-flex items-center justify-center px-4 py-2.5 rounded-md bg-[#b31317] hover:bg-[#990000] text-white text-sm font-bold uppercase tracking-wider transition-colors shadow-sm text-center"
@@ -98,6 +98,7 @@ const Footer = () => {
             <ul className="grid grid-cols-2 gap-x-4 gap-y-2 text-sm">
               {[
                 { label: "Departments", href: "/departments" },
+                { label: "School of Engineering", href: "/school-of-engineering" },
                 { label: "Library", href: "/library" },
                 { label: "Examinations", href: "/examinations" },
                 { label: "Research", href: "/research" },
@@ -106,7 +107,7 @@ const Footer = () => {
                 { label: "NAAC", href: "/naac" },
                 { label: "IQAC", href: "/iqac" },
                 { label: "Affiliations & Accreditations", href: "/affiliations-accreditations" },
-                { label: "Public Self Disclosures", href: "/psd" },
+                { label: "Public Self Disclosures", href: "/public-self-disclosures" },
                 { label: "Circulars", href: "/examinations" },
                 { label: "Cells & Committees", href: "/cells" },
                 { label: "MITS Radio", href: "/mits-radio" },

@@ -23,23 +23,23 @@ const BASE = "https://mits.edu/";
 const documents = [
   {
     title: "Ombudsperson by JNTUA",
-    href: "https://www.mits.ac.in/assets/pdf/admin/appointment%20of%20-%20OMBUDSMAN-Nomination.pdf"
+    href: "https://mits.ac.in/assets/pdf/admin/appointment%20of%20-%20OMBUDSMAN-Nomination.pdf"
   },
   {
     title: "Student Grievance Redressal Policy",
-    href: "https://www.mits.ac.in/assets/pdf/admin/Students%20Grievance%20Redressal%20Policy.pdf"
+    href: "https://mits.ac.in/assets/pdf/admin/Students%20Grievance%20Redressal%20Policy.pdf"
   },
   {
     title: "Student Grievance Redressal Committee 2025-26",
-    href: "https://www.mits.ac.in/assets/pdf/admin/Office%20Order-SGRC%20Appointment.pdf"
+    href: "https://mits.ac.in/assets/pdf/admin/Office%20Order-SGRC%20Appointment.pdf"
   },
   {
     title: "Student Grievance Redressal Committee 2024-25",
-    href: "https://www.mits.ac.in/assets/pdf/admin/Student%20Grievance%20Redressal%20Committee.pdf"
+    href: "https://mits.ac.in/assets/pdf/admin/Student%20Grievance%20Redressal%20Committee.pdf"
   },
   {
     title: "Grievances Redressed",
-    href: "https://www.mits.ac.in/assets/pdf/admin/GRC.pdf"
+    href: "https://mits.ac.in/assets/pdf/admin/GRC.pdf"
   }
 ];
 
@@ -508,7 +508,7 @@ export default function GrcView() {
                     { label: "IQAC", to: "/iqac" },
                     { label: "NAAC", to: "/naac" },
                     { label: "NIRF Rankings", to: "/nirf" },
-                    { label: "Public Disclosures", to: "/psd" }
+                    { label: "Public Disclosures", to: "/public-self-disclosures" }
                   ].map((p) => (
                     <Link
                       key={p.to}

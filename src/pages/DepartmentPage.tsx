@@ -31,6 +31,7 @@ import { motion } from "framer-motion";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
+import { DEPARTMENT_SEO_META, buildCourseSchema } from "@/data/seoMetadata";
 import { getDepartmentByKey, getDepartmentUnderGraduate, getDepartmentPostGraduate, getDepartmentMore, getDepartmentTopTabs } from "@/data/departmentData";
 import { Card, CardContent } from "@/components/ui/card";
 import InlineFacultyProfile from "@/components/InlineFacultyProfile";
@@ -1360,13 +1361,21 @@ const DepartmentPage = () => {
         }, {} as Record<string, typeof filteredFaculty>)
       : null;
 
+  const deptSeo = deptKey ? DEPARTMENT_SEO_META[deptKey] : undefined;
+  const fallbackDesc = `${dept.shortName} Department at MITS Madanapalle – ${dept.about.slice(0, 105).trim()}...`;
+  const seoTitle = deptSeo?.title || `${dept.name} Department – MITS Madanapalle`;
+  const seoDescription = deptSeo?.description || fallbackDesc;
+  const courseSchema = deptKey ? buildCourseSchema(deptKey, dept.name, seoDescription) : undefined;
+
   return (
     <div className="min-h-screen bg-background">
       <Header />
       <SEO
-        title={`${dept.name} Department – MITS Madanapalle`}
-        description={`${dept.shortName} Department at MITS Madanapalle – ${dept.about.slice(0, 120).trim()}...`}
+        title={seoTitle}
+        description={seoDescription}
+        keywords={deptSeo?.keywords}
         canonical={`/department/${deptKey}`}
+        jsonLd={courseSchema}
       />
 
       <div className="relative h-[240px] sm:h-[300px] md:h-[380px] overflow-hidden">

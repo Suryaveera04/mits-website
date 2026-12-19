@@ -10,12 +10,13 @@ import TestimonialsSection from "@/components/TestimonialsSection";
 import CampusLifeSection from "@/components/CampusLifeSection";
 import Footer from "@/components/Footer";
 import SEO from "@/components/SEO";
+import { CORE_SEO_META } from "@/data/seoMetadata";
 import FloatingAutonomousTab from "@/components/FloatingAutonomousTab";
 import AdmissionModal from "@/components/AdmissionModal";
 
 const orgSchema = {
   "@context": "https://schema.org",
-  "@type": "CollegeOrUniversity",
+  "@type": ["CollegeOrUniversity", "EducationalOrganization"],
   "name": "Madanapalle Institute of Technology & Science",
   "alternateName": "MITS Madanapalle",
   "url": "https://mits.ac.in/university",
@@ -33,17 +34,22 @@ const orgSchema = {
   "email": "info@mits.ac.in",
   "sameAs": [
     "https://mits.ac.in",
+    "https://mits.ac.in/university/",
     "https://www.facebook.com/MITSMadanapalle",
-    "https://www.linkedin.com/school/madanapalle-institute-of-technology-science"
+    "https://www.linkedin.com/school/madanapalle-institute-of-technology-science",
+    "https://www.youtube.com/@MITSMadanapalle",
+    "https://www.instagram.com/mits_madanapalle/"
   ]
 };
 
 const Index = () => {
+  const homeSeo = CORE_SEO_META.homepage;
   return (
     <div className="min-h-screen">
       <SEO
-        title="MITS Madanapalle – NAAC A+ Deemed University, Andhra Pradesh"
-        description="Madanapalle Institute of Technology & Science – NAAC A+ accredited Deemed University in AP. B.Tech, M.Tech, MBA & MCA. 94% placement rate, 200+ recruiters."
+        title={homeSeo.title}
+        description={homeSeo.description}
+        keywords={homeSeo.keywords}
         canonical="/"
         jsonLd={orgSchema}
       />

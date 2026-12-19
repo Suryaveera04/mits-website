@@ -215,8 +215,8 @@ export default function VentureStudio() {
   return (
     <div className="min-h-screen bg-[#fafaf7] text-slate-800">
       <SEO
-        title="Venture Studio – MITS Deemed to be University"
-        description="Venture Studio at MITS: Where Innovation Leads, the Future Follows. Empowering educators to cultivate innovation-driven ecosystems, student startups, and faculty ambassador leadership."
+        title="MITS Venture Studio – Innovation & Startups"
+        description="Venture Studio at MITS Madanapalle empowers student startups, innovation-driven ecosystems and faculty entrepreneurship leadership."
         canonical="/Venture-Studio"
       />
       <Header />

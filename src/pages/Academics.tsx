@@ -59,8 +59,8 @@ const Academics = () => {
     <div className="min-h-screen">
       <Header />
       <SEO
-        title="Academics at MITS Madanapalle – B.Tech, M.Tech, MBA, MCA"
-        description="Explore academic programmes at MITS Madanapalle – B.Tech, M.Tech, MBA, MCA across 4 schools. OBE curriculum, 600+ faculty, NBA-accredited departments, AICTE approved."
+        title="Academics at MITS Madanapalle – UG, PG & Ph.D."
+        description="Explore B.Tech, M.Tech, MBA, MCA & Ph.D. programmes across 4 schools at MITS Madanapalle with OBE curriculum and NBA accreditation."
         canonical="/academics"
       />
       <main>
@@ -124,6 +124,13 @@ const Academics = () => {
                         </li>
                       ))}
                     </ul>
+                    {school.name === "School of Engineering" && (
+                      <div className="mt-4 pt-3 border-t border-border">
+                        <Link to="/school-of-engineering" className="text-sm font-semibold text-primary hover:underline">
+                          Explore School of Engineering →
+                        </Link>
+                      </div>
+                    )}
                   </div>
                 </ScrollReveal>
               ))}
@@ -167,6 +174,9 @@ const Academics = () => {
             <ScrollReveal>
               <div className="text-center mb-14">
                 <h2 className="font-display text-3xl md:text-4xl font-bold text-foreground mb-4">Academic Framework</h2>
+                <p className="text-muted-foreground max-w-3xl mx-auto text-sm sm:text-base">
+                  MITS Madanapalle delivers Outcome-Based Education (OBE) under a Choice-Based Credit System across undergraduate, postgraduate, and doctoral programmes with industry-aligned laboratories, honours tracks, and experienced doctoral faculty.
+                </p>
               </div>
             </ScrollReveal>
             <div className="grid sm:grid-cols-2 lg:grid-cols-4 gap-6 max-w-5xl mx-auto">

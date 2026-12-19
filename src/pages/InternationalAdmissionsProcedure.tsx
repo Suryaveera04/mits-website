@@ -13,7 +13,7 @@ const InternationalAdmissionsProcedure = () => {
   return (
     <div className="min-h-screen bg-slate-50 flex flex-col font-sans">
       <SEO
-        title="International Admission Procedure – MITS Deemed to be University"
+        title="International Admission Procedure | MITS Madanapalle"
         description="Official international admission framework, NRI sponsorship, visa registration, AIU equivalency, and GCE A-Levels requirements."
         canonical="/international-admissions-procedure"
       />
@@ -260,6 +260,30 @@ const InternationalAdmissionsProcedure = () => {
             </div>
           </div>
         </ScrollReveal>
+        <section className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm">
+          <h2 className="text-lg md:text-xl font-bold text-[#0f2a44] mb-2">Related Admissions &amp; Academic Resources</h2>
+          <p className="text-sm text-slate-600 mb-4">
+            Review domestic admission criteria, scholarship &amp; SAARC tuition fee concessions, engineering branches, and direct university contact channels.
+          </p>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { label: "Admissions Hub", to: "/admissions" },
+              { label: "National Admissions Procedure", to: "/national-admissions-procedure" },
+              { label: "Fee Structure & Scholarships", to: "/eligibility-and-fees" },
+              { label: "School of Engineering", to: "/school-of-engineering" },
+              { label: "B.Tech Branches & Departments", to: "/departments" },
+              { label: "Contact Admissions Office", to: "/contact" },
+            ].map((link) => (
+              <Link
+                key={link.to}
+                to={link.to}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-[#b31317] hover:text-[#b31317] transition-colors"
+              >
+                {link.label}
+              </Link>
+            ))}
+          </div>
+        </section>
       </main>
 
       <Footer />

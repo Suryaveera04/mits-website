@@ -4,6 +4,7 @@ import { ExternalLink, FileText, Sparkles } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import { officialClubsTabs, OfficialClubTab } from "@/data/studentClubsData";
 
 const BASE = "https://mits.edu/";
@@ -245,6 +246,11 @@ export default function StudentClubs() {
 
   return (
     <div className="min-h-screen bg-[#fafaf7] text-slate-800">
+      <SEO
+        title="Student Clubs & Co-Curricular Activities | MITS"
+        description="Discover 17+ technical, cultural, social and innovation student clubs at MITS Madanapalle under the Student Activity Center (SAC)."
+        canonical="/studentclubs"
+      />
       <Header />
 
       {/* HERO SECTION - Exact match to other MITS pages (SacView, Cells, etc.) */}

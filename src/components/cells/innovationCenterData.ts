@@ -394,83 +394,83 @@ export const iicCalendarEventsData: InnovationEvent[] = [
   },
   {
     "title": "One Day Guest Lecture Report on “Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique” was organised by Department of Electrical and Electronics Engineering on 01st June 2023.",
-    "reportUrl": " assets/pdf/facility/Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique-min.pdf"
+    "reportUrl": "assets/pdf/facility/Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique-min.pdf"
   },
   {
     "title": "A Guest Lecture on \"Bigdata Technologies\" was organized by Department of Computer Science & Engineering on 20th May 2023.",
-    "reportUrl": " assets/pdf/facility/Bigdata Technologies-2023.pdf"
+    "reportUrl": "assets/pdf/facility/Bigdata Technologies-2023.pdf"
   },
   {
     "title": "An Industrial Visit to National Atmospheric Research Laboratory (NARL), Tirupati was organized by Department of Computer Science and Engineering on 21st April 2023.",
-    "reportUrl": " assets/pdf/facility/NARL-2023.pdf"
+    "reportUrl": "assets/pdf/facility/NARL-2023.pdf"
   },
   {
     "title": "A one-day National Level Student Technical Symposium RAIDS (Rise of Artificial Intelligence and Data Science) was organized by Department of Artificial Intelligence and Data Science on 19th April 2023.",
-    "reportUrl": " assets/pdf/facility/RAIDS2023.pdf"
+    "reportUrl": "assets/pdf/facility/RAIDS2023.pdf"
   },
   {
     "title": "One Day National Level Technical Symposium Invicta’2k23 was organised by Department Of Computer Science And Technology on 1st April 2023.",
-    "reportUrl": " assets/pdf/facility/INVICTA-2k23-CST.pdf"
+    "reportUrl": "assets/pdf/facility/INVICTA-2k23-CST.pdf"
   },
   {
     "title": "An Online Guest Lecture on “Cutting Edge Technology on Cloud Computing” was organized by Department of Computer Science & Engineering 18th March 2023.",
-    "reportUrl": " assets/pdf/facility/Cutting Edge Technology on Cloud Computing.pdf"
+    "reportUrl": "assets/pdf/facility/Cutting Edge Technology on Cloud Computing.pdf"
   },
   {
     "title": "One Day Online Workshop Report on “Encouraging Students for Research” was organised by Department of Electrical and Electronics Engineering 13th March 2023.",
-    "reportUrl": " assets/pdf/facility/Encouraging Students for Research.pdf"
+    "reportUrl": "assets/pdf/facility/Encouraging Students for Research.pdf"
   },
   {
     "title": "A Guest Lecture on \"Machine Learning and its Applications\" was organised by Department Of Computer Science And Technology on 16 February 2023.",
-    "reportUrl": " assets/pdf/facility/Machine Learning and its Applications-min.pdf"
+    "reportUrl": "assets/pdf/facility/Machine Learning and its Applications-min.pdf"
   },
   {
     "title": "A Webinar on “Entrepreneurial Uses of AI” was organized by Department of Artificial Intelligence & Data Science in association with Entrepreneurship Development Cell on 25th January 2023.",
-    "reportUrl": " assets/pdf/facility/Entrepreneurial Uses of AI-min.pdf"
+    "reportUrl": "assets/pdf/facility/Entrepreneurial Uses of AI-min.pdf"
   },
   {
     "title": "An Awareness programme on “How to Groom Entrepreneurs” was organised by Entrepreneurship Development Cell & Department of Computer Science & Engineering on 24th January 2023.",
-    "reportUrl": " assets/pdf/facility/How to Groom Entrepreneurs.pdf"
+    "reportUrl": "assets/pdf/facility/How to Groom Entrepreneurs.pdf"
   },
   {
     "title": "A Webinar on “Challenges and Opportunities in IT Sector” was organized by was organised by Department Of Computer Science And Technology on 09th January 2023.",
-    "reportUrl": " assets/pdf/facility/Challenges and Opportunities in IT Sector.pdf"
+    "reportUrl": "assets/pdf/facility/Challenges and Opportunities in IT Sector.pdf"
   },
   {
     "title": "A Guest Lecture on “Linux and Databases” was organised by Department of Computer Science and Technology on 07th January 2023.",
-    "reportUrl": " assets/pdf/facility/Linux and Databases.pdf"
+    "reportUrl": "assets/pdf/facility/Linux and Databases.pdf"
   },
   {
     "title": "An Industry Guest-Lecture Report on \"Entrepreneurship Opportunities in Solar Power\" was organised by Department of Electrical & Electronics Engineering on 29th December 2022.",
-    "reportUrl": " assets/pdf/facility/Entrepreneurship Opportunities in Solar Power-min.pdf"
+    "reportUrl": "assets/pdf/facility/Entrepreneurship Opportunities in Solar Power-min.pdf"
   },
   {
     "title": "One-Day workshop on “An Introduction to Research Document Preparation using LaTex” was organised by Department of Artificial Intelligence & Data Science in association MITS-IIC on 17th December 2022.",
-    "reportUrl": " assets/pdf/facility/An Introduction to Research Document Preparation using LaTex-min.pdf"
+    "reportUrl": "assets/pdf/facility/An Introduction to Research Document Preparation using LaTex-min.pdf"
   },
   {
     "title": "A Guest Lecture on \"Entrepreneurship Opportunities\" in ‘VLSI’ was organised by Department of Electrical and Electronics Engineering on 03rd December 2022.",
-    "reportUrl": " assets/pdf/facility/Guest Lecture VLSI-2023.pdf"
+    "reportUrl": "assets/pdf/facility/Guest Lecture VLSI-2023.pdf"
   },
   {
     "title": "One day skilled workshop on \"Fundamentals of PCB design\" was organised by Department of Electrical & Electronics Engineering on 19th November 2022.",
-    "reportUrl": " assets/pdf/facility/Fundamentals of PCB design.pdf"
+    "reportUrl": "assets/pdf/facility/Fundamentals of PCB design.pdf"
   },
   {
     "title": "A Report on Workshop on \"Real Time Cyber Security solutions\" was organised by Department Of Computer Science And Technology on 19 November 2022.",
-    "reportUrl": " assets/pdf/facility/Real Time Cyber Security solutions.pdf"
+    "reportUrl": "assets/pdf/facility/Real Time Cyber Security solutions.pdf"
   },
   {
     "title": "One Week Online Faculty Development Programme on Recent Tools & Techniques for Data Science and Artificial Intelligence in association with Institution Innovation Council from 19th to 26th September 2022.",
-    "reportUrl": " assets/pdf/facility/Recent Tools & Techniques for Data Science and Artificial Intelligence.pdf"
+    "reportUrl": "assets/pdf/facility/Recent Tools & Techniques for Data Science and Artificial Intelligence.pdf"
   },
   {
     "title": "An Industry Guest-Lecture on \"Solar Projects, Future Technology, Growth & Opportunities” was organised by Department of Electrical & Electronics Engineering on 17th September 2022.",
-    "reportUrl": " assets/pdf/facility/Report_Guest Lecture_17-09-2022-min.pdf"
+    "reportUrl": "assets/pdf/facility/Report_Guest Lecture_17-09-2022-min.pdf"
   },
   {
     "title": "A Five-days Faculty Development Program (Hybrid Mode) on “MATLAB Toolbox for IOT Application Development\" from 26th to 30th September 2022.",
-    "reportUrl": " assets/pdf/facility/MATLAB Toolbox for IOT Application Development.pdf"
+    "reportUrl": "assets/pdf/facility/MATLAB Toolbox for IOT Application Development.pdf"
   }
 ];
 
@@ -725,7 +725,7 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "One Day Guest Lecture Report on “Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique” was organised by Department of Electrical and Electronics Engineering on 01st June 2023.",
-    "reportUrl": " assets/pdf/facility/Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique-min.pdf"
+    "reportUrl": "assets/pdf/facility/Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique-min.pdf"
   },
   {
     "title": "A One Day Online Workshop on \"Application of Automated Machine Learning in Electrical Industry\" was conducted by the Department of Electrical and Electronics Engineering in association with IIC & ED Cell on 24th May, 2023.",
@@ -733,7 +733,7 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "A Guest Lecture on \"Bigdata Technologies\" was organized by Department of Computer Science & Engineering on 20th May 2023.",
-    "reportUrl": " assets/pdf/facility/Bigdata Technologies-2023.pdf"
+    "reportUrl": "assets/pdf/facility/Bigdata Technologies-2023.pdf"
   },
   {
     "title": "A one day online workshop on “Intellectual Property Rights (IPRs) and IP Management for Startup” was organized by MITS - Institution’s Innovation Centre Under MoE Recommended IIC Activity on 20th May 2023.",
@@ -749,7 +749,7 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "An Industrial Visit to National Atmospheric Research Laboratory (NARL), Tirupati was organized by Department of Computer Science and Engineering on 21st April 2023.",
-    "reportUrl": " assets/pdf/facility/NARL-2023.pdf"
+    "reportUrl": "assets/pdf/facility/NARL-2023.pdf"
   },
   {
     "title": "One Day Workshop on \"How to plan for start-up and Legal & Ethical Steps” organized by IIC Cell held on 13.04.2023.",
@@ -757,19 +757,19 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "A one-day National Level Student Technical Symposium RAIDS (Rise of Artificial Intelligence and Data Science) was organized by Department of Artificial Intelligence and Data Science on 19th April 2023.",
-    "reportUrl": " assets/pdf/facility/RAIDS2023.pdf"
+    "reportUrl": "assets/pdf/facility/RAIDS2023.pdf"
   },
   {
     "title": "One Day National Level Technical Symposium Invicta’2k23 was organised by Department Of Computer Science And Technology on 1st April 2023.",
-    "reportUrl": " assets/pdf/facility/INVICTA-2k23-CST.pdf"
+    "reportUrl": "assets/pdf/facility/INVICTA-2k23-CST.pdf"
   },
   {
     "title": "An Online Guest Lecture on “Cutting Edge Technology on Cloud Computing” was organized by Department of Computer Science & Engineering 18th March 2023.",
-    "reportUrl": " assets/pdf/facility/Cutting Edge Technology on Cloud Computing.pdf"
+    "reportUrl": "assets/pdf/facility/Cutting Edge Technology on Cloud Computing.pdf"
   },
   {
     "title": "One Day Online Workshop Report on “Encouraging Students for Research” was organised by Department of Electrical and Electronics Engineering 13th March 2023.",
-    "reportUrl": " assets/pdf/facility/Encouraging Students for Research.pdf"
+    "reportUrl": "assets/pdf/facility/Encouraging Students for Research.pdf"
   },
   {
     "title": "One Day Workshop on Achieving Problem-Solution Fit & Product-Market Fit – 23.02.2023.",
@@ -781,23 +781,23 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "A Guest Lecture on \"Machine Learning and its Applications\" was organised by Department Of Computer Science And Technology on 16 February 2023.",
-    "reportUrl": " assets/pdf/facility/Machine Learning and its Applications-min.pdf"
+    "reportUrl": "assets/pdf/facility/Machine Learning and its Applications-min.pdf"
   },
   {
     "title": "A Webinar on “Entrepreneurial Uses of AI” was organized by Department of Artificial Intelligence & Data Science in association with Entrepreneurship Development Cell on 25th January 2023.",
-    "reportUrl": " assets/pdf/facility/Entrepreneurial Uses of AI-min.pdf"
+    "reportUrl": "assets/pdf/facility/Entrepreneurial Uses of AI-min.pdf"
   },
   {
     "title": "An Awareness programme on “How to Groom Entrepreneurs” was organised by Entrepreneurship Development Cell & Department of Computer Science & Engineering on 24th January 2023.",
-    "reportUrl": " assets/pdf/facility/How to Groom Entrepreneurs.pdf"
+    "reportUrl": "assets/pdf/facility/How to Groom Entrepreneurs.pdf"
   },
   {
     "title": "A Webinar on “Challenges and Opportunities in IT Sector” was organized by was organised by Department Of Computer Science And Technology on 09th January 2023.",
-    "reportUrl": " assets/pdf/facility/Challenges and Opportunities in IT Sector.pdf"
+    "reportUrl": "assets/pdf/facility/Challenges and Opportunities in IT Sector.pdf"
   },
   {
     "title": "A Guest Lecture on “Linux and Databases” was organised by Department of Computer Science and Technology on 07th January 2023.",
-    "reportUrl": " assets/pdf/facility/Linux and Databases.pdf"
+    "reportUrl": "assets/pdf/facility/Linux and Databases.pdf"
   },
   {
     "title": "Emerging Technologies in IoT and Industry 4.0 – 12.01.2023.",
@@ -805,7 +805,7 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "An Industry Guest-Lecture Report on \"Entrepreneurship Opportunities in Solar Power\" was organised by Department of Electrical & Electronics Engineering on 29th December 2022.",
-    "reportUrl": " assets/pdf/facility/Entrepreneurship Opportunities in Solar Power-min.pdf"
+    "reportUrl": "assets/pdf/facility/Entrepreneurship Opportunities in Solar Power-min.pdf"
   },
   {
     "title": "Guest Lecture on “A talk on Entrepreneurship Skill, Attitude and Behavior Development” – 27.12.2022.",
@@ -813,7 +813,7 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "One-Day workshop on “An Introduction to Research Document Preparation using LaTex” was organised by Department of Artificial Intelligence & Data Science in association MITS-IIC on 17th December 2022.",
-    "reportUrl": " assets/pdf/facility/An Introduction to Research Document Preparation using LaTex-min.pdf"
+    "reportUrl": "assets/pdf/facility/An Introduction to Research Document Preparation using LaTex-min.pdf"
   },
   {
     "title": "Thermal Power Plant Engineering – 14.12.2022.",
@@ -825,7 +825,7 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "A Guest Lecture on \"Entrepreneurship Opportunities\" in ‘VLSI’ was organised by Department of Electrical and Electronics Engineering on 03rd December 2022.",
-    "reportUrl": " assets/pdf/facility/Guest Lecture VLSI-2023.pdf"
+    "reportUrl": "assets/pdf/facility/Guest Lecture VLSI-2023.pdf"
   },
   {
     "title": "MITS-INTERNAL-HACKATHON-2022 was organized by MITS Innovation Cell on 30th November 2022.",
@@ -837,11 +837,11 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "One day skilled workshop on \"Fundamentals of PCB design\" was organised by Department of Electrical & Electronics Engineering on 19th November 2022.",
-    "reportUrl": " assets/pdf/facility/Fundamentals of PCB design.pdf"
+    "reportUrl": "assets/pdf/facility/Fundamentals of PCB design.pdf"
   },
   {
     "title": "A Report on Workshop on \"Real Time Cyber Security solutions\" was organised by Department Of Computer Science And Technology on 19 November 2022.",
-    "reportUrl": " assets/pdf/facility/Real Time Cyber Security solutions.pdf"
+    "reportUrl": "assets/pdf/facility/Real Time Cyber Security solutions.pdf"
   },
   {
     "title": "National Education Day was celebrated on 11th November 2022.",
@@ -861,15 +861,15 @@ export const innovationAllEventsData: InnovationEvent[] = [
   },
   {
     "title": "One Week Online Faculty Development Programme on Recent Tools & Techniques for Data Science and Artificial Intelligence in association with Institution Innovation Council from 19th to 26th September 2022.",
-    "reportUrl": " assets/pdf/facility/Recent Tools & Techniques for Data Science and Artificial Intelligence.pdf"
+    "reportUrl": "assets/pdf/facility/Recent Tools & Techniques for Data Science and Artificial Intelligence.pdf"
   },
   {
     "title": "An Industry Guest-Lecture on \"Solar Projects, Future Technology, Growth & Opportunities” was organised by Department of Electrical & Electronics Engineering on 17th September 2022.",
-    "reportUrl": " assets/pdf/facility/Report_Guest Lecture_17-09-2022-min.pdf"
+    "reportUrl": "assets/pdf/facility/Report_Guest Lecture_17-09-2022-min.pdf"
   },
   {
     "title": "A Five-days Faculty Development Program (Hybrid Mode) on “MATLAB Toolbox for IOT Application Development\" from 26th to 30th September 2022.",
-    "reportUrl": " assets/pdf/facility/MATLAB Toolbox for IOT Application Development.pdf"
+    "reportUrl": "assets/pdf/facility/MATLAB Toolbox for IOT Application Development.pdf"
   },
   {
     "title": "IMPACT LECTURE SERIES 2022-23",

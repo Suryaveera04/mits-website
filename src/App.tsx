@@ -80,6 +80,7 @@ const StudentClubs = lazy(() => import("./pages/StudentClubs"));
 const FacultyInformation = lazy(() => import("./pages/FacultyInformation"));
 const PhdAdmissions = lazy(() => import("./pages/PhdAdmissions"));
 const ResearchAreas = lazy(() => import("./pages/ResearchAreas"));
+const SchoolOfEngineering = lazy(() => import("./pages/SchoolOfEngineering"));
 const NotFound = lazy(() => import("./pages/NotFound"));
 
 const queryClient = new QueryClient();
@@ -108,17 +109,12 @@ const appBasename =
     ? import.meta.env.BASE_URL.replace(/\/$/, "")
     : undefined;
 
-const App = () => (
-  <HelmetProvider>
-  <QueryClientProvider client={queryClient}>
-    <TooltipProvider>
-      <Toaster />
-      <Sonner />
-      <Router basename={appBasename} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
-        <ScrollToTop />
-        <ErrorBoundary>
-          <Suspense fallback={<LoadingSpinner />}>
-          <Routes>
+export const AppContent = () => (
+  <>
+    <ScrollToTop />
+    <ErrorBoundary>
+      <Suspense fallback={<LoadingSpinner />}>
+        <Routes>
             <Route path="/" element={<Index />} />
             <Route path="/about" element={<About />} />
             <Route path="/about/leadership" element={<Leadership />} />
@@ -171,6 +167,37 @@ const App = () => (
             <Route path="/infrastructure" element={<Infrastructure />} />
             <Route path="/facilities" element={<Infrastructure />} />
             <Route path="/departments" element={<Departments />} />
+            <Route path="/school-of-engineering" element={<SchoolOfEngineering />} />
+            <Route path="/university/school-of-engineering" element={<SchoolOfEngineering />} />
+            {/* Legacy URL redirects & compatibility aliases (SEO Migration Plan) */}
+            <Route path="/about-us" element={<Navigate to="/about" replace />} />
+            <Route path="/placement" element={<Navigate to="/placements" replace />} />
+            <Route path="/contactus" element={<Navigate to="/contact" replace />} />
+            <Route path="/academic-calendars" element={<Navigate to="/academic-calendar" replace />} />
+            <Route path="/scholarship-fees" element={<Navigate to="/eligibility-and-fees" replace />} />
+            <Route path="/university-exam" element={<Navigate to="/examinations" replace />} />
+            <Route path="/lib" element={<Navigate to="/library" replace />} />
+            <Route path="/newiqac1" element={<Navigate to="/iqac" replace />} />
+            <Route path="/radio-90" element={<Navigate to="/mits-radio" replace />} />
+            <Route path="/deans" element={<Navigate to="/about/deans" replace />} />
+            <Route path="/departmentheads" element={<Navigate to="/about/department-heads" replace />} />
+            <Route path="/mits-minutes-ec" element={<Navigate to="/about/executive-council" replace />} />
+            <Route path="/academics/programs" element={<Navigate to="/departments" replace />} />
+            <Route path="/programmes" element={<Navigate to="/departments" replace />} />
+            <Route path="/progarmme" element={<Navigate to="/departments" replace />} />
+            <Route path="/ugprogrammes" element={<Navigate to="/school-of-engineering" replace />} />
+            <Route path="/pgprogrammes" element={<Navigate to="/departments" replace />} />
+            <Route path="/school-of-computing" element={<Navigate to="/departments" replace />} />
+            <Route path="/school-of-management" element={<Navigate to="/departments" replace />} />
+            <Route path="/school-of-artificial-intelligence" element={<Navigate to="/departments" replace />} />
+            <Route path="/admission-form" element={<Navigate to="/admissions" replace />} />
+            <Route path="/enquiryform" element={<Navigate to="/admissions" replace />} />
+            <Route path="/enquiry-form" element={<Navigate to="/admissions" replace />} />
+            <Route path="/ugc-autonomous" element={<Navigate to="/affiliations-accreditations" replace />} />
+            <Route path="/cse-ai-ml" element={<Navigate to="/department/aiml" replace />} />
+            <Route path="/electronics-communication-engineering" element={<Navigate to="/department/ece" replace />} />
+            <Route path="/electrical-electronics-engineering" element={<Navigate to="/department/eee" replace />} />
+            <Route path="/basic-sciences-humanities" element={<Navigate to="/department/bsh" replace />} />
             <Route path="/library" element={<Library />} />
             <Route path="/examinations" element={<Examinations />} />
             <Route path="/nirf" element={<NIRF />} />
@@ -196,6 +223,16 @@ const App = () => (
             <Route path="/news-events/:slug" element={<NewsEventDetail />} />
             <Route path="/eligibility-and-fees" element={<EligibilityAndFees />} />
             <Route path="/cse-events" element={<CSEEventsPage />} />
+            <Route path="/department/9" element={<Navigate to="/department/cse" replace />} />
+            <Route path="/department/28" element={<Navigate to="/department/ai" replace />} />
+            <Route path="/department/26" element={<Navigate to="/department/cseds" replace />} />
+            <Route path="/department/27" element={<Navigate to="/department/csecs" replace />} />
+            <Route path="/department/4" element={<Navigate to="/department/cst" replace />} />
+            <Route path="/department/11" element={<Navigate to="/department/eee" replace />} />
+            <Route path="/department/8" element={<Navigate to="/department/me" replace />} />
+            <Route path="/department/6" element={<Navigate to="/department/ce" replace />} />
+            <Route path="/department/18" element={<Navigate to="/department/mca" replace />} />
+            <Route path="/department/5" element={<Navigate to="/department/mba" replace />} />
             <Route path="/department/:deptKey" element={<DepartmentPage />} />
             <Route path="/department/:deptKey/faculty/:slug" element={<FacultyProfilePage />} />
             <Route path="/department/:deptKey/:section" element={<DepartmentPage />} />
@@ -382,10 +419,22 @@ const App = () => (
         </Suspense>
       </ErrorBoundary>
       <FloatingWhatsApp />
-       </Router>
-    </TooltipProvider>
-  </QueryClientProvider>
+  </>
+);
+
+const App = () => (
+  <HelmetProvider>
+    <QueryClientProvider client={queryClient}>
+      <TooltipProvider>
+        <Toaster />
+        <Sonner />
+        <Router basename={appBasename} future={{ v7_startTransition: true, v7_relativeSplatPath: true }}>
+          <AppContent />
+        </Router>
+      </TooltipProvider>
+    </QueryClientProvider>
   </HelmetProvider>
 );
 
+export { queryClient };
 export default App;

@@ -101,8 +101,9 @@ export default function SkillDevelopmentCentre() {
     <div className="min-h-screen bg-slate-50 text-slate-800 flex flex-col font-sans">
       <SEO
         title="Skill Development Centre | MITS Madanapalle"
-        description="MITS-APSSDC Skill Development Centre fulfills growing industry needs by upgrading youth skills, offering Siemens t-SDI labs, Dassault Systemes 3D Experience, and CM Centre of Excellence."
+        description="MITS-APSSDC Skill Development Centre offers Siemens t-SDI labs, Dassault 3DExperience, and industry-ready engineering training."
         keywords="MITS Skill Development Centre, APSSDC MITS, Siemens t-SDI, Dassault Systemes 3D, CM Centre of Excellence, MITS skill development cell"
+        canonical="/skill-development-centre"
       />
 
       <Header />

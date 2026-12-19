@@ -316,7 +316,7 @@ const AboutMegaMenu = ({ open, onClose, onMouseEnter, onMouseLeave }: Props) => 
                               { label: "NAAC", href: "/naac" },
                               { label: "IQAC", href: "/iqac" },
                               { label: "Affiliations & Accreditations", href: "/affiliations-accreditations" },
-                              { label: "Public Self Disclosures", href: "/psd" },
+                              { label: "Public Self Disclosures", href: "/public-self-disclosures" },
                               { label: "Mandatory Disclosures", href: "/about/mandatory-disclosures" },
                             ].map((link) => (
                               <Link

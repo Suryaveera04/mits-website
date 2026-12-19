@@ -4,6 +4,7 @@ import { FileText, ExternalLink, Users, Search, ChevronRight, Shield } from "luc
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 
 const BASE = "https://mits.edu/";
 
@@ -84,6 +85,11 @@ export default function BogPage() {
 
   return (
     <div className="min-h-screen bg-[#fafaf7] text-slate-800 flex flex-col font-sans">
+      <SEO
+        title="Board of Governors (BoG) Minutes | MITS Madanapalle"
+        description="Official Governing Body and Governing Council meeting minutes and resolutions of Madanapalle Institute of Technology & Science (MITS)."
+        canonical="/bog"
+      />
       <Header />
 
       {/* HERO BANNER - Exact match to https://mits.ac.in/bog */}

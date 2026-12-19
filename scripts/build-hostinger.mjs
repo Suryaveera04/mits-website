@@ -26,21 +26,32 @@ try {
   execSync("node scripts/generate-sitemap.mjs", { stdio: "inherit", cwd: ROOT_DIR, env: process.env });
 
   // 4. Run Vite build with base="/"
-  console.log("\n[3/4] Building production bundles with Vite (base: /)...");
+  console.log("\n[3/5] Building production bundles with Vite (base: /)...");
   execSync("npx vite build --base=/", { stdio: "inherit", cwd: ROOT_DIR, env: process.env });
 
-  // 4. Ensure dist/.htaccess is present with correct root rules
-  console.log("\n[3/3] Verifying .htaccess in dist/ for Hostinger...");
-  const htaccessContent = `# Hostinger Apache / LiteSpeed SPA Configuration
+  // 5. Pre-render all static routes for crawler visibility
+  console.log("\n[4/5] Pre-rendering static HTML routes...");
+  execSync("node scripts/prerender.mjs", { stdio: "inherit", cwd: ROOT_DIR, env: process.env });
+
+  // 6. Ensure dist/.htaccess is present with correct root rules
+  console.log("\n[5/5] Verifying .htaccess in dist/ for Hostinger...");
+  const htaccessContent = `# Hostinger Apache / LiteSpeed SPA & Prerender Configuration
+DirectorySlash Off
+ErrorDocument 404 /404.html
+
 <IfModule mod_mime.c>
   AddType application/manifest+json .webmanifest
 </IfModule>
 
 <IfModule mod_headers.c>
   Header always unset Content-Security-Policy
-  Header always set Content-Security-Policy "default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https:; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https:;"
-  
-  <FilesMatch "^(index\\.html)$">
+  Header always set Content-Security-Policy "default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https:; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https:; frame-ancestors 'self';"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=300" "expr=%{HTTPS} == 'on' || %{HTTP:X-Forwarded-Proto} == 'https'"
+
+  <FilesMatch "\\.(html)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
     Header set Pragma "no-cache"
     Header set Expires "0"
@@ -51,13 +62,29 @@ try {
   RewriteEngine On
   RewriteBase /
 
-  # Allow direct access to existing files and directories
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteCond %{REQUEST_URI} !\\.webmanifest$
+  # Legacy path 301 redirects
+  RewriteRule ^about-us/?$ /about [R=301,L,NC]
+  RewriteRule ^placement/?$ /placements [R=301,L,NC]
+  RewriteRule ^contactus/?$ /contact [R=301,L,NC]
+  RewriteRule ^academics/programs/?$ /departments [R=301,L,NC]
+  RewriteRule ^department/9/?$ /department/cse [R=301,L,NC]
+  RewriteRule ^cse-ai-ml/?$ /department/aiml [R=301,L,NC]
 
-  # Route all other URLs to index.html for React Router
-  RewriteRule ^ index.html [L]
+  # Serve pre-rendered directory index.html with HTTP 200
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*?)/?$ $1/index.html [L]
+
+  # Allow direct access to existing files
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_URI} \\.webmanifest$
+  RewriteRule ^ - [L]
+
+  # Route dynamic sub-routes to index.html for React Router
+  RewriteRule ^(department|placements|news-events|cells|about|faculty|international-relations|sdg|aqarcriteria|career|school-of-engineering)(/|$) index.html [L,NC]
+
+  # Return real HTTP 404 for unknown paths
+  RewriteRule ^ - [R=404,L]
 </IfModule>
 `;
 

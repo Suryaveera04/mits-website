@@ -199,18 +199,39 @@ const AcademicRegulations = () => {
             </div>
 
             {/* Info Footer Callout */}
-            <div className="mt-8 p-4 rounded-xl bg-amber-500/10 border border-amber-500/20 text-center sm:flex sm:items-center sm:justify-between gap-4 text-xs sm:text-sm text-amber-900">
-              <div className="flex items-center justify-center sm:justify-start gap-2 mb-2 sm:mb-0">
-                <BookOpen className="w-4 h-4 text-amber-600 flex-shrink-0" />
-                <span>Need complete syllabus or curriculum details?</span>
+            <div className="mt-8 p-5 rounded-xl bg-amber-500/10 border border-amber-500/20 space-y-3 text-xs sm:text-sm text-amber-950">
+              <div className="sm:flex sm:items-center sm:justify-between gap-4">
+                <div className="flex items-center gap-2 mb-2 sm:mb-0">
+                  <BookOpen className="w-4 h-4 text-amber-700 flex-shrink-0" />
+                  <span className="font-semibold">Outcome-Based Education (OBE) &amp; Choice-Based Credit System (CBCS)</span>
+                </div>
+                <Link
+                  to="/curriculum-academic-syllabus"
+                  className="inline-flex items-center gap-1 font-semibold text-[#8b0000] hover:underline"
+                >
+                  <span>View R25 &amp; R26 Curriculum &amp; Syllabi</span>
+                  <span>&rarr;</span>
+                </Link>
               </div>
-              <Link
-                to="/academics"
-                className="inline-flex items-center gap-1 font-semibold text-[#8b0000] hover:underline"
-              >
-                <span>Explore Departments & Courses</span>
-                <span>&rarr;</span>
-              </Link>
+              <p className="text-slate-700 leading-relaxed">
+                MITS Deemed to be University follows transparent UG and PG academic regulations governing B.Tech, M.Tech, MBA, MCA, BBA, and BCA credit requirements, continuous internal evaluation, semester-end examinations, internship credits, honors/minors tracks, and degree award eligibility.
+              </p>
+              <div className="flex flex-wrap gap-2 pt-1">
+                {[
+                  { label: "Academics Overview", to: "/academics" },
+                  { label: "Departments & Branches", to: "/departments" },
+                  { label: "Academic Calendar", to: "/academic-calendar" },
+                  { label: "Examinations", to: "/examinations" },
+                ].map((link) => (
+                  <Link
+                    key={link.to}
+                    to={link.to}
+                    className="px-3 py-1 rounded-full bg-white border border-amber-500/30 font-semibold text-[#0f2a44] hover:text-[#8b0000]"
+                  >
+                    {link.label}
+                  </Link>
+                ))}
+              </div>
             </div>
           </div>
         </section>

@@ -302,7 +302,7 @@ export default function UhvcView() {
                     { label: "IQAC", to: "/cells/iqac" },
                     { label: "NAAC", to: "/naac" },
                     { label: "NIRF Rankings", to: "/nirf" },
-                    { label: "Public Disclosures", to: "/psd" },
+                    { label: "Public Disclosures", to: "/public-self-disclosures" },
                   ].map((p) => (
                     <Link
                       key={p.to}

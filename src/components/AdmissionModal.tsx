@@ -60,7 +60,7 @@ export const AdmissionModal = () => {
   const handleImageError = () => {
     const fallbacks = [
       "/global-rank.jpg",
-      "https://www.mits.ac.in/global-rank.jpg",
+      "https://mits.ac.in/global-rank.jpg",
       `${BASE}mitsuniversity.jpg`,
       "/mitsuniversity.jpg",
       `${BASE}Hero-Section/admissions.png`,

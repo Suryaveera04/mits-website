@@ -1,29 +1,89 @@
+# Disable automatic trailing-slash 301 redirect on pre-rendered directories
+DirectorySlash Off
+ErrorDocument 404 /university/404.html
+
 # Correct MIME type for web manifest
 <IfModule mod_mime.c>
   AddType application/manifest+json .webmanifest
 </IfModule>
 
-# Prevent browser caching of index.html so fresh JS bundles load instantly
+# Security & Cache Headers (Audit A15)
 <IfModule mod_headers.c>
   Header always unset Content-Security-Policy
-  Header always set Content-Security-Policy "default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https:; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https:;"
-  
-  <FilesMatch "^(index\.html)$">
+  Header always set Content-Security-Policy "default-src 'self' 'unsafe-inline' 'unsafe-eval' data: blob: https:; img-src 'self' data: blob: https:; font-src 'self' data: https://fonts.gstatic.com; connect-src 'self' https:; frame-ancestors 'self';"
+  Header always set X-Content-Type-Options "nosniff"
+  Header always set Referrer-Policy "strict-origin-when-cross-origin"
+  Header always set X-Frame-Options "SAMEORIGIN"
+  Header always set Strict-Transport-Security "max-age=300" "expr=%{HTTPS} == 'on' || %{HTTP:X-Forwarded-Proto} == 'https'"
+
+  <FilesMatch "\.(html)$">
     Header set Cache-Control "no-cache, no-store, must-revalidate"
     Header set Pragma "no-cache"
     Header set Expires "0"
   </FilesMatch>
 </IfModule>
 
-# BrowserRouter support — rewrite all non-file requests to index.html
+# Single-hop Redirects, Pre-rendered Directory Resolution & Route-aware 404
 <IfModule mod_rewrite.c>
   RewriteEngine On
+  RewriteBase /university/
 
-  # Skip real files, directories and manifest
-  RewriteCond %{REQUEST_FILENAME} !-f
-  RewriteCond %{REQUEST_FILENAME} !-d
-  RewriteCond %{REQUEST_URI} !\.webmanifest$
+  # 1. Exact single-hop 301 legacy path redirects (SEO Migration Plan)
+  RewriteRule ^about-us/?$ https://mits.ac.in/university/about [R=301,L,NC]
+  RewriteRule ^placement/?$ https://mits.ac.in/university/placements [R=301,L,NC]
+  RewriteRule ^contactus/?$ https://mits.ac.in/university/contact [R=301,L,NC]
+  RewriteRule ^academic-calenders/?$ https://mits.ac.in/university/academic-calendar [R=301,L,NC]
+  RewriteRule ^academic-calendars/?$ https://mits.ac.in/university/academic-calendar [R=301,L,NC]
+  RewriteRule ^scholarship-fees/?$ https://mits.ac.in/university/eligibility-and-fees [R=301,L,NC]
+  RewriteRule ^university-exam/?$ https://mits.ac.in/university/examinations [R=301,L,NC]
+  RewriteRule ^lib/?$ https://mits.ac.in/university/library [R=301,L,NC]
+  RewriteRule ^newiqac1/?$ https://mits.ac.in/university/iqac [R=301,L,NC]
+  RewriteRule ^radio-90/?$ https://mits.ac.in/university/mits-radio [R=301,L,NC]
+  RewriteRule ^deans/?$ https://mits.ac.in/university/about/deans [R=301,L,NC]
+  RewriteRule ^departmentheads/?$ https://mits.ac.in/university/about/department-heads [R=301,L,NC]
+  RewriteRule ^mits-minutes-ec/?$ https://mits.ac.in/university/about/executive-council [R=301,L,NC]
+  RewriteRule ^academics/programs/?$ https://mits.ac.in/university/departments [R=301,L,NC]
+  RewriteRule ^programmes/?$ https://mits.ac.in/university/departments [R=301,L,NC]
+  RewriteRule ^progarmme/?$ https://mits.ac.in/university/departments [R=301,L,NC]
+  RewriteRule ^ugprogrammes/?$ https://mits.ac.in/university/school-of-engineering [R=301,L,NC]
+  RewriteRule ^pgprogrammes/?$ https://mits.ac.in/university/departments [R=301,L,NC]
+  RewriteRule ^admission-form/?$ https://mits.ac.in/university/admissions [R=301,L,NC]
+  RewriteRule ^enquiryform/?$ https://mits.ac.in/university/admissions [R=301,L,NC]
+  RewriteRule ^ugc-autonomous/?$ https://mits.ac.in/university/affiliations-accreditations [R=301,L,NC]
+  RewriteRule ^department/9/?$ https://mits.ac.in/university/department/cse [R=301,L,NC]
+  RewriteRule ^cse-ai-ml/?$ https://mits.ac.in/university/department/aiml [R=301,L,NC]
+  RewriteRule ^department/28/?$ https://mits.ac.in/university/department/ai [R=301,L,NC]
+  RewriteRule ^department/26/?$ https://mits.ac.in/university/department/cseds [R=301,L,NC]
+  RewriteRule ^department/27/?$ https://mits.ac.in/university/department/csecs [R=301,L,NC]
+  RewriteRule ^department/4/?$ https://mits.ac.in/university/department/cst [R=301,L,NC]
+  RewriteRule ^electronics-communication-engineering/?$ https://mits.ac.in/university/department/ece [R=301,L,NC]
+  RewriteRule ^electrical-electronics-engineering/?$ https://mits.ac.in/university/department/eee [R=301,L,NC]
+  RewriteRule ^department/11/?$ https://mits.ac.in/university/department/eee [R=301,L,NC]
+  RewriteRule ^department/8/?$ https://mits.ac.in/university/department/me [R=301,L,NC]
+  RewriteRule ^department/6/?$ https://mits.ac.in/university/department/ce [R=301,L,NC]
+  RewriteRule ^department/18/?$ https://mits.ac.in/university/department/mca [R=301,L,NC]
+  RewriteRule ^department/5/?$ https://mits.ac.in/university/department/mba [R=301,L,NC]
+  RewriteRule ^basic-sciences-humanities/?$ https://mits.ac.in/university/department/bsh [R=301,L,NC]
 
-  # Rewrite everything else to index.html
-  RewriteRule ^ index.html [L]
+  # 2. Enforce HTTPS and non-www on mits.ac.in in a single hop
+  RewriteCond %{HTTP_HOST} ^www\.mits\.ac\.in$ [NC,OR]
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP_HOST} ^(www\.)?mits\.ac\.in$ [NC]
+  RewriteRule ^(.*)$ https://mits.ac.in/university/$1 [R=301,L]
+
+  # 3. Serve pre-rendered directory index.html with HTTP 200 (no trailing-slash redirect)
+  RewriteCond %{REQUEST_FILENAME} -d
+  RewriteCond %{REQUEST_FILENAME}/index.html -f
+  RewriteRule ^(.*?)/?$ $1/index.html [L]
+
+  # 4. Serve existing static files directly
+  RewriteCond %{REQUEST_FILENAME} -f [OR]
+  RewriteCond %{REQUEST_URI} \.webmanifest$
+  RewriteRule ^ - [L]
+
+  # 5. Dynamic SPA sub-routes fallback to index.html
+  RewriteRule ^(department|placements|news-events|cells|about|faculty|international-relations|sdg|aqarcriteria|career|school-of-engineering)(/|$) index.html [L,NC]
+
+  # 6. Return real HTTP 404 for unknown URLs (never 200 app-shell for invalid URLs)
+  RewriteRule ^ - [R=404,L]
 </IfModule>

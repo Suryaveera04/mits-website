@@ -224,8 +224,8 @@ const Library = () => {
   return (
     <div className="min-h-screen bg-background font-body text-foreground">
       <SEO
-        title="Central Library | MITS Madanapalle — Print, Digital & Research Access"
-        description="Explore the Central Library at MITS Madanapalle. Access 64,000+ volumes, 14,000+ e-books, IEEE, Springer, EBSCO databases, SOUL 3.0 OPAC and DELNET services."
+        title="Central Library & Digital Resources | MITS"
+        description="Central Library at MITS Madanapalle with 64,000+ books, 14,000+ e-books, IEEE, Springer, EBSCO journals, SOUL 3.0 OPAC and DELNET access."
         canonical="/library"
       />
 

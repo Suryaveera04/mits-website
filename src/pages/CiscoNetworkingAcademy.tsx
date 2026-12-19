@@ -88,8 +88,8 @@ const CiscoNetworkingAcademy = () => {
   return (
     <div className="min-h-screen bg-[#f8fafc] text-slate-800 flex flex-col font-sans">
       <SEO
-        title="Cisco Networking Academy @ MITS – CCNA Training & Certification"
-        description="Explore the Cisco Networking Academy at MITS Madanapalle. CCNA training, self-paced certification courses, Cisco Networking Club, and skill development in networking and cybersecurity."
+        title="Cisco Networking Academy – CCNA Training | MITS"
+        description="Explore Cisco Networking Academy at MITS Madanapalle: CCNA certification training, self-paced courses, labs and cybersecurity skills."
         canonical="/cisco-networking-academy"
       />
       <Header />
@@ -809,6 +809,34 @@ const CiscoNetworkingAcademy = () => {
             </section>
           </div>
         </div>
+
+        <section className="bg-white border-t border-slate-200 py-10 mt-6">
+          <div className="container mx-auto px-4 max-w-5xl">
+            <h3 className="font-display text-xl font-bold text-[#0f2a44] mb-2">
+              Industry Certification, Computing Labs &amp; Placement Readiness
+            </h3>
+            <p className="text-sm text-slate-600 leading-relaxed mb-4">
+              Through the MITS Cisco Networking Academy, students gain hands-on training in CCNA Routing and Switching, Cybersecurity Essentials, Python programming, and enterprise networking infrastructure, strengthening employability across global IT and telecom recruiters.
+            </p>
+            <div className="flex flex-wrap gap-2.5">
+              {[
+                { label: "Cisco Self-Paced Courses", to: "/cisco-self-paced-courses" },
+                { label: "Skill Development Centre", to: "/skill-development-centre" },
+                { label: "CSE Department", to: "/department/cse" },
+                { label: "CSE (Cyber Security)", to: "/department/csecs" },
+                { label: "Placements", to: "/placements" },
+              ].map((item) => (
+                <Link
+                  key={item.to}
+                  to={item.to}
+                  className="px-4 py-2 rounded-full bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-[#0f2a44]"
+                >
+                  {item.label}
+                </Link>
+              ))}
+            </div>
+          </div>
+        </section>
       </main>
 
       <Footer />

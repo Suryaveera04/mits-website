@@ -10,6 +10,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { cn, slugify } from "@/lib/utils";
 import {
@@ -1741,6 +1742,11 @@ const InternationalRelations = () => {
 
   return (
     <div className="ir-canvas min-h-screen" style={{ perspective: "1400px" }}>
+      <SEO
+        title="International Relations & Global MoUs | MITS Madanapalle"
+        description="Explore MITS Madanapalle International Relations: global university MoUs, foreign internships, fellowships, Stanford UIF and student exchange programmes."
+        canonical="/international-relations"
+      />
       <Header />
       <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />
 

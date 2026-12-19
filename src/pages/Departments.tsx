@@ -7,6 +7,8 @@ import { Button } from "@/components/ui/button";
 import { Input } from "@/components/ui/input";
 import { Link } from "react-router-dom";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
+import { CORE_SEO_META } from "@/data/seoMetadata";
 
 // MITS Theme Colors
 const THEME = {
@@ -57,7 +59,7 @@ const schools = [
         labHighlights: ["Structural Lab", "BIM Center", "Geotech Lab"],
         placementStrength: "80% | ₹9 LPA Avg",
         mission: "To prepare civil engineers for designing and constructing sustainable infrastructure.",
-        externalLink: "http://www.mits.ac.in/department/6",
+        externalLink: "https://mits.ac.in/department/6",
       },
       {
         key: "eee",
@@ -75,7 +77,7 @@ const schools = [
         labHighlights: ["Power Systems Lab", "Renewable Energy Lab", "HV Lab"],
         placementStrength: "85% | ₹10 LPA Avg",
         mission: "To produce electrical engineers capable of designing and implementing electrical systems for sustainable energy.",
-        externalLink: "http://www.mits.ac.in/department/11",
+        externalLink: "https://mits.ac.in/department/11",
       },
       {
         key: "me",
@@ -93,7 +95,7 @@ const schools = [
         labHighlights: ["CAD/CAM Lab", "Manufacturing Workshop", "Thermal Lab"],
         placementStrength: "88% | ₹11 LPA Avg",
         mission: "To develop mechanical engineers with strong fundamentals and expertise in design, manufacturing, and thermal systems.",
-        externalLink: "http://www.mits.ac.in/department/8",
+        externalLink: "https://mits.ac.in/department/8",
       },
       {
         key: "ece",
@@ -137,7 +139,7 @@ const schools = [
         labHighlights: ["AI Research Lab", "Cloud Center", "Cyber Security Ops"],
         placementStrength: "98% | ₹18 LPA Avg",
         mission: "To prepare students as world-class computer science professionals with expertise in emerging technologies.",
-        externalLink: "https://www.mits.ac.in/department/9",
+        externalLink: "https://mits.ac.in/department/9",
       },
       {
         key: "cst",
@@ -173,7 +175,7 @@ const schools = [
         labHighlights: ["SOC Center", "Ethical Hacking Lab", "Forensics Lab"],
         placementStrength: "92% | ₹15 LPA Avg",
         mission: "To produce cybersecurity professionals capable of protecting digital infrastructure.",
-        externalLink: "http://www.mits.ac.in/department/27",
+        externalLink: "https://mits.ac.in/department/27",
       },
       {
         key: "mca",
@@ -261,7 +263,7 @@ const schools = [
         labHighlights: ["Big Data Lab", "Data Viz Center", "ML Research Lab"],
         placementStrength: "95% | ₹16 LPA Avg",
         mission: "To develop data-driven problem solvers equipped with analytical skills for the modern data economy.",
-        externalLink: "http://www.mits.ac.in/department/26",
+        externalLink: "https://mits.ac.in/department/26",
       },
       {
         key: "ai",
@@ -279,7 +281,7 @@ const schools = [
         labHighlights: ["Research Lab", "XAI Center", "Agent Systems Lab"],
         placementStrength: "94% | ₹18 LPA Avg",
         mission: "To train students in the theoretical and applied foundations of artificial intelligence.",
-        externalLink: "https://www.mits.ac.in/department/28",
+        externalLink: "https://mits.ac.in/department/28",
       }
     ]
   },
@@ -397,6 +399,12 @@ const Departments = () => {
 
   return (
     <div className="min-h-screen bg-gradient-to-b from-gray-50 to-gray-100">
+      <SEO
+        title={CORE_SEO_META.departments.title}
+        description={CORE_SEO_META.departments.description}
+        keywords={CORE_SEO_META.departments.keywords}
+        canonical="/departments"
+      />
       <Header />
       <main className="pt-0">
         {/* HERO SECTION - Exact match to Library page layout and typography */}
@@ -411,16 +419,16 @@ const Departments = () => {
           <div className="absolute inset-0 bg-black/15 bg-gradient-to-b from-black/10 via-black/5 to-black/20" />
           <div className="relative z-10 container mx-auto px-4 text-center">
             <p className="text-[#ffb300] font-bold tracking-[0.2em] uppercase text-xs sm:text-sm mb-4">
-              ACADEMIC DEPARTMENTS
+              ACADEMIC DEPARTMENTS &amp; B.TECH BRANCHES
             </p>
             <h1
               className="font-display text-4xl sm:text-5xl md:text-6xl font-bold mb-5 text-white tracking-tight"
               style={{ fontFamily: "var(--font-display)" }}
             >
-              Departments <span className="text-[#ffd15c]">&amp; Schools</span>
+              Departments <span className="text-[#ffd15c]">&amp; B.Tech Branches</span>
             </h1>
             <p className="text-white/90 text-base sm:text-lg md:text-xl max-w-3xl mx-auto leading-relaxed font-normal">
-              Explore our academic excellence across disciplines
+              Explore our engineering branches list and postgraduate schools across Computer Science, AI &amp; ML, Data Science, ECE, EEE, Mechanical, Civil, MBA &amp; MCA.
             </p>
           </div>
 

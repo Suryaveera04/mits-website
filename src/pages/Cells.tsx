@@ -20,6 +20,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import ScrollReveal from "@/components/ScrollReveal";
 import { cellCategories, type CellItem, type CellCategory } from "@/data/cellsData";
 import { cellsDetailData } from "@/data/cellsDetailData";
@@ -99,6 +100,11 @@ export default function Cells() {
 
   return (
     <div className="min-h-screen bg-[#fafaf7]">
+      <SEO
+        title="Campus Cells, Committees & Student Societies | MITS"
+        description="Explore statutory cells, ICC, Anti-Ragging, IQAC, R&D, EDC, NSS, NCC, IEEE & CSI chapters at Madanapalle Institute of Technology & Science."
+        canonical="/cells"
+      />
       <Header />
 
       {/* HERO BANNER */}
@@ -468,7 +474,7 @@ export default function Cells() {
                 { label: "Internal Quality (IQAC)", to: "/iqac" },
                 { label: "NAAC Accreditations", to: "/naac" },
                 { label: "NIRF Rankings Data", to: "/nirf" },
-                { label: "Public Disclosures (PSD)", to: "/psd" },
+                { label: "Public Disclosures (PSD)", to: "/public-self-disclosures" },
               ].map((portal) => (
                 <Link
                   key={portal.to}

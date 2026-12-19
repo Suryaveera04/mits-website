@@ -122,28 +122,28 @@ export default function PhdAdmissions({ initialView }: PhdAdmissionsProps) {
       case "supervisors-january":
         return {
           title: "Admissions for Ph.D. Programs January 2026-27",
-          pageTitle: "List of Eligible Supervisors for Ph.D. Admissions 2026-27 (January Session) | MITS Deemed to be University",
-          description: "Department wise list of eligible research supervisors for Ph.D. Admissions 2026-27 January Session at MITS Deemed to be University.",
+          pageTitle: "Ph.D. Supervisors 2026-27 (Jan Session) | MITS",
+          description: "Department-wise list of eligible Ph.D. research supervisors for 2026-27 January Session at MITS Madanapalle.",
           deptTitle: "Eligible Supervisor's for Ph.D. Admissions 2026-27",
         };
       case "supervisors-july":
         return {
           title: "Admissions for Ph.D. Programs July 2026-27",
-          pageTitle: "List of Eligible Supervisors for Ph.D. Admissions 2026-27 (July Session) | MITS Deemed to be University",
-          description: "Department wise list of eligible research supervisors for Ph.D. Admissions 2026-27 July Session at MITS Deemed to be University.",
+          pageTitle: "Ph.D. Supervisors 2026-27 (July Session) | MITS",
+          description: "Department-wise list of eligible Ph.D. research supervisors for 2026-27 July Session at MITS Madanapalle.",
           deptTitle: "Eligible Supervisor's for Ph.D. Admissions 2026-27",
         };
       case "july":
         return {
           title: "Admissions for Ph.D. Programs July 2026-27",
-          pageTitle: "Admissions for Ph.D. Programs July 2026-27 | MITS Deemed to be University",
+          pageTitle: "Ph.D. Admissions July 2026-27 | MITS Madanapalle",
           description: "MITS Ph.D. Admissions July 2026-27 Session - MITSDAT Syllabus, Notifications, Regulations, and Results.",
           deptTitle: "Department wise Syllabus for MITSDAT Exam 2026-27 July Session",
         };
       case "research-areas":
         return {
           title: "Admissions for Ph.D. Programs - Research Areas",
-          pageTitle: "Ph.D. Research Areas | MITS Deemed to be University",
+          pageTitle: "Ph.D. Research Thrust Areas | MITS Madanapalle",
           description: "Explore Department-wise Doctoral Research Thrust Areas at MITS Deemed to be University.",
           deptTitle: "Department wise Research Areas",
         };
@@ -151,7 +151,7 @@ export default function PhdAdmissions({ initialView }: PhdAdmissionsProps) {
       default:
         return {
           title: "Admissions for Ph.D. Programs January 2026-27",
-          pageTitle: "Admissions for Ph.D. Programs January 2026-27 | MITS Deemed to be University",
+          pageTitle: "Ph.D. Admissions Jan 2026-27 | MITS Madanapalle",
           description: "MITS Ph.D. Admissions January 2026-27 Session - MITSDAT Syllabus, Question Paper Pattern, Regulations, and Fee Structure.",
           deptTitle: "Department wise Syllabus for MITSDAT Exam 2026-27 January Session",
         };

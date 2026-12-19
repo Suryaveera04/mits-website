@@ -615,9 +615,9 @@ percentage: "98%",
       { title: "Faculty List 2024-25", url: "https://mits.ac.in/assets/pdf/cse/CSE%20CAY%202024-25.pdf" },
       { title: "Placement Statistics 2023-24", url: "https://mits.ac.in/assets/pdf/cse/AY%202023-24%20Placement%20Statistics.pdf" },
       { title: "Stock Register", url: "https://mits.ac.in/assets/pdf/stock-registers/CSE%20Stock%20Register.pdf" },
-      { title: "BoS 2024-25", url: "https://www.mits.ac.in/public/uploads/departments/b3eb1bb0eeb2ed4149b1683e2e47d27d.pdf" },
-      { title: "BoS DTBU 2025-26", url: "https://www.mits.ac.in/public/uploads/departments/ff4a954407b62475ffaf4933ca3f9caf.pdf" },
-      { title: "BoS 2025-26", url: "https://www.mits.ac.in/public/uploads/departments/ace641c64a92a3b2249bf63ea83894eb.pdf" },
+      { title: "BoS 2024-25", url: "https://mits.ac.in/public/uploads/departments/b3eb1bb0eeb2ed4149b1683e2e47d27d.pdf" },
+      { title: "BoS DTBU 2025-26", url: "https://mits.ac.in/public/uploads/departments/ff4a954407b62475ffaf4933ca3f9caf.pdf" },
+      { title: "BoS 2025-26", url: "https://mits.ac.in/public/uploads/departments/ace641c64a92a3b2249bf63ea83894eb.pdf" },
     ],
   },
 
@@ -898,8 +898,8 @@ percentage: "85%", avgPackage: "₹4.5 LPA", highestPackage: "₹10 LPA", recrui
     documents: [
       { title: "Faculty List 2024-25", url: "https://mits.ac.in/assets/pdf/eee/EEE Faculty List AY 2024-25.pdf" },
       { title: "Stock Register", url: "https://mits.ac.in/assets/pdf/stock-registers/EEE%20Stock%20Register.pdf" },
-      { title: "BoS 2025-26", url: "https://www.mits.ac.in/public/uploads/departments/995645838ce4a60d761c4a4c41b31439.pdf" },
-      { title: "BoS DTBU 2025-26", url: "https://www.mits.ac.in/public/uploads/departments/731c6de00e50600f614706ca4d6c740a.pdf" },
+      { title: "BoS 2025-26", url: "https://mits.ac.in/public/uploads/departments/995645838ce4a60d761c4a4c41b31439.pdf" },
+      { title: "BoS DTBU 2025-26", url: "https://mits.ac.in/public/uploads/departments/731c6de00e50600f614706ca4d6c740a.pdf" },
     ],
   },
 

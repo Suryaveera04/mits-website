@@ -203,8 +203,8 @@ const CurriculumSyllabus = () => {
     <div className="min-h-screen bg-gradient-to-b from-[#fcfbf9] via-white to-slate-50 text-slate-800">
       <Header />
       <SEO
-        title="Curriculum & Academic Syllabus – MITS Deemed to be University"
-        description="Official Course Structure & Syllabi (R25 & R26) for B.Tech, BBA, BCA, M.Tech, MBA, MCA, and Ph.D. programs at Madanapalle Institute of Technology & Science."
+        title="Curriculum & Academic Syllabus | MITS Madanapalle"
+        description="Official R25 & R26 curriculum and academic syllabi for B.Tech, BBA, BCA, M.Tech, MBA, MCA and Ph.D. programmes at MITS Madanapalle."
         canonical="/curriculum-academic-syllabus"
       />
 

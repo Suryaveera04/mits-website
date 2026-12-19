@@ -18,8 +18,8 @@ export const AQARCriterionPage = () => {
     <div className="min-h-screen bg-[#faf7f2] font-body">
       <Header />
       <SEO
-        title="AQAR Criterion Details – MITS Madanapalle"
-        description="Metric-wise documentation and key indicator verification reports for Annual Quality Assurance Reports (AQAR) at Madanapalle Institute of Technology & Science."
+        title="AQAR Criterion Details | MITS Madanapalle"
+        description="Metric-wise IQAC documentation and key indicator verification reports for Annual Quality Assurance Reports (AQAR) at MITS Madanapalle."
         canonical="/aqarcriteria"
       />
 

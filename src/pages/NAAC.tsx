@@ -215,8 +215,8 @@ export const NAAC = () => {
     <div className="min-h-screen bg-[#faf7f2] font-body text-slate-800">
       <Header />
       <SEO
-        title="NAAC – Madanapalle Institute of Technology & Science"
-        description="National Assessment and Accreditation Council (NAAC) details, Cycles, Reassessment, DVV Clarifications Quantitative Metrics, and Extended Profile of Madanapalle Institute of Technology & Science."
+        title="NAAC Accreditation & DVV Metrics | MITS Madanapalle"
+        description="Explore NAAC A+ accreditation cycles, SSR, DVV clarifications, quantitative metrics and extended profile of MITS Madanapalle."
         canonical="/naac"
       />
 

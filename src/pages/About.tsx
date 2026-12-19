@@ -112,8 +112,8 @@ const About = () => {
     <div className="min-h-screen">
       <Header />
       <SEO
-        title="About MITS Madanapalle – History, Vision & Leadership"
-        description="Learn about Madanapalle Institute of Technology & Science – established 1998, NAAC A+ deemed university in Andhra Pradesh. Vision, mission, leadership, and institutional achievements."
+        title="About MITS Madanapalle – Vision & Leadership"
+        description="About MITS Madanapalle (est. 1998): NAAC A+ Deemed University in Andhra Pradesh committed to engineering innovation, research and placements."
         canonical="/about"
       />
       <main>

@@ -1,4 +1,4 @@
-import { useParams, Link, useNavigate } from "react-router-dom";
+import { useParams, Link, useNavigate, useLocation } from "react-router-dom";
 import { useState } from "react";
 import {
   ArrowLeft, FileText, Download, Phone, Mail, MapPin,
@@ -7,6 +7,7 @@ import {
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import { cellsDetailData } from "@/data/cellsDetailData";
 import { cellCategories } from "@/data/cellsData";
 import IeiView from "@/components/cells/IeiView";
@@ -127,10 +128,22 @@ function renderTextWithLinks(text: string) {
 export default function CellDetail({ overrideId }: { overrideId?: string } = {}) {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
+  const { pathname } = useLocation();
   const targetId = overrideId || id;
   const cell = targetId ? cellsDetailData[targetId] : null;
   const tabs = CELL_TABS[cell?.id ?? ""] ?? DEFAULT_TABS;
   const [activeTab, setActiveTab] = useState<TabId>("home");
+
+  const seoTitle = cell?.title
+    ? `${cell.title} | MITS Madanapalle`
+    : targetId
+    ? `${targetId.replace(/-/g, " ").toUpperCase()} – Campus Cell | MITS Madanapalle`
+    : "Campus Cell | MITS Madanapalle";
+  const seoDesc = cell?.tagline
+    ? `${cell.tagline} at Madanapalle Institute of Technology & Science (MITS), Andhra Pradesh.`.slice(0, 155)
+    : `Official details, objectives, committee members and reports for ${targetId || "campus cell"} at MITS Madanapalle.`;
+
+  const renderCustomView = () => {
 
   if (targetId === "grc" || targetId === "grievance-redressal-cell") {
     return <GrcView />;
@@ -300,9 +313,23 @@ export default function CellDetail({ overrideId }: { overrideId?: string } = {})
     return <IeeeView />;
   }
 
+  return null;
+  };
+
+  const customView = renderCustomView();
+  if (customView) {
+    return (
+      <>
+        <SEO title={seoTitle} description={seoDesc} canonical={pathname} />
+        {customView}
+      </>
+    );
+  }
+
   if (!cell) {
     return (
       <div className="min-h-screen bg-[#fafaf7]">
+        <SEO title="Cell Not Found | MITS Madanapalle" description={seoDesc} canonical={pathname} noindex />
         <Header />
         <div className="flex flex-col items-center justify-center min-h-[60vh] gap-4">
           <h2 className="text-2xl font-bold text-[#0f2a44]">Cell not found</h2>
@@ -325,6 +352,7 @@ export default function CellDetail({ overrideId }: { overrideId?: string } = {})
 
   return (
     <div className="min-h-screen bg-[#fafaf7]">
+      <SEO title={seoTitle} description={seoDesc} canonical={pathname} />
       <Header />
 
       <section
@@ -848,7 +876,7 @@ export default function CellDetail({ overrideId }: { overrideId?: string } = {})
                     { label: "IQAC", to: "/iqac" },
                     { label: "NAAC", to: "/naac" },
                     { label: "NIRF Rankings", to: "/nirf" },
-                    { label: "Public Disclosures", to: "/psd" },
+                    { label: "Public Disclosures", to: "/public-self-disclosures" },
                   ].map((p) => (
                     <Link
                       key={p.to}

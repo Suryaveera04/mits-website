@@ -400,14 +400,20 @@ const FacultyProfilePage = () => {
     if (!facultyLoading) {
       return (
         <div className="min-h-screen flex flex-col bg-slate-50">
+          <SEO
+            title="Faculty Profile | MITS Madanapalle"
+            description="Faculty academic profile and research directory at Madanapalle Institute of Technology & Science (MITS), Andhra Pradesh."
+            canonical={`/department/${deptKey}/faculty/${slug || ""}`}
+            noindex
+          />
           <Header />
           <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />
           <div className="container mx-auto px-4 py-24 text-center max-w-md my-auto">
             <GraduationCap className="w-16 h-16 text-slate-300 mx-auto mb-4" />
-            <h2 className="text-2xl font-bold text-slate-800 mb-2">Faculty Profile Not Found</h2>
+            <h1 className="text-2xl font-bold text-slate-800 mb-2">Faculty Profile Not Found</h1>
             <p className="text-sm text-slate-500 mb-6">The requested faculty profile could not be located in the university directory.</p>
             <Link
-              to="/university/faculty-information"
+              to="/faculty-information"
               className="inline-flex items-center gap-2 px-5 py-2.5 rounded-xl bg-[#0f2a44] text-white font-semibold text-sm hover:bg-[#1a3a5c] transition-colors"
             >
               <ArrowLeft className="w-4 h-4" />
@@ -488,8 +494,8 @@ const FacultyProfilePage = () => {
     <div className="min-h-screen flex flex-col bg-slate-50">
       <Header />
       <SEO
-        title={`${faculty.name} – ${faculty.designation} | MITS Madanapalle`}
-        description={`${faculty.name}, ${faculty.designation} in the ${dept.shortName} Department at MITS Madanapalle. ${faculty.qualification}.`}
+        title={`${faculty.name} – ${dept.shortName} | MITS`}
+        description={`${faculty.name}, ${faculty.designation} in ${dept.shortName} at MITS Madanapalle. ${faculty.qualification}.`.slice(0, 154)}
         canonical={`/department/${deptKey}/faculty/${slug}`}
         jsonLd={{
           "@context": "https://schema.org",

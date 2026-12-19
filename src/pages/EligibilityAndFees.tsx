@@ -64,7 +64,7 @@ const EligibilityAndFees = () => (
   <div className="min-h-screen bg-slate-50 flex flex-col font-sans">
     <Header />
     <SEO
-      title="Fee Structure & Scholarship Eligibility – MITS Deemed to be University"
+      title="Fee Structure & Scholarships | MITS Madanapalle"
       description="Official tuition fee matrix, regular B.Tech/PG scholarships, lateral entry fee structure, and SAARC country fee concessions at MITS."
       canonical="/eligibility-and-fees"
     />

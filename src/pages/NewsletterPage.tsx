@@ -4,6 +4,7 @@ import { motion } from "framer-motion";
 import { FileText, Download, ExternalLink, Newspaper, Calendar, Search } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { newsletterList } from "@/data/newsletterData";
 
 const BASE = "https://mits.edu/";
@@ -18,6 +19,11 @@ const NewsletterPage: React.FC = () => {
 
   return (
     <div className="min-h-screen bg-[#faf7f2] flex flex-col font-body">
+      <SEO
+        title="MITS Campus Newsletters | MITS Madanapalle"
+        description="Read official MITS Madanapalle campus newsletters, departmental bulletins, student achievements and academic updates by year."
+        canonical="/newsletter"
+      />
       <Header />
 
       {/* Hero Section — Same exact design as About, IQAC, & e-Content Pages */}
@@ -160,6 +166,33 @@ const NewsletterPage: React.FC = () => {
               </tbody>
             </table>
           </div>
+        </div>
+        <div className="w-full max-w-[96%] mx-auto px-4 mt-10">
+          <section className="rounded-2xl border border-slate-200 bg-white p-6 md:p-8 shadow-sm">
+            <h2 className="font-display text-xl font-bold text-[#0f2a44] mb-2">
+              About MITS Campus Bulletins &amp; Institutional Chronicles
+            </h2>
+            <p className="text-sm text-slate-600 leading-relaxed mb-4">
+              The official MITS Madanapalle newsletter archive documents year-wise academic milestones, sponsored research grants, student startup launches, placement drives, IEEE and CSI technical fests, faculty patents, and community outreach programmes across all engineering and management departments.
+            </p>
+            <div className="flex flex-wrap gap-2">
+              {[
+                { label: "News & Events", to: "/news-events" },
+                { label: "Campus Gallery", to: "/gallery" },
+                { label: "Research & Innovation", to: "/research" },
+                { label: "Placements", to: "/placements" },
+                { label: "Departments", to: "/departments" },
+              ].map((link) => (
+                <Link
+                  key={link.to}
+                  to={link.to}
+                  className="px-3.5 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-[#b31317] hover:text-[#b31317] transition-colors"
+                >
+                  {link.label}
+                </Link>
+              ))}
+            </div>
+          </section>
         </div>
       </main>
 

@@ -594,8 +594,9 @@ const Placements = () => {
     <div className="min-h-screen bg-gradient-to-b from-slate-50 to-white">
       <Header />
       <SEO
-        title="MITS Placements – 94% Rate, ₹21 LPA Highest | Madanapalle"
-        description="MITS Madanapalle placement record: 94% placement rate, ₹6.8 LPA average, ₹21 LPA highest package. 200+ recruiters including Google, TCS, Infosys, Wipro. 5,676+ total offers."
+        title="MITS Placements – Best Placement Engineering College in AP"
+        description="Explore MITS Madanapalle placements: 94% placement rate, ₹21 LPA highest & ₹6.8 LPA average package, 5,676+ offers and 200+ top recruiters across AP."
+        keywords="best placement engineering colleges in ap, mits placements, mits madanapalle placements, best placement colleges in andhra pradesh, top placement engineering colleges in ap"
         canonical="/placements"
       />
       <main className="pt-24 md:pt-28 lg:pt-28">

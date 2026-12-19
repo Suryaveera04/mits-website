@@ -394,10 +394,10 @@ const Careers = ({ initialTab = "overview" }: { initialTab?: CareerTabId }) => {
       <SEO
         title={
           activeTab === "overview"
-            ? "Careers at MITS | Deemed to be University Faculty & Leadership Recruitment"
+            ? "Careers at MITS – Faculty & Leadership Jobs"
             : `${activeTabDetails.label} | Careers at MITS`
         }
-        description="Explore leadership and faculty recruitment opportunities at Madanapalle Institute of Technology & Science (MITS - Deemed to be University). Apply for academic and leadership positions."
+        description="Explore faculty, leadership and staff recruitment openings at MITS Madanapalle, a NAAC A+ Deemed University in Andhra Pradesh."
         keywords="MITS careers, faculty recruitment, leadership positions, Madanapalle Institute of Technology and Science jobs, university recruitment"
         canonical={activeTabDetails.path}
       />

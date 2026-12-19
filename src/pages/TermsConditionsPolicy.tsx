@@ -411,7 +411,7 @@ export default function TermsConditionsPolicy() {
                 <p>Madanapalle Institute of Technology &amp; Science (Deemed to be University)</p>
                 <p className="flex items-center gap-2"><MapPin className="w-4 h-4 text-primary shrink-0" /> Kadiri Road, Angallu, Madanapalle – 517325, Andhra Pradesh, India</p>
                 <p className="flex items-center gap-2"><Mail className="w-4 h-4 text-primary shrink-0" /> Email: <a href="mailto:webmaster@mits.ac.in" className="text-primary hover:underline font-medium">webmaster@mits.ac.in</a></p>
-                <p className="flex items-center gap-2"><Globe className="w-4 h-4 text-primary shrink-0" /> Website: <a href="https://www.mits.ac.in" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">https://www.mits.ac.in</a></p>
+                <p className="flex items-center gap-2"><Globe className="w-4 h-4 text-primary shrink-0" /> Website: <a href="https://mits.ac.in" target="_blank" rel="noopener noreferrer" className="text-primary hover:underline font-medium">https://mits.ac.in</a></p>
               </div>
             </div>
           </section>

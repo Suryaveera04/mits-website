@@ -4,6 +4,7 @@ import { FileText, ExternalLink, GraduationCap, Search, Shield, Eye, Download, X
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 
 const BASE = "https://mits.edu/";
@@ -43,6 +44,11 @@ export default function MinutesAcPage() {
 
   return (
     <div className="min-h-screen bg-[#fafaf7] text-slate-800 flex flex-col font-sans">
+      <SEO
+        title="Academic Council Meeting Minutes | MITS Madanapalle"
+        description="Download Academic Council meeting minutes and statutory academic resolutions of Madanapalle Institute of Technology & Science (MITS)."
+        canonical="/minutes-ac"
+      />
       <Header />
 
       {/* HERO BANNER - Exact match to https://mits.ac.in/minutes-ac */}

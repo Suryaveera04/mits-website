@@ -5,6 +5,7 @@ import { ChevronRight, Home as HomeIcon, CheckCircle2, ArrowLeft, ArrowRight, X,
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import { campusLifeData, CampusLifeCategory } from "@/data/galleryData/campusLife";
 import StudentClubsSection from "@/components/StudentClubsSection";
 
@@ -123,6 +124,11 @@ const CampusLifeDetail = ({ categoryKey }: CampusLifeDetailProps) => {
 
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title={`${category.title} – Campus Life | MITS Madanapalle`}
+        description={`Explore ${category.title} at MITS Madanapalle: facilities, student engagement, campus highlights and activities.`}
+        canonical={categoryKey === "sports" ? "/sports" : "/campus-life/cultural-life"}
+      />
       <Header />
       {/* Spacer for navbar height */}
       <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />

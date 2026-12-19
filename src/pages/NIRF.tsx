@@ -124,8 +124,8 @@ const NIRF = () => {
     <div className="min-h-screen flex flex-col bg-[#f7f5f0]">
       <Header />
       <SEO
-        title="MITS NIRF Ranking – 201–300 Band Engineering | Madanapalle"
-        description="MITS Madanapalle NIRF ranking: consistently placed in the 201–300 band in Engineering. Access year-wise NIRF submissions, ranking certificates, and committee documents."
+        title="MITS NIRF Ranking – 201–300 Engineering Band"
+        description="MITS Madanapalle NIRF ranking: 201–300 band in Engineering. Access year-wise NIRF submissions, data reports and ranking certificates."
         canonical="/nirf"
       />
       <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />

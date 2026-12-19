@@ -327,7 +327,7 @@ function facultyProxyPlugin(facultyApiKey?: string) {
   };
 }
 
-export default defineConfig(({ mode }) => {
+export default defineConfig(({ mode, isSsrBuild }) => {
   const env = loadEnv(mode, process.cwd(), "");
   const facultyApiKey = env.FACULTY_API_KEY || process.env.FACULTY_API_KEY;
   const basePath =
@@ -348,7 +348,7 @@ export default defineConfig(({ mode }) => {
     cmsProxyPlugin(),
     facultyProxyPlugin(facultyApiKey),
     mode === "development" && componentTagger(),
-    visualizer({
+    !isSsrBuild && visualizer({
       filename: "dist/stats.html",
       open: false,
       gzipSize: true,
@@ -362,23 +362,25 @@ export default defineConfig(({ mode }) => {
   },
   build: {
     rollupOptions: {
-      output: {
-        manualChunks: {
-          vendor: ["react", "react-dom", "react-router-dom"],
-          ui: [
-            "@radix-ui/react-dialog",
-            "@radix-ui/react-dropdown-menu",
-            "@radix-ui/react-navigation-menu",
-            "@radix-ui/react-accordion",
-            "@radix-ui/react-tabs",
-            "@radix-ui/react-select",
-            "@radix-ui/react-popover",
-          ],
-          motion: ["framer-motion"],
-          query: ["@tanstack/react-query"],
-          utils: ["clsx", "tailwind-merge", "class-variance-authority"],
-        },
-      },
+      output: isSsrBuild
+        ? {}
+        : {
+            manualChunks: {
+              vendor: ["react", "react-dom", "react-router-dom"],
+              ui: [
+                "@radix-ui/react-dialog",
+                "@radix-ui/react-dropdown-menu",
+                "@radix-ui/react-navigation-menu",
+                "@radix-ui/react-accordion",
+                "@radix-ui/react-tabs",
+                "@radix-ui/react-select",
+                "@radix-ui/react-popover",
+              ],
+              motion: ["framer-motion"],
+              query: ["@tanstack/react-query"],
+              utils: ["clsx", "tailwind-merge", "class-variance-authority"],
+            },
+          },
     },
     chunkSizeWarningLimit: 600,
   },

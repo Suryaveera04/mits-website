@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { cn, slugify } from "@/lib/utils";
 import {
@@ -143,6 +144,11 @@ const InternationalRelationsPartner = () => {
 
   return (
     <div className="ir-canvas min-h-screen">
+      <SEO
+        title={`${partner.name} Partnership | MITS International Relations`}
+        description={`Academic collaboration and MoU between Madanapalle Institute of Technology & Science (MITS) and ${partner.name} (${partner.country}).`}
+        canonical={`/international-relations/mou/${slugify(partner.name)}`}
+      />
       <Header />
       <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />
 

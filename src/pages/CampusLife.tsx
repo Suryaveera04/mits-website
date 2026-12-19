@@ -855,6 +855,11 @@ const CTASection = () => {
 const CampusLife = () => {
   return (
     <div className="min-h-screen bg-background">
+      <SEO
+        title="Campus Life, Hostels & Student Activities | MITS Madanapalle"
+        description="Experience campus life at MITS Madanapalle: student clubs, cultural events, sports & athletics, hostels, dining, library and wellness facilities."
+        canonical="/campus-life"
+      />
       <Header />
       <main>
         {/* Cinematic Hero */}

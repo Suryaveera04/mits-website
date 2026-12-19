@@ -21,11 +21,11 @@ const slides: Slide[] = [
     id: "campus-welcome",
     image: `${BASE}Hero-Section/banners/college_image_autonomous2.jpg`,
     overlay: "bg-[linear-gradient(90deg,rgba(7,21,37,0.85)_0%,rgba(7,21,37,0.55)_50%,rgba(7,21,37,0.15)_100%)]",
-    eyebrow: "Welcome to MITS Madanapalle",
-    title: "A Place for Learning, Expression, Discourse & Innovation",
-    tagline: "Freedom to explore, experiment, and collaborate — powered by technology.",
+    eyebrow: "Welcome to Madanapalle Institute of Technology & Science",
+    title: "MITS Madanapalle – NAAC A+ Deemed University in Andhra Pradesh",
+    tagline: "A Place for Learning, Expression, Discourse & Innovation — freedom to explore, experiment, and collaborate powered by technology.",
     buttons: [
-      { label: "Explore Programs", href: "/academics/programs", style: "primary" },
+      { label: "Explore Programs", href: "/departments", style: "primary" },
       { label: "Contact Us", href: "/contact", style: "outline" },
     ],
     align: "left",
@@ -330,7 +330,7 @@ const HeroSection = () => {
               >
                 Life at MITS
               </motion.p>
-              <motion.h1
+              <motion.h2
                 initial={{ opacity: 0, y: 22 }}
                 animate={{ opacity: 1, y: 0 }}
                 transition={{ duration: 0.4, ease: "easeOut" }}
@@ -338,7 +338,7 @@ const HeroSection = () => {
                 style={{ fontSize: "clamp(1.5rem, 5vw, 4.5rem)" }}
               >
                 Campus Life
-              </motion.h1>
+              </motion.h2>
               <motion.p
                 initial={{ opacity: 0, y: 16 }}
                 animate={{ opacity: 1, y: 0 }}

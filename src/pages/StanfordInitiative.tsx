@@ -6,6 +6,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Button } from "@/components/ui/button";
 import { stanfordAbout, stanfordFellows, stanfordGallery } from "@/data/internationalRelations";
 import { useState } from "react";
@@ -17,6 +18,11 @@ const StanfordInitiative = () => {
 
   return (
     <div className="ir-canvas min-h-screen">
+      <SEO
+        title="Stanford UIF Initiative | MITS Madanapalle"
+        description="Explore MITS Madanapalle's Stanford University Innovation Fellows (UIF) programme, student fellows and global design thinking initiatives."
+        canonical="/international-relations/stanford-initiative"
+      />
       <Header />
 
       {/* Hero */}

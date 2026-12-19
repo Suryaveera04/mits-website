@@ -119,6 +119,8 @@ describe("sitemap.xml configuration", () => {
     expect(locMatches).toContain("https://mits.ac.in/university/admissions");
     expect(locMatches).toContain("https://mits.ac.in/university/placements");
     expect(locMatches).toContain("https://mits.ac.in/university/academics");
+    expect(locMatches).toContain("https://mits.ac.in/university/departments");
+    expect(locMatches).toContain("https://mits.ac.in/university/school-of-engineering");
     expect(locMatches).toContain("https://mits.ac.in/university/faculty-information");
     expect(locMatches).toContain("https://mits.ac.in/university/academic-calendar");
     expect(locMatches).toContain("https://mits.ac.in/university/examinations");
@@ -163,14 +165,50 @@ describe("sitemap.xml configuration", () => {
 describe("index.html SEO & Open Graph tags", () => {
   const indexPath = path.resolve(__dirname, "../../index.html");
 
-  it("references canonical and Open Graph metadata on mits.ac.in", () => {
+  it("references canonical and Open Graph metadata on mits.ac.in with data-rh markers", () => {
     const content = fs.readFileSync(indexPath, "utf8");
-    expect(content).toContain('<link rel="canonical" href="https://mits.ac.in/university/" />');
-    expect(content).toContain('<meta property="og:url" content="https://mits.ac.in/university/" />');
-    expect(content).toContain('<meta property="og:image" content="https://mits.ac.in/university/mits-logo.png" />');
-    expect(content).toContain('<meta name="twitter:image" content="https://mits.ac.in/university/mits-logo.png" />');
+    expect(content).toContain('<link data-rh="true" rel="canonical" href="https://mits.ac.in/university/" />');
+    expect(content).toContain('<meta data-rh="true" name="description"');
+    expect(content).toContain('<title data-rh="true">');
+    expect(content).toContain('<meta data-rh="true" property="og:url" content="https://mits.ac.in/university/" />');
+    expect(content).toContain('<meta data-rh="true" property="og:image" content="https://mits.ac.in/university/mits-logo.png" />');
+    expect(content).toContain('<meta data-rh="true" name="twitter:image" content="https://mits.ac.in/university/mits-logo.png" />');
     expect(content).not.toContain("mits.edu");
     expect(content).not.toContain("github.io");
+  });
+});
+
+describe("SEO Audit & Excel Metadata Regressions", () => {
+  it("validates Core & Department SEO descriptions stay within 155 chars", async () => {
+    const { CORE_SEO_META, DEPARTMENT_SEO_META } = await import("@/data/seoMetadata");
+    for (const [key, entry] of Object.entries({ ...CORE_SEO_META, ...DEPARTMENT_SEO_META })) {
+      expect(entry.description.length, `${key} description exceeded 155 chars`).toBeLessThanOrEqual(155);
+      expect(entry.title.length, `${key} title exceeded 65 chars`).toBeLessThanOrEqual(65);
+    }
+  });
+
+  it("ensures HeroSection does not link to broken /academics/programs route", () => {
+    const heroContent = fs.readFileSync(path.resolve(__dirname, "../components/HeroSection.tsx"), "utf8");
+    expect(heroContent).not.toContain('"/academics/programs"');
+  });
+
+  it("ensures Cloud Computing PDF URLs have no leading space", () => {
+    const innovationData = fs.readFileSync(
+      path.resolve(__dirname, "../components/cells/innovationCenterData.ts"),
+      "utf8"
+    );
+    const cellsDetail = fs.readFileSync(path.resolve(__dirname, "../data/cellsDetailData.ts"), "utf8");
+    expect(innovationData).not.toContain('" assets/pdf/');
+    expect(cellsDetail).not.toContain("https://mits.ac.in/ assets/pdf/");
+  });
+
+  it("ensures .htaccess sets required security headers and 404 handling", () => {
+    const htaccess = fs.readFileSync(path.resolve(__dirname, "../../public/.htaccess"), "utf8");
+    expect(htaccess).toContain("X-Content-Type-Options");
+    expect(htaccess).toContain("Referrer-Policy");
+    expect(htaccess).toContain("X-Frame-Options");
+    expect(htaccess).toContain("Strict-Transport-Security");
+    expect(htaccess).toContain("[R=404,L]");
   });
 });
 

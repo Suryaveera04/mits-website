@@ -504,6 +504,7 @@ export function apiFacultyToFacultyMember(f: APIFacultyMember, staticImageFallba
  */
 export function apiFacultyToFacultyProfile(f: APIFacultyMember): FacultyProfile {
   const sections: FacultySection[] = [];
+  const qualification = resolveFacultyQualification(f);
 
   // 1. Educational Qualifications Section
   const eduRows: Record<string, string>[] = [];
@@ -666,7 +667,6 @@ export function apiFacultyToFacultyProfile(f: APIFacultyMember): FacultyProfile 
   }
 
   const name = cleanFacultyName(f.fullName);
-  const qualification = resolveFacultyQualification(f);
   return {
     name,
     designation: f.designation,

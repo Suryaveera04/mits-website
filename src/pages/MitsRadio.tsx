@@ -167,8 +167,8 @@ const MitsRadio = () => {
     <div className="min-h-screen flex flex-col bg-[#f7f5f0]">
       <Header />
       <SEO
-        title="MITS Radio 90.8 CRS – Madanapalle Community Radio Station"
-        description="MITS Radio 90.8 CRS is the first community FM radio station of Madanapalle. Educating, engaging, and empowering local communities with agricultural guides, healthcare, and educational broadcasts."
+        title="MITS Radio 90.8 CRS – Community Radio | MITS"
+        description="MITS Radio 90.8 CRS is Madanapalle's community FM radio station delivering educational, healthcare, agricultural and cultural broadcasts."
         canonical="/mits-radio"
       />
       <div className="h-16 md:h-[100px] xl:h-[116px] shrink-0" />

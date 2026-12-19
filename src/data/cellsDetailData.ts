@@ -105,23 +105,23 @@ export const cellsDetailData: Record<string, CellDetail> = {
     "documents": [
       {
         "title": "Ombudsperson by JNTUA",
-        "href": "https://www.mits.ac.in/assets/pdf/admin/appointment%20of%20-%20OMBUDSMAN-Nomination.pdf"
+        "href": "https://mits.ac.in/assets/pdf/admin/appointment%20of%20-%20OMBUDSMAN-Nomination.pdf"
       },
       {
         "title": "Student Grievance Redressal Policy",
-        "href": "https://www.mits.ac.in/assets/pdf/admin/Students%20Grievance%20Redressal%20Policy.pdf"
+        "href": "https://mits.ac.in/assets/pdf/admin/Students%20Grievance%20Redressal%20Policy.pdf"
       },
       {
         "title": "Student Grievance Redressal Committee 2025-26",
-        "href": "https://www.mits.ac.in/assets/pdf/admin/Office%20Order-SGRC%20Appointment.pdf"
+        "href": "https://mits.ac.in/assets/pdf/admin/Office%20Order-SGRC%20Appointment.pdf"
       },
       {
         "title": "Student Grievance Redressal Committee 2024-25",
-        "href": "https://www.mits.ac.in/assets/pdf/admin/Student%20Grievance%20Redressal%20Committee.pdf"
+        "href": "https://mits.ac.in/assets/pdf/admin/Student%20Grievance%20Redressal%20Committee.pdf"
       },
       {
         "title": "Grievances Redressed",
-        "href": "https://www.mits.ac.in/assets/pdf/admin/GRC.pdf"
+        "href": "https://mits.ac.in/assets/pdf/admin/GRC.pdf"
       }
     ],
     "contacts": [
@@ -376,7 +376,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "The Gazette of India notification on POSH - 2013 & 2016",
-        "href": "http://www.mits.ac.in/assets/pdf/admin/1.1.Sexual-Harassment-at-Workplace-Act.pdf"
+        "href": "https://mits.ac.in/assets/pdf/admin/1.1.Sexual-Harassment-at-Workplace-Act.pdf"
       },
       {
         "title": "ICC Committee Members 2025-26",
@@ -1155,10 +1155,10 @@ export const cellsDetailData: Record<string, CellDetail> = {
       { "title": "Mentor Mentee Office Order 2024", "href": "https://mits.ac.in/assets/pdf/admin/Mentor Mentee office Order.pdf" },
       { "title": "Mentor Coordinators", "href": "https://mits.ac.in/assets/pdf/admin/Mentor Coordinators.pdf" },
       { "title": "Student Mentoring Brochure Guidelines", "href": "https://mits.ac.in/assets/pdf/admin/Student Mentoring Brochure Guidelines.pdf" },
-      { "title": "Mentor-Mentee Interaction Forms", "href": "http://www.mits.ac.in/assets/pdf/admin/Mentor-Mentee Interaction Forms.pdf" },
-      { "title": "Grading Details", "href": "http://www.mits.ac.in/assets/pdf/admin/Grading Details.pdf" },
-      { "title": "Remarks by the Mentor", "href": "http://www.mits.ac.in/assets/pdf/admin/Remarks by the Mentor.pdf" },
-      { "title": "MITS-Consolidated Mentoring Meeting Schedules", "href": "http://www.mits.ac.in/assets/pdf/admin/MITS-Consolidated Mentoring meeting schedules.pdf" }
+      { "title": "Mentor-Mentee Interaction Forms", "href": "https://mits.ac.in/assets/pdf/admin/Mentor-Mentee Interaction Forms.pdf" },
+      { "title": "Grading Details", "href": "https://mits.ac.in/assets/pdf/admin/Grading Details.pdf" },
+      { "title": "Remarks by the Mentor", "href": "https://mits.ac.in/assets/pdf/admin/Remarks by the Mentor.pdf" },
+      { "title": "MITS-Consolidated Mentoring Meeting Schedules", "href": "https://mits.ac.in/assets/pdf/admin/MITS-Consolidated Mentoring meeting schedules.pdf" }
     ],
     "contacts": [
       {
@@ -5152,7 +5152,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique min",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique-min.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Recent Advancement in Smart Grid and Renewable Energy with Modern Computational Technique-min.pdf"
       },
       {
         "title": "Application of Automated Machine Learning in Electrical Industry",
@@ -5160,7 +5160,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Bigdata Technologies 2023",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Bigdata Technologies-2023.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Bigdata Technologies-2023.pdf"
       },
       {
         "title": "Intellectual Property Rights IPRs and IP Management for Startup",
@@ -5172,7 +5172,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "NARL 2023",
-        "href": "https://mits.ac.in/ assets/pdf/facility/NARL-2023.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/NARL-2023.pdf"
       },
       {
         "title": "How to plan for start up and Legal Ethical Steps",
@@ -5180,19 +5180,19 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "RAIDS2023",
-        "href": "https://mits.ac.in/ assets/pdf/facility/RAIDS2023.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/RAIDS2023.pdf"
       },
       {
         "title": "INVICTA 2k23 CST",
-        "href": "https://mits.ac.in/ assets/pdf/facility/INVICTA-2k23-CST.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/INVICTA-2k23-CST.pdf"
       },
       {
         "title": "Cutting Edge Technology on Cloud Computing",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Cutting Edge Technology on Cloud Computing.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Cutting Edge Technology on Cloud Computing.pdf"
       },
       {
         "title": "Encouraging Students for Research",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Encouraging Students for Research.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Encouraging Students for Research.pdf"
       },
       {
         "title": "IIC Event Report on 23.02.2023 min",
@@ -5204,23 +5204,23 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Machine Learning and its Applications min",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Machine Learning and its Applications-min.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Machine Learning and its Applications-min.pdf"
       },
       {
         "title": "Entrepreneurial Uses of AI min",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Entrepreneurial Uses of AI-min.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Entrepreneurial Uses of AI-min.pdf"
       },
       {
         "title": "How to Groom Entrepreneurs",
-        "href": "https://mits.ac.in/ assets/pdf/facility/How to Groom Entrepreneurs.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/How to Groom Entrepreneurs.pdf"
       },
       {
         "title": "Challenges and Opportunities in IT Sector",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Challenges and Opportunities in IT Sector.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Challenges and Opportunities in IT Sector.pdf"
       },
       {
         "title": "Linux and Databases",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Linux and Databases.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Linux and Databases.pdf"
       },
       {
         "title": "Seminar 12.01.2023 min",
@@ -5228,7 +5228,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Entrepreneurship Opportunities in Solar Power min",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Entrepreneurship Opportunities in Solar Power-min.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Entrepreneurship Opportunities in Solar Power-min.pdf"
       },
       {
         "title": "Report of Guest talk on 27 12 22 min",
@@ -5236,7 +5236,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "An Introduction to Research Document Preparation using LaTex min",
-        "href": "https://mits.ac.in/ assets/pdf/facility/An Introduction to Research Document Preparation using LaTex-min.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/An Introduction to Research Document Preparation using LaTex-min.pdf"
       },
       {
         "title": "Report Guest Lecture 14 12 2022 min",
@@ -5248,7 +5248,7 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Guest Lecture VLSI 2023",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Guest Lecture VLSI-2023.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Guest Lecture VLSI-2023.pdf"
       },
       {
         "title": "MITS INTRA hackathon 2022",
@@ -5260,11 +5260,11 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Fundamentals of PCB design",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Fundamentals of PCB design.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Fundamentals of PCB design.pdf"
       },
       {
         "title": "Real Time Cyber Security solutions",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Real Time Cyber Security solutions.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Real Time Cyber Security solutions.pdf"
       },
       {
         "title": "Report National Education Day min",
@@ -5284,15 +5284,15 @@ export const cellsDetailData: Record<string, CellDetail> = {
       },
       {
         "title": "Recent Tools & Techniques for Data Science and Artificial Intelligence",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Recent Tools & Techniques for Data Science and Artificial Intelligence.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Recent Tools & Techniques for Data Science and Artificial Intelligence.pdf"
       },
       {
         "title": "Report Guest Lecture 17 09 2022 min",
-        "href": "https://mits.ac.in/ assets/pdf/facility/Report_Guest Lecture_17-09-2022-min.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/Report_Guest Lecture_17-09-2022-min.pdf"
       },
       {
         "title": "MATLAB Toolbox for IOT Application Development",
-        "href": "https://mits.ac.in/ assets/pdf/facility/MATLAB Toolbox for IOT Application Development.pdf"
+        "href": "https://mits.ac.in/assets/pdf/facility/MATLAB Toolbox for IOT Application Development.pdf"
       },
       {
         "title": "IMPACT LECTURE SERIES REPORT",

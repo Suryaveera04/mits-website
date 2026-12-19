@@ -134,8 +134,9 @@ const Admissions = () => {
     <div className="min-h-screen bg-[#f5f5f5]">
       <Header />
       <SEO
-        title="MITS Admissions 2027 – B.Tech, MBA & MCA | Madanapalle"
-        description="Apply for MITS Madanapalle admissions 2027. B.Tech via AP EAMCET, direct admission for MBA & MCA. NAAC A+ deemed university. 94% placement rate. Apply at admission.mits.ac.in."
+        title="MITS Admissions 2027 – Admission for B.Tech, MBA & MCA"
+        description="Apply for MITS Admissions 2027 for B.Tech, M.Tech, MBA & MCA in Andhra Pradesh. Lateral entry, EAPCET counselling, direct admission & fee structure."
+        keywords="mits admission, admission for btech, btech admission in andhra pradesh, best colleges for btech cse direct admission, madanapalle institute of technology and science admissions, mits madanapalle fee structure, b tech lateral entry admission in andhra pradesh"
         canonical="/admissions"
         jsonLd={admissionsFaqSchema}
       />
@@ -198,7 +199,7 @@ const Admissions = () => {
                   Apply Now <ArrowRight className="ml-2 w-5 h-5" />
                 </Button>
               </a>
-              <a href="https://mits.ac.in/public/uploads/static-pdf/MITS%20Deemed%20to%20be%20University%20Brochure%202027.pdf" target="_blank" rel="noreferrer">
+              <a href="https://mits.ac.in/public/uploads/static-pdf/MITS%20Deemed%20to%20be%20University%20Brochure%202026.pdf" target="_blank" rel="noreferrer">
                 <Button variant="outline" className="border-2 border-white text-white bg-white/15 hover:bg-white hover:text-[#0f2a44] font-bold px-8 py-3 text-base rounded-full backdrop-blur-sm transition-all duration-300 hover:scale-105">
                   <Download className="mr-2 w-5 h-5" /> Download Brochure
                 </Button>

@@ -51,7 +51,7 @@ const navItems: NavItem[] = [
     label: "More",
     href: "",
     children: [
-      { label: "Careers", href: "/career" },
+      { label: "Careers", href: "/careers" },
       { label: "Infrastructure", href: "/infrastructure" },
       { label: "International Relations", href: "/international-relations" },
       { label: "MITS Radio 90.8 CRS", href: "/mits-radio" },

@@ -81,32 +81,36 @@ const SEO = ({
 
   const schemas = jsonLd ? (Array.isArray(jsonLd) ? jsonLd : [jsonLd]) : [];
 
+  const isStaging = import.meta.env.VITE_STAGING === "true";
+  const shouldNoindex = noindex || isStaging;
+  const cleanDescription = description.replace(/\s+/g, " ").trim();
+
   // Guarantee page title ends with clean branding if not already present
-  const fullTitle = title.includes("MITS") ? title : `${title} | MITS Madanapalle`;
+  const cleanTitle = title.replace(/\s+/g, " ").trim();
+  const fullTitle = cleanTitle.includes("MITS") ? cleanTitle : `${cleanTitle} | MITS Madanapalle`;
 
   return (
     <Helmet>
       {/* Primary Meta Tags */}
       <title>{fullTitle}</title>
-      <meta name="title" content={fullTitle} />
-      <meta name="description" content={description} />
+      <meta name="description" content={cleanDescription} />
       <meta name="keywords" content={keywordsString} />
       <meta name="author" content={SITE_NAME} />
       <meta
         name="robots"
         content={
-          noindex
+          shouldNoindex
             ? "noindex, nofollow"
             : "index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1"
         }
       />
-      <link rel="canonical" href={fullCanonical} />
+      {!shouldNoindex && <link rel="canonical" href={fullCanonical} />}
 
       {/* Open Graph / Facebook */}
       <meta property="og:type" content={ogType} />
       <meta property="og:url" content={fullCanonical} />
       <meta property="og:title" content={fullTitle} />
-      <meta property="og:description" content={description} />
+      <meta property="og:description" content={cleanDescription} />
       <meta property="og:image" content={fullOgImage} />
       <meta property="og:image:alt" content="MITS Madanapalle Logo" />
       <meta property="og:site_name" content={SITE_NAME} />
@@ -118,7 +122,7 @@ const SEO = ({
       <meta name="twitter:site" content="@MITSMadanapalle" />
       <meta name="twitter:creator" content="@MITSMadanapalle" />
       <meta name="twitter:title" content={fullTitle} />
-      <meta name="twitter:description" content={description} />
+      <meta name="twitter:description" content={cleanDescription} />
       <meta name="twitter:image" content={fullOgImage} />
 
       {/* JSON-LD structured data */}

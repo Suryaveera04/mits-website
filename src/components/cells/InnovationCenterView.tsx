@@ -67,10 +67,11 @@ const TABS: { id: TabId; label: string }[] = [
 ];
 
 const resolvePdfUrl = (url: string) => {
-  if (!url) return "";
-  if (url.startsWith("http://") || url.startsWith("https://")) return url;
-  if (url.startsWith("/")) return `https://mits.ac.in${url}`;
-  return `https://mits.ac.in/${url}`;
+  const clean = url.trim().replace(/^assets\//, "assets/");
+  if (!clean) return "";
+  if (clean.startsWith("http://") || clean.startsWith("https://")) return clean;
+  if (clean.startsWith("/")) return `https://mits.ac.in${clean}`;
+  return `https://mits.ac.in/${clean}`;
 };
 
 export default function InnovationCenterView({
@@ -913,6 +914,31 @@ export default function InnovationCenterView({
                     </a>
                   </p>
                 </div>
+              </div>
+            </div>
+
+            <div className="mt-6 bg-white border border-gray-200 rounded-md p-5 shadow-xs space-y-3">
+              <h3 className="text-sm font-bold text-[#0f2a44]">
+                Innovation &amp; Entrepreneurship Portals
+              </h3>
+              <p className="text-xs text-gray-600 leading-relaxed">
+                The Centre of Innovation &amp; Incubation (CII) at MITS Madanapalle supports MSME-incubated hardware and software prototypes, Institution&apos;s Innovation Council (IIC) hackathons, startup mentorship, patent filing, and student design-thinking ventures.
+              </p>
+              <div className="flex flex-wrap gap-2">
+                {[
+                  { label: "Startup Cell", to: "/cells/startup" },
+                  { label: "Venture Studio", to: "/Venture-Studio" },
+                  { label: "IPR Cell", to: "/cells/ipr" },
+                  { label: "Research & Innovation", to: "/research" },
+                ].map((item) => (
+                  <Link
+                    key={item.to}
+                    to={item.to}
+                    className="text-xs font-semibold px-2.5 py-1 rounded bg-slate-50 border border-slate-200 text-[#0f2a44] hover:border-[#800000] hover:text-[#800000]"
+                  >
+                    {item.label}
+                  </Link>
+                ))}
               </div>
             </div>
           </aside>

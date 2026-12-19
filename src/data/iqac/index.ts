@@ -3320,12 +3320,12 @@ export const mitsDtbuPolicies: Doc[] = [
   },
   {
     title: "Students' Grievance Redressal Committee (SGRC) Policy",
-    url: "https://www.mits.ac.in/assets/pdf/admin/Students%20Grievance%20Redressal%20Policy.pdf",
+    url: "https://mits.ac.in/assets/pdf/admin/Students%20Grievance%20Redressal%20Policy.pdf",
     type: "pdf"
   },
   {
     title: "International Relations Office (IRO) Policy",
-    url: "https://www.mits.ac.in/assets/pdf/admin/IRO%20Policy.pdf",
+    url: "https://mits.ac.in/assets/pdf/admin/IRO%20Policy.pdf",
     type: "pdf"
   }
 ];

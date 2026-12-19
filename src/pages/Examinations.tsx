@@ -9,6 +9,7 @@ import {
 } from "lucide-react";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
+import SEO from "@/components/SEO";
 import { Link } from "react-router-dom";
 import { Button } from "@/components/ui/button";
 
@@ -255,6 +256,11 @@ const Examinations = () => {
   return (
     <div className="min-h-screen flex flex-col">
       <Header />
+      <SEO
+        title="Examinations & Controller of Exams | MITS Madanapalle"
+        description="Check MITS Madanapalle university exam notifications, UG/PG timetables, results, circulars, APAAR/ABC portal and examination guidelines."
+        canonical="/examinations"
+      />
       <main className="flex-1">
         {/* HERO */}
         <section className="relative pt-28 md:pt-36 pb-20 md:pb-28 overflow-hidden">

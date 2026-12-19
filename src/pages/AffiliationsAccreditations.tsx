@@ -23,6 +23,7 @@ const BASE = "https://mits.edu/";
 import Header from "@/components/Header";
 import Footer from "@/components/Footer";
 import ScrollReveal from "@/components/ScrollReveal";
+import SEO from "@/components/SEO";
 import {
   ugcDocs,
   aiuDoc,
@@ -118,6 +119,11 @@ const AffiliationsAccreditations = () => {
 
   return (
     <div className="min-h-screen bg-[#fafaf7]">
+      <SEO
+        title="Affiliations & Accreditations | MITS Madanapalle"
+        description="Official UGC Deemed University approvals, AICTE recognition, NAAC A+, NBA accreditation, NIRF, SIRO & ISO certifications for MITS Madanapalle."
+        canonical="/affiliations-accreditations"
+      />
       <Header />
 
       {/* HERO */}
@@ -483,6 +489,32 @@ const AffiliationsAccreditations = () => {
             </ScrollReveal>
           );
         })}
+        <section className="mt-12 rounded-2xl border border-[#0f2a44]/10 bg-white p-6 md:p-8 shadow-sm">
+          <h2 className="font-display text-xl md:text-2xl font-bold text-[#0f2a44] mb-3">
+            Accreditation, Statutory Approvals &amp; Quality Recognition Summary
+          </h2>
+          <p className="font-body text-sm text-[#0f2a44]/75 leading-relaxed mb-5">
+            Madanapalle Institute of Technology &amp; Science (MITS), Deemed to be University in Andhra Pradesh, holds UGC recognition under Sections 2(f) and 12(B), AICTE approval for technical and management programmes, NAAC A+ accreditation, NBA accreditation for Civil Engineering, CSE, ECE, EEE, Mechanical Engineering, MBA and MCA, NIRF ranking in the 201–300 Engineering band, DSIR-SIRO research recognition, and ISO 21001:2018 Educational Organisations Management System certification.
+          </p>
+          <div className="flex flex-wrap gap-2.5">
+            {[
+              { label: "NAAC Accreditation Portal", to: "/naac" },
+              { label: "NIRF Rankings Portal", to: "/nirf" },
+              { label: "IQAC Cell", to: "/iqac" },
+              { label: "Public Self Disclosures", to: "/public-self-disclosures" },
+              { label: "Mandatory Disclosures", to: "/about/mandatory-disclosures" },
+              { label: "Departments & B.Tech Branches", to: "/departments" },
+            ].map((item) => (
+              <Link
+                key={item.to}
+                to={item.to}
+                className="inline-flex items-center gap-1.5 px-4 py-2 rounded-full bg-[#fafaf7] border border-[#0f2a44]/15 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-[#b31317] hover:text-[#b31317] transition-colors"
+              >
+                {item.label} <ChevronRight className="w-3.5 h-3.5" />
+              </Link>
+            ))}
+          </div>
+        </section>
       </main>
 
       <Footer />

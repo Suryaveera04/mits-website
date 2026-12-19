@@ -49,7 +49,7 @@ export const cellCategories: CellCategory[] = [
       { name: "Internal Quality Assurance Cell", abbreviation: "IQAC", href: "https://mits.ac.in/newiqac1", detailId: "iqac" },
       { name: "Universal Human Values Cell", abbreviation: "UHVC", href: "https://mits.ac.in/uhv-cell", detailId: "uhvc" },
       { name: "AICTE PARAKH Cell", href: "https://mits.ac.in/parakh", detailId: "parakh" },
-      { name: "National Education Policy Cell", abbreviation: "NEP Cell", href: "https://www.mits.ac.in/nep-cell", detailId: "nep" },
+      { name: "National Education Policy Cell", abbreviation: "NEP Cell", href: "/nep", detailId: "nep" },
       { name: "Sustainable Development Goals Cell", abbreviation: "SDG Cell", href: "https://mits.ac.in/sdg-cell", detailId: "sdg" },
     ],
   },

@@ -39,8 +39,8 @@ const Contact = () => {
     <div className="min-h-screen">
       <Header />
       <SEO
-        title="Contact MITS Madanapalle – Admissions, Placements & Enquiries"
-        description="Contact Madanapalle Institute of Technology & Science. Address: Angallu, Madanapalle – 517325, AP. Phone: +91 7330803555. Email: info@mits.ac.in. Admissions, placements & general enquiries."
+        title="Contact MITS Madanapalle – Admissions & Enquiries"
+        description="Contact MITS Madanapalle at Angallu, AP 517325. Call +91-7330803555 or email info@mits.ac.in for admissions, placements and enquiries."
         canonical="/contact"
       />
       <main>
@@ -166,6 +166,27 @@ const Contact = () => {
                       </a>
                     </div>
                   ))}
+                </div>
+                <div className="mt-8 bg-white border border-border/70 rounded-2xl p-6 text-center">
+                  <p className="text-sm text-foreground/75 mb-4 max-w-3xl mx-auto">
+                    Madanapalle Institute of Technology &amp; Science (MITS), Deemed to be University, welcomes prospective B.Tech, M.Tech, MBA, MCA and Ph.D. students, parents, recruiters, and research collaborators at our Angallu campus in Annamayya District, Andhra Pradesh.
+                  </p>
+                  <div className="flex flex-wrap justify-center gap-2.5">
+                    {[
+                      { label: "Admissions", to: "/admissions" },
+                      { label: "Departments", to: "/departments" },
+                      { label: "Placements", to: "/placements" },
+                      { label: "Careers", to: "/careers" },
+                    ].map((link) => (
+                      <Link
+                        key={link.to}
+                        to={link.to}
+                        className="px-4 py-1.5 rounded-full bg-slate-50 border border-slate-200 text-xs sm:text-sm font-semibold text-[#0f2a44] hover:border-[#b30000] hover:text-[#b30000]"
+                      >
+                        {link.label}
+                      </Link>
+                    ))}
+                  </div>
                 </div>
               </div>
             </ScrollReveal>

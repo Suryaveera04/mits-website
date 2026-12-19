@@ -50,10 +50,10 @@ const documents = [
   { title: "Mentor Mentee Office Order 2024", href: "https://mits.ac.in/assets/pdf/admin/Mentor%20Mentee%20office%20Order.pdf" },
   { title: "Mentor Coordinators", href: "https://mits.ac.in/assets/pdf/admin/Mentor%20Coordinators.pdf" },
   { title: "Student Mentoring Brochure Guidelines", href: "https://mits.ac.in/assets/pdf/admin/Student%20Mentoring%20Brochure%20Guidelines.pdf" },
-  { title: "Mentor-Mentee Interaction Forms", href: "http://www.mits.ac.in/assets/pdf/admin/Mentor-Mentee%20Interaction%20Forms.pdf" },
-  { title: "Grading Details", href: "http://www.mits.ac.in/assets/pdf/admin/Grading%20Details.pdf" },
-  { title: "Remarks by the Mentor", href: "http://www.mits.ac.in/assets/pdf/admin/Remarks%20by%20the%20Mentor.pdf" },
-  { title: "MITS-Consolidated Mentoring Meeting Schedules", href: "http://www.mits.ac.in/assets/pdf/admin/MITS-Consolidated%20Mentoring%20meeting%20schedules.pdf" },
+  { title: "Mentor-Mentee Interaction Forms", href: "https://mits.ac.in/assets/pdf/admin/Mentor-Mentee%20Interaction%20Forms.pdf" },
+  { title: "Grading Details", href: "https://mits.ac.in/assets/pdf/admin/Grading%20Details.pdf" },
+  { title: "Remarks by the Mentor", href: "https://mits.ac.in/assets/pdf/admin/Remarks%20by%20the%20Mentor.pdf" },
+  { title: "MITS-Consolidated Mentoring Meeting Schedules", href: "https://mits.ac.in/assets/pdf/admin/MITS-Consolidated%20Mentoring%20meeting%20schedules.pdf" },
 ];
 
 const highlights = [
