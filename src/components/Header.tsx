@@ -1,13 +1,13 @@
 import { useState, useEffect, useRef } from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Menu, X, ChevronDown } from "lucide-react";
+import { Menu, X, ChevronDown, ChevronRight } from "lucide-react";
 import { Button } from "@/components/ui/button";
 import { motion, AnimatePresence } from "framer-motion";
 import AboutMegaMenu from "@/components/AboutMegaMenu";
 import { aboutSections } from "@/data/aboutData";
 import HeaderSearchBar from "@/components/HeaderSearchBar";
 
-type NavChild = { label: string; href: string };
+type NavChild = { label: string; href: string; children?: NavChild[] };
 type NavItem = { label: string; href: string; children?: NavChild[]; mega?: "about" };
 
 const navItems: NavItem[] = [
@@ -28,7 +28,14 @@ const navItems: NavItem[] = [
       { label: "Academic Regulations", href: "/academic-regulations" },
       { label: "Curriculum & Syllabus", href: "/curriculum-academic-syllabus" },
       { label: "Academic Calendar", href: "/academic-calendar" },
-      { label: "Examinations", href: "/examinations" },
+      {
+        label: "Examinations",
+        href: "/examinations",
+        children: [
+          { label: "University", href: "/examinations" },
+          { label: "Autonomous", href: "/examinations/autonomous" },
+        ],
+      },
       { label: "Library", href: "/library" },
     ],
   },
@@ -69,7 +76,9 @@ const Header = () => {
   const [mobileOpen, setMobileOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [openDropdown, setOpenDropdown] = useState<string | null>(null);
+  const [openSubDropdown, setOpenSubDropdown] = useState<string | null>(null);
   const [mobileExpanded, setMobileExpanded] = useState<string | null>(null);
+  const [mobileSubExpanded, setMobileSubExpanded] = useState<string | null>(null);
   const dropdownTimeout = useRef<ReturnType<typeof setTimeout> | null>(null);
   const headerRef = useRef<HTMLElement | null>(null);
   const location = useLocation();
@@ -107,6 +116,8 @@ const Header = () => {
   useEffect(() => {
     setMobileOpen(false);
     setOpenDropdown(null);
+    setOpenSubDropdown(null);
+    setMobileSubExpanded(null);
   }, [location.pathname]);
 
   const handleMouseEnter = (label: string) => {
@@ -115,12 +126,16 @@ const Header = () => {
   };
 
   const handleMouseLeave = () => {
-    dropdownTimeout.current = setTimeout(() => setOpenDropdown(null), 150);
+    dropdownTimeout.current = setTimeout(() => {
+      setOpenDropdown(null);
+      setOpenSubDropdown(null);
+    }, 150);
   };
 
   const handleCloseImmediate = () => {
     if (dropdownTimeout.current) clearTimeout(dropdownTimeout.current);
     setOpenDropdown(null);
+    setOpenSubDropdown(null);
   };
 
   const isActive = (href: string) => location.pathname === href;
@@ -233,8 +248,71 @@ const Header = () => {
                         openDropdown === item.label ? "opacity-100 translate-y-0 pointer-events-auto" : "opacity-0 -translate-y-2 pointer-events-none"
                       }`}
                     >
-                      <div className="bg-white rounded-lg border border-border shadow-xl py-2">
+                      <div className="bg-white rounded-lg border border-border shadow-xl py-2 overflow-visible">
                         {item.children.map((child) => {
+                          if (child.children && child.children.length > 0) {
+                            const subOpen = openSubDropdown === child.label;
+                            return (
+                              <div
+                                key={child.label}
+                                className="relative"
+                                onMouseEnter={() => setOpenSubDropdown(child.label)}
+                                onMouseLeave={() => setOpenSubDropdown(null)}
+                              >
+                                <Link
+                                  to={child.href}
+                                  className={`flex items-center justify-between gap-4 px-4 py-2.5 text-base transition-all duration-150 font-medium whitespace-nowrap ${
+                                    subOpen || location.pathname.startsWith(child.href)
+                                      ? "text-primary bg-primary/5"
+                                      : "text-secondary hover:text-primary hover:bg-primary/5"
+                                  }`}
+                                  style={{ fontFamily: "var(--font-body)" }}
+                                >
+                                  <span>{child.label}</span>
+                                  <ChevronRight className={`w-4 h-4 transition-transform duration-150 ${subOpen ? "translate-x-0.5 text-primary" : ""}`} />
+                                </Link>
+                                <div
+                                  className={`absolute left-full top-0 pl-1.5 w-max z-50 transition-all duration-150 ${
+                                    subOpen ? "opacity-100 translate-x-0 pointer-events-auto" : "opacity-0 -translate-x-1 pointer-events-none"
+                                  }`}
+                                >
+                                  <div className="bg-white rounded-lg border border-border shadow-xl p-2 flex flex-col gap-1 min-w-[160px]">
+                                    {child.children.map((sub) => {
+                                      const subExternal = sub.href.startsWith("http");
+                                      const subActive = location.pathname === sub.href;
+                                      const subClass = `block w-full text-left px-4 py-2 rounded-md text-sm font-semibold transition-all duration-150 whitespace-nowrap ${
+                                        subActive
+                                          ? "bg-primary text-white shadow-sm"
+                                          : "text-secondary hover:text-primary hover:bg-primary/5"
+                                      }`;
+                                      return subExternal ? (
+                                        <a
+                                          key={sub.label}
+                                          href={sub.href}
+                                          target="_blank"
+                                          rel="noopener noreferrer"
+                                          className={subClass}
+                                          style={{ fontFamily: "var(--font-body)" }}
+                                        >
+                                          {sub.label}
+                                        </a>
+                                      ) : (
+                                        <Link
+                                          key={sub.label}
+                                          to={sub.href}
+                                          onClick={handleCloseImmediate}
+                                          className={subClass}
+                                          style={{ fontFamily: "var(--font-body)" }}
+                                        >
+                                          {sub.label}
+                                        </Link>
+                                      );
+                                    })}
+                                  </div>
+                                </div>
+                              </div>
+                            );
+                          }
                           const isExternal = child.href.startsWith("http");
                           return isExternal ? (
                             <a
@@ -368,6 +446,44 @@ const Header = () => {
                       className="pl-4 pb-2 space-y-1 overflow-hidden"
                     >
                       {item.children.map((child) => {
+                        if (child.children && child.children.length > 0) {
+                          const subExpanded = mobileSubExpanded === child.label;
+                          return (
+                            <div key={child.label}>
+                              <div className="flex items-center justify-between">
+                                <Link
+                                  to={child.href}
+                                  className="flex-1 text-sm text-muted-foreground hover:text-primary py-1.5 transition-colors font-medium"
+                                  onClick={() => setMobileOpen(false)}
+                                >
+                                  {child.label}
+                                </Link>
+                                <button
+                                  type="button"
+                                  className="p-1.5 text-muted-foreground hover:text-primary"
+                                  onClick={() => setMobileSubExpanded(subExpanded ? null : child.label)}
+                                  aria-label={`Toggle ${child.label} submenu`}
+                                >
+                                  <ChevronDown className={`w-3.5 h-3.5 transition-transform duration-200 ${subExpanded ? "rotate-180" : ""}`} />
+                                </button>
+                              </div>
+                              {subExpanded && (
+                                <div className="pl-4 pb-1 flex flex-col gap-1">
+                                  {child.children.map((sub) => (
+                                    <Link
+                                      key={sub.label}
+                                      to={sub.href}
+                                      className="inline-flex items-center px-3 py-1.5 rounded-md text-xs font-semibold text-secondary hover:text-primary hover:bg-primary/5 border border-border/60 transition-colors w-fit"
+                                      onClick={() => setMobileOpen(false)}
+                                    >
+                                      {sub.label}
+                                    </Link>
+                                  ))}
+                                </div>
+                              )}
+                            </div>
+                          );
+                        }
                         const isExternal = child.href.startsWith("http");
                         return isExternal ? (
                           <a

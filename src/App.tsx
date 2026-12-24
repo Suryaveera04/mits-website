@@ -22,6 +22,7 @@ const PaarcCellEvents = lazy(() => import("./pages/PaarcCellEvents"));
 const Departments = lazy(() => import("./pages/Departments"));
 const Library = lazy(() => import("./pages/Library"));
 const Examinations = lazy(() => import("./pages/Examinations"));
+const AutonomousExaminations = lazy(() => import("./pages/AutonomousExaminations"));
 const NewsEvents = lazy(() => import("./pages/NewsEvents"));
 const NewsEventDetail = lazy(() => import("./pages/NewsEventDetail"));
 const EligibilityAndFees = lazy(() => import("./pages/EligibilityAndFees"));
@@ -200,6 +201,8 @@ export const AppContent = () => (
             <Route path="/basic-sciences-humanities" element={<Navigate to="/department/bsh" replace />} />
             <Route path="/library" element={<Library />} />
             <Route path="/examinations" element={<Examinations />} />
+            <Route path="/examinations/autonomous" element={<AutonomousExaminations />} />
+            <Route path="/university/examinations/autonomous" element={<AutonomousExaminations />} />
             <Route path="/nirf" element={<NIRF />} />
             <Route path="/naac" element={<NAAC />} />
             <Route path="/iqac" element={<IQAC />} />

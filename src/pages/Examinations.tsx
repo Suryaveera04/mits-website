@@ -263,62 +263,43 @@ const Examinations = () => {
       />
       <main className="flex-1">
         {/* HERO */}
-        <section className="relative pt-28 md:pt-36 pb-20 md:pb-28 overflow-hidden">
-          <div className="absolute inset-0">
-            <img
-              src={`${BASE}Hero-Section/image-5.jpg`}
-              alt="Office of Controller of Examinations"
-              className="w-full h-full object-cover"
-            />
-            <div className="absolute inset-0 bg-gradient-to-r from-[#0f2a44]/95 via-[#0f2a44]/85 to-[#800000]/80" />
+        <section
+          className="relative pt-32 md:pt-44 pb-20 overflow-hidden"
+          style={{
+            backgroundImage: `url("${BASE}Hero-Section/image-5.jpg")`,
+            backgroundSize: "cover",
+            backgroundPosition: "center",
+          }}
+        >
+          <div className="absolute inset-0 bg-black/25 bg-gradient-to-b from-black/20 via-transparent to-black/35" />
+          <div className="relative z-10 w-full max-w-[96%] mx-auto px-4 text-center">
+            <p className="text-[#ffd15c] font-bold tracking-[0.25em] uppercase text-xs sm:text-sm mb-3 drop-shadow-sm inline-flex items-center justify-center gap-2">
+              <Sparkles className="w-4 h-4 text-[#ffd15c]" /> Office of CoE • Examinations
+            </p>
+            <h1 className="font-display text-3xl md:text-5xl font-bold mb-4 tracking-tight !text-white text-white leading-tight max-w-4xl mx-auto drop-shadow-md">
+              Office of Controller of Examinations
+            </h1>
+            <p className="text-white/90 text-sm md:text-base max-w-3xl mx-auto drop-shadow-sm font-medium">
+              Ensuring integrity, transparency, and academic excellence across all university evaluations and certifications.
+            </p>
           </div>
-          <div className="relative z-10 container mx-auto px-4">
-            <div className="max-w-4xl mx-auto text-center">
-              <motion.p
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5 }}
-                className="text-[#ffb300] font-semibold tracking-[0.2em] uppercase text-xs sm:text-sm mb-4 inline-flex items-center justify-center gap-2"
-              >
-                <Sparkles className="w-4 h-4 text-[#ffb300]" /> Office of CoE • Examinations
-              </motion.p>
-              <motion.h1
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.1 }}
-                className="font-display text-3xl sm:text-4xl md:text-5xl lg:text-6xl font-bold text-white tracking-tight mb-4 leading-tight"
-              >
-                Office of <span className="text-[#ffd15c]">Controller of Examinations</span>
-              </motion.h1>
-              <motion.p
-                initial={{ opacity: 0, y: 15 }}
-                animate={{ opacity: 1, y: 0 }}
-                transition={{ duration: 0.5, delay: 0.2 }}
-                className="text-white/85 text-sm sm:text-base md:text-lg max-w-2xl mx-auto leading-relaxed"
-              >
-                Ensuring integrity, transparency, and academic excellence across all university evaluations and certifications.
-              </motion.p>
-            </div>
-          </div>
-          <div className="absolute bottom-4 left-6 z-10">
-            <nav aria-label="Breadcrumb">
-              <ol className="flex items-center gap-1.5 text-xs sm:text-sm text-white/90">
-                <li>
-                  <Link to="/" className="text-white/70 hover:text-white transition-colors">
-                    Home
-                  </Link>
-                </li>
-                <li className="text-white/50">›</li>
-                <li>
-                  <Link to="/academics" className="text-white/70 hover:text-white transition-colors">
-                    Academics
-                  </Link>
-                </li>
-                <li className="text-white/50">›</li>
-                <li className="text-[#ffd15c] font-semibold">Examinations</li>
-              </ol>
-            </nav>
-          </div>
+          <nav aria-label="Breadcrumb" className="absolute bottom-4 left-6 z-10">
+            <ol className="flex items-center gap-1.5 text-xs sm:text-sm text-white/80">
+              <li>
+                <Link to="/" className="text-white/70 hover:text-white transition-colors">
+                  Home
+                </Link>
+              </li>
+              <li className="text-white/50">›</li>
+              <li>
+                <Link to="/academics" className="text-white/70 hover:text-white transition-colors">
+                  Academics
+                </Link>
+              </li>
+              <li className="text-white/50">›</li>
+              <li className="text-[#ffd15c] font-semibold">Examinations</li>
+            </ol>
+          </nav>
         </section>
 
         {/* SEARCH + MOBILE NAV TRIGGER */}
