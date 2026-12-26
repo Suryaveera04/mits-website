@@ -62,6 +62,11 @@ ErrorDocument 404 /404.html
   RewriteEngine On
   RewriteBase /
 
+  # Block direct access to dotfiles and Laravel internals inside mits_new/
+  RewriteRule ^mits_new/\\. - [F,L]
+  RewriteRule ^mits_new/(app|bootstrap|config|database|resources|routes|storage|tests|vendor)(/|$) - [F,L,NC]
+  RewriteRule ^mits_new/(composer\\.(json|lock)|artisan|server\\.php|webpack\\.mix\\.js|phpunit\\.xml|php\\.info\\.php|phpsettings\\.php|newinfo\\.php)$ - [F,L,NC]
+
   # Pass /autonomous Laravel sub-application through to public_html/autonomous/
   RewriteRule ^autonomous(/.*)?$ - [L,NC]
 
@@ -82,6 +87,21 @@ ErrorDocument 404 /404.html
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_URI} \\.webmanifest$
   RewriteRule ^ - [L]
+
+  # Serve legacy PDFs, images, media, documents, and static uploads from mits_new/
+  RewriteCond %{REQUEST_URI} !^/mits_new/ [NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond "%{DOCUMENT_ROOT}/mits_new/$1" -f
+  RewriteCond %{REQUEST_URI} \\.(pdf|png|jpe?g|jfif|webp|gif|svg|ico|mp4|mp3|webm|ogg|wav|woff2?|ttf|eot|otf|css|js|json|xml|txt|csv|xlsx?|docx?|pptx?|zip|html?)$ [NC]
+  RewriteRule ^(.+)$ mits_new/$1 [L]
+
+  # Serve static microsite directories (e.g. ICoCaIS2026, ChemConvergence2025) from mits_new/
+  RewriteCond %{REQUEST_URI} !^/mits_new/ [NC]
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteCond "%{DOCUMENT_ROOT}/mits_new/$1/index.html" -f
+  RewriteRule ^(.*?)/?$ mits_new/$1/index.html [L]
 
   # Route dynamic sub-routes to index.html for React Router
   RewriteRule ^(department|placements|news-events|cells|about|faculty|international-relations|sdg|aqarcriteria|career|school-of-engineering)(/|$) index.html [L,NC]
